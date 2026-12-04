@@ -3,7 +3,7 @@
   'use strict';
 
   const App = window.App;
-  const { $, $$, esc, env } = App;
+  const { $, $$, esc } = App;
   const M = App.media;
   const { SITE, LABELS: L, WORKS, IMG } = App.data;
   const P = SITE.profile || {};
@@ -136,16 +136,6 @@
       if (e.target.closest('[data-copy-mail]')) App.copy(c.email, '已複製信箱');
     });
 
-    const v = $('#contact .contact__bg video');
-    if (!v || env.reduced) return;
-    new IntersectionObserver((es) => {
-      if (es[0].isIntersecting) {
-        if (!v.src) v.src = v.dataset.src;
-        const p = v.play();
-        if (p && p.catch) p.catch(() => {});
-      } else v.pause();
-    }, { threshold: 0.15 }).observe(v.parentElement);
-    v.addEventListener('playing', () => v.parentElement.classList.add('is-on'));
   });
 
   // ------------------------------------------------------------------ footer

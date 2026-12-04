@@ -63,11 +63,11 @@ SITE = {
         "hobbies": ["瑜珈 15 年", "空中環", "高爾夫", "印度舞蹈", "烹飪", "爬山", "羽球"],
         "heritage": "客家人",
     },
-    "skills": ["即興反應", "台詞能力", "現場配合度", "品牌理解能力", "主持能力", "經紀統籌", "演員溝通"],
+    "skills": ["即興反應", "台詞能力", "現場配合度", "品牌理解能力", "演員溝通"],
     "positioning": {
         "types": ["都會女性", "輕奢保養", "精品生活感", "成熟感情戲", "高級親和感", "時尚品牌活動"],
         "camera": ["笑容自然", "素顏肌膚好", "五官有記憶點", "可冷可暖", "鏡頭穩定感高"],
-        "castAs": ["大學生", "上班族", "空服員", "專業人士", "運動女", "人妻"],
+        "castAs": ["大學生", "上班族", "專業人士", "運動女", "人妻"],
         "scenes": ["運動類型", "消費型商品", "體育競賽"],
     },
     "timeline": [
@@ -76,7 +76,7 @@ SITE = {
         {"year": "2016", "text": "電影《真相禁區》飾演女警"},
         {"year": "2018", "text": "台灣世界和平慈愛形象美后 冠軍"},
         {"year": "2019", "text": "華視演員培訓班 結業"},
-        {"year": "2024", "text": "Netflix《影后》第一集 演出"},
+        {"year": "2024", "text": "Netflix《影后》第一集 照片露出"},
         {"year": "2026", "text": "中華電信 HiNet 光世代 人妻角色"},
     ],
     "reel": {"yt": "K7n1tvd8sgE", "title": "Showreel", "dur": 128},
@@ -109,7 +109,6 @@ SITE = {
     "roleImages": {
         "mom": ["x-centrum", "x-px-hotpot"],
         "ol": ["x-exec", "x-uniqlo", "x-uniqlo-2"],
-        "cabin": ["x-cabin-1", "x-cabin-2"],
         "pro": ["x-blouse"],
         "sport": ["s-yoga-red", "s-golf-swing", "s-yoga-dancer"],
         "period": ["q-headpiece"],
@@ -211,6 +210,26 @@ def rank(w):
 
 
 # ------------------------------------------------------------------ build
+# The artist asked that every other performer's name show with its last character hidden.
+MASK_EXTRA = ["吳念真"]
+
+
+def mask_names(works):
+    """Names of celebs, co-stars and MV singers, longest first."""
+    names = {w["celeb"] for w in works if w["celeb"]} | {w["cast"] for w in works if w["cast"]}
+    names |= {w["brand"] for w in works if "mv" in w["types"]}
+    names |= set(MASK_EXTRA)
+    return sorted(names, key=len, reverse=True)
+
+
+def masked(text, names):
+    if not text:
+        return text
+    for n in names:
+        text = text.replace(n, n[:-1] + "○")
+    return text
+
+
 def build(recheck=False):
     yt = load_json(YT_JSON)
     man = load_json(MANIFEST)
@@ -222,10 +241,11 @@ def build(recheck=False):
         if key:
             linked.setdefault(key, []).append(slug)
 
+    names = mask_names(C.WORKS)
     works, problems = [], []
     for w in C.WORKS:
         o = {
-            "key": w["key"], "brand": w["brand"], "title": w["title"],
+            "key": w["key"], "brand": masked(w["brand"], names), "title": masked(w["title"], names),
             "year": w["year"], "yearSrc": "doc" if w["year"] else None,
             "types": w["types"], "ind": w["ind"], "roles": w["roles"],
             "yt": w["yt"], "t": w["t"] or 0,
@@ -241,7 +261,8 @@ def build(recheck=False):
             o["thumb"] = thumbs.get(w["yt"], THUMB_VARIANTS[-1])
         c = clips.get(w["key"])
         if c:
-            o["loop"] = c["loop"]
+            if c["loop"]:
+                o["loop"] = c["loop"]
             if c.get("hd"):
                 o["hd"] = c["hd"]
             o["poster"] = f"assets/img/poster/{w['key']}"
@@ -256,11 +277,11 @@ def build(recheck=False):
                 o["color"], o["lqip"] = first["color"], first["lqip"]
         for f in ("celeb", "cast", "note"):
             if w[f]:
-                o[f] = w[f]
+                o[f] = masked(w[f], names)
         if w["alt"]:
-            o["alt"] = [list(a) for a in w["alt"]]
+            o["alt"] = [[masked(a[0], names), a[1]] for a in w["alt"]]
         if w["more"]:
-            o["more"] = [list(m) for m in w["more"]]
+            o["more"] = [[masked(m[0], names), m[1]] for m in w["more"]]
         o["live"] = w["live"]
         o["feat"] = w["feat"]
         works.append(o)
@@ -271,7 +292,7 @@ def build(recheck=False):
         if not m:
             problems.append(f"image {slug}: not built")
             continue
-        images.append({"slug": slug, "set": set_, "key": key, "cap": cap, "w": m["w"], "h": m["h"],
+        images.append({"slug": slug, "set": set_, "key": key, "cap": masked(cap, names), "w": m["w"], "h": m["h"],
                        "widths": m["widths"], "focus": m["focus"], "color": m["color"], "lqip": m["lqip"]})
 
     # celebrities whose hands she doubled, most works first

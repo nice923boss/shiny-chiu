@@ -519,7 +519,7 @@
     },
   });
 
-  // muted loop videos: hover on desktop, visibility on touch (at most 3 at once)
+  // muted loop videos (her few seconds only) play while on screen; at most 3 at once on phones, 6 on desktop
   const playing = new Set();
   const loopIO = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
     entries.forEach((e) => (e.isIntersecting ? startLoop(e.target) : stopLoop(e.target)));
@@ -545,7 +545,7 @@
   function startLoop(box) {
     const v = ensureVideo(box);
     playing.add(box);
-    if (playing.size > 3) stopLoop(playing.values().next().value);
+    if (playing.size > (env.fine ? 6 : 3)) stopLoop(playing.values().next().value);
     const p = v.play();
     if (p && p.catch) p.catch(() => {});
   }
@@ -557,7 +557,7 @@
   App.loopOn = (box, src, mode) => {
     if (!src || env.reduced) return;
     box.__loopSrc = src;
-    const m = mode || (env.fine ? 'hover' : 'view');
+    const m = mode || 'view';
     if (m === 'hover') {
       const host = box.closest('[data-hover-host]') || box;
       host.addEventListener('pointerenter', () => startLoop(box));
@@ -566,36 +566,6 @@
     else if (m === 'auto') startLoop(box);
   };
   App.loopStop = stopLoop;
-
-  // YouTube preview after a short hover, for works without a local loop
-  App.ytPreviewOn = (box, w) => {
-    if (!env.fine || env.file || env.reduced || !ytPic(w)) return;
-    const host = box.closest('[data-hover-host]') || box;
-    let timer = 0;
-    host.addEventListener('pointerenter', () => {
-      timer = setTimeout(() => {
-        if (box.__yt) return;
-        const f = doc.createElement('iframe');
-        f.className = 'yt-preview';
-        f.src = 'https://www.youtube-nocookie.com/embed/' + w.yt + '?autoplay=1&mute=1&controls=0&playsinline=1&rel=0&modestbranding=1&iv_load_policy=3&disablekb=1&start=' + (w.t || 0);
-        f.allow = 'autoplay; encrypted-media';
-        f.tabIndex = -1;
-        f.setAttribute('aria-hidden', 'true');
-        f.addEventListener('load', () => setTimeout(() => box.classList.add('is-playing'), 600));
-        box.appendChild(f);
-        box.__yt = f;
-      }, 700);
-    });
-    host.addEventListener('pointerleave', () => {
-      clearTimeout(timer);
-      box.classList.remove('is-playing');
-      if (box.__yt) {
-        const f = box.__yt;
-        box.__yt = null;
-        setTimeout(() => f.remove(), 400);
-      }
-    });
-  };
 
   // ------------------------------------------------------------------ YouTube player
   App.yt = {

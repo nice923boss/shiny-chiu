@@ -16,7 +16,10 @@ Fields
   yt     YouTube id of the best public cut
   t      start second for the embed (where she appears / speaks)
   src    glob of the local file, relative to SRC_ROOT, for the hover loop
-  clip   optional (start, seconds) override for the highlight loop
+  clip   optional (start, seconds) override for the highlight loop (5 s at most)
+  cover  poster override: a time in seconds, (t, left, top, right, bottom) with a
+         crop in percent of the frame, or an image slug from images.py
+  preview False = poster only, no loop (the clip would show someone else)
   celeb  the star whose hands she doubled
   cast   co-star / spokesperson in the same spot
   alt    list of (label, url) when the work lives outside YouTube
@@ -58,7 +61,6 @@ IND = {
 ROLES = {
     "mom": "人妻・媽媽",
     "ol": "都會知性",
-    "cabin": "空服員",
     "pro": "專業人士",
     "sport": "運動律動",
     "period": "古裝",
@@ -69,12 +71,13 @@ WORKS = []
 
 
 def W(key, brand, title, year, types, ind, roles="", yt=None, t=0, src=None, clip=None,
-      celeb=None, cast=None, alt=(), more=(), note=None, feat=0, live=None, check=None):
+      celeb=None, cast=None, alt=(), more=(), note=None, feat=0, live=None, check=None,
+      cover=None, preview=True):
     # note: shown on the site; check: internal question for the artist, never published
     WORKS.append({
         "key": key, "brand": brand, "title": title, "year": year,
         "types": types.split(), "ind": ind, "roles": roles.split(),
-        "yt": yt, "t": t, "src": src, "clip": clip, "celeb": celeb, "cast": cast,
+        "yt": yt, "t": t, "src": src, "clip": clip, "cover": cover, "preview": preview, "celeb": celeb, "cast": cast,
         "alt": list(alt), "more": list(more), "note": note, "check": check, "feat": feat,
         "live": bool(yt or src or alt) if live is None else live,
     })
@@ -93,8 +96,10 @@ W("hsbc", "匯豐銀行", "品牌形象", 2026, "film", "estate")
 W("yungda", "永達建設", "暈炭篇", 2026, "film", "estate")
 W("sampo_mw", "SAMPO 聲寶", "蒸烘烤微波爐", 2026, "hand", "home", yt="h00QmNbBbXE")
 W("toshiba", "Toshiba", "T35 洗衣機", 2026, "hand", "home")
-W("amway_pot", "安麗", "鍋具", 2026, "hand", "home")
-W("pengyuan", "彭園餐廳", "年菜", 2026, "hand", "food")
+W("amway_pot", "安麗", "鍋具", 2026, "hand", "home", yt="zHUUt_CpuLg",
+  more=[("30 公分燉炒鍋 使用與養護", "bMoXfzosQJs")])
+W("pengyuan", "彭園餐廳", "年菜", 2026, "hand", "food",
+  alt=[("Instagram Reels", "https://www.instagram.com/reel/De_U_f6AFxa/")])
 W("aquapure", "AQUA-PURE", "熱飲機", 2026, "hand", "home")
 
 # ---------------------------------------------------------------- 2025
@@ -149,11 +154,10 @@ W("jinguashi", "金瓜石", "20 周年｜探索黃金山城", 2024, "film", "tra
   yt="YNRxGZ6ZydQ", src=r"觀光_\金瓜石*.mp4")
 W("hualien", "花蓮縣環保局", "探索花蓮的永續生活", 2024, "film", "travel",
   yt="FXEweAD_rtQ", src=r"觀光_\*花蓮*.mp4")
-W("stokke", "Stokke", "YOYO 全能輕量推車", 2024, "tvc", "home", yt="fdVdczOdhAc")
 W("yungshin", "永信藥品", "時刻在乎篇", 2024, "tvc", "health", yt="zvY-AK8UwBo")
 W("homedesyne", "捷安傢飾", "冷氣片簾", 2024, "tvc", "home",
   yt="PWSy4rqKqJI", src=r"民生用品_\隔冷氣*.mp4")
-W("smarter", "詩嫚特", "超能淨顏洗卸凝露", 2024, "tvc", "beauty", yt="zbK_38jW2-0")
+W("smarter", "詩嫚特", "超能淨顏洗卸凝露", 2024, "tvc print", "beauty", yt="zbK_38jW2-0")
 W("chaoyang", "朝陽富元教育", "如何給孩子最好的", 2024, "film", "ent", yt="tLiIWlgxg4E")
 
 # ---------------------------------------------------------------- 2023
@@ -185,7 +189,7 @@ W("biore_spray", "Bioré", "含水防曬水珠噴霧", 2023, "hand", "beauty", c
 W("zhang", "南僑 樟之物語", "洗對臉 聽好歌", 2023, "hand", "beauty", celeb="李翊君",
   yt="i4wUwhJ9mjs")
 W("jueshi", "冠軍國際生醫", "絕世好凍", 2023, "hand", "health", celeb="邵雨薇",
-  yt="murUCO1lsGE")
+  live=True, preview=False, cover=9.0)  # artist: still only (hand on the turntable), no video link
 W("skii", "SK-II", "青春露・活膚霜", 2023, "hand", "beauty", celeb="吳速玲",
   alt=[("Instagram", "https://www.instagram.com/reel/Cwpjq-Uvd7Y/")])
 W("linfengying", "林鳳營", "美好生活，好好感受濃純香", 2023, "hand", "food", celeb="楊謹華",
@@ -208,17 +212,19 @@ W("compeed", "康威多", "愛膚人工皮｜全家大小篇", 2023, "tvc", "hea
 # ---------------------------------------------------------------- 2022
 W("uniqlo", "UNIQLO", "AIRism 科技空氣衣｜知性都市・北部篇", 2022, "tvc", "fashion", "ol",
   yt="RjpP7y0CH5Q", src=r"知性女_\*AIRism*.mp4", feat=4)
-W("taiyen", "台鹽", "海洋鹼性離子水｜動態＋平面", 2022, "tvc print", "food", yt="24UGwVCajyc")
+W("taiyen", "台鹽", "海洋鹼性離子水｜動態＋平面", 2022, "tvc print", "food", yt="24UGwVCajyc",
+  cover=31.5)  # blue tank top
 W("movefree", "Move Free 益節", "薑黃＋羅望精萃｜登山篇", 2022, "tvc", "health", "sport",
   yt="VOKxgu1CjyQ", src=r"食品_\持續運動不受限*.mp4", feat=3)
 W("metro_fresh", "台北捷運 × 欣興電子", "Metro Fresh 植物工廠", 2022, "film", "travel",
   yt="JSndXP39sXE", src=r"政府_\台北捷運Metro Taipei_Metro Fresh*.mp4")
-W("pome", "Panasonic 國際牌", "PoME 概念體驗館形象", 2022, "film", "home", "ol",
-  yt="JB2MydkMvfE", src=r"知性女_\Panasonic*.mp4")
+W("pome", "Panasonic 國際牌", "PoME 概念體驗館形象", 2022, "film print", "home", "ol",
+  yt="JB2MydkMvfE", src=r"知性女_\Panasonic*.mp4", cover="w-pome",
+  alt=[("鏡週刊報導", "https://www.mirrormedia.mg/story/20220517corpmkt001")])
 W("weider", "WEIDER 威德", "益生菌｜唱跳篇", 2022, "tvc", "health", "sport",
-  yt="rA9QZpS0BlI", src=r"律動_\WEIDER*.mp4")
+  yt="rA9QZpS0BlI", src=r"律動_\WEIDER*.mp4", cover=26.0)  # dancing in the centre
 W("px_bread", "全聯福利中心", "READ BREAD｜閱讀篇", 2022, "tvc", "retail",
-  yt="VixTrxFX3T4", src=r"食品_\【2022 全聯*.mp4")
+  yt="VixTrxFX3T4", src=r"食品_\【2022 全聯*.mp4", cover=6.0)
 W("yehliu", "野柳", "觀光宣傳", 2022, "film", "travel")
 W("aov", "Garena 傳說對決", "農曆新年形象｜新年有你", 2022, "tvc", "ent",
   yt="uEW2DhMwSvo", src=r"遊戲_\*傳說對決*.mp4")
@@ -235,7 +241,6 @@ W("qgas", "Q.GAS", "家庭篇", 2022, "tvc", "home", "mom", yt="dzZwl3fPF0Q")
 W("ohtrust", "歐舒特", "全淨防護每一刻", 2022, "tvc", "home",
   yt="RjH-PS-chdI", src=r"民生用品_\噗咻*.mp4")
 W("tiandi", "桂格", "天地合補｜一起篇", 2022, "tvc", "health", yt="AFYeX4sPx8E")
-W("chen_ad", "往後，誰可以接住你", "形象影片", 2022, "film", "public", yt="Ow7YwVprHwY")
 W("meiji", "明治 meiji", "巧克力｜治造美好篇", 2022, "hand", "food", yt="cYMRHYKxQGE")
 W("px_stamp", "全聯福利中心", "全店印花｜德國雙人重磅回歸", 2022, "hand", "retail", yt="M-vU_co7jCU")
 W("brands_xb", "統一", "心焙雞精｜用心上市篇", 2022, "hand", "health", yt="RnxS5qEb2zg")
@@ -250,7 +255,8 @@ W("aroma", "Aroma Housewares", "電子鍋", 2022, "hand", "home", yt="q56UQEwXnd
 # ---------------------------------------------------------------- 2021
 W("anbu", "新安琪兒", "安哺 3｜媽媽篇", 2021, "tvc", "food", "mom",
   yt="VvZI27lGUFg", src=r"食品_\【安哺3】*.mp4")
-W("philips", "飛利浦", "牙刷選擇篇｜人妻", 2021, "tvc", "home", "mom", yt="2ZxmF7CJTZ4")
+W("philips", "飛利浦", "牙刷選擇篇｜人妻", 2021, "tvc", "home", "mom", yt="2ZxmF7CJTZ4",
+  preview=False, cover=(60.6, 58, 15, 90, 85))  # her face only: the male lead has an exclusive contract
 W("bedworld", "床的世界", "年終慶｜楓葉篇", 2021, "tvc print", "home", yt="9oG4w0Zkn4Q",
   note="另有 2021 冬季、2022 秋季檔期")
 W("coke", "可口可樂", "TVC", 2021, "tvc", "food")
@@ -259,16 +265,17 @@ W("carrefour", "家樂福", "萌萌家樂福｜新年快樂守則", 2021, "tvc",
 W("uni_duoduo", "統一多多", "TVC", 2021, "tvc", "food", note="官方影片未公開")
 W("snowbrand", "雪印", "兒童奶粉", 2021, "tvc", "food")
 W("kige", "起家 KIGE", "床墊形象廣告｜媽媽", 2021, "film", "home", "mom",
-  yt="hSd9C-iovwg", src=r"建案_\*起家KIGE*.mp4")
+  yt="hSd9C-iovwg", src=r"建案_\*起家KIGE*.mp4", cover=70.2)  # her face only
 W("inada", "稻田 INADA", "按摩椅｜人妻的嘮叨篇", 2021, "tvc", "home", "mom", yt="tcrlV6qIN0Q")
 W("miaoershu", "妙而舒", "日本肌研究｜柔軟超能力研究員", 2021, "tvc", "home", "pro",
   yt="Omkfj15GP9Q", src=r"知性女_\妙而舒*.mp4")
 W("sinyi", "信義房屋", "我的超人斗篷", 2021, "film", "estate", "mom",
   yt="NyvSoCpVDMQ", src=r"人妻_\【信義房屋】*.mp4")
-W("moi_rent", "內政部", "公益出租人謝謝你篇", 2021, "film", "public", yt="tJNqD5UaKC4")
+W("moi_rent", "內政部", "公益出租人謝謝你篇", 2021, "film", "public", "mom", yt="tJNqD5UaKC4",
+  cover=21.5)  # she plays the mother only
 W("judge", "司法院", "國民法官｜吳念真牛奶篇", 2021, "film", "public", yt="js6r1l0strM")
 W("huayang", "花漾萬金", "品蟹泡湯賞杜鵑", 2021, "film", "travel", yt="sjeHxXoR56g")
-W("drcare", "Dr.CARE 凱兒", "因為在乎，所以守護", 2021, "hand", "beauty", celeb="曹佑寧",
+W("drcare", "Dr.CARE 凱兒", "因為在乎，所以守護", 2021, "hand", "beauty", 
   yt="xkwEMPTTj7o", more=[("CF 花絮", "bcvupc9S6gg")])
 W("joyoung", "九陽 Joyoung", "LINE FRIENDS 萌廚報到", 2021, "hand", "home", yt="5c3XMcN3BGk")
 W("buffalo", "牛頭牌", "全智能原味鍋", 2021, "hand", "home", yt="AvIvSK9OUpU")
@@ -281,7 +288,8 @@ W("citycafe_tea", "CITY CAFE", "現萃茶", 2021, "hand", "food",
   alt=[("Facebook", "https://www.facebook.com/103916741761687/posts/272676568219036/")])
 W("bosch", "BOSCH", "洗碗機", 2021, "hand", "home",
   alt=[("品牌網頁", "https://www.bosch-home.com.tw/specials/90days")])
-W("fuji", "FUJI 按摩椅", "愛沙發｜飛機篇", 2021, "hand", "home", celeb="林依晨", yt="2KDjgGrWsHQ")
+W("fuji", "FUJI 按摩椅", "愛沙發｜飛機篇", 2021, "hand", "home", celeb="林依晨", yt="2KDjgGrWsHQ",
+  preview=False, cover=(12.6, 18, 22, 82, 100))  # the see-through hands are hers
 W("cleverin", "加護靈 cleverin", "24 小時主動式空間抑菌｜廁所篇", 2021, "tvc", "home",
   yt="J4HQKYI25uA", src=r"民生用品_\加護靈*.mp4")
 W("omron", "歐姆龍 OMRON", "藍牙血壓計｜血壓報報篇", 2021, "tvc", "health",
@@ -317,11 +325,12 @@ W("bodyshop", "THE BODY SHOP × 勵馨", "Speak up! 勇敢說出來", 2020, "fil
 W("chiayi", "嘉義市文化局", "管樂搖滾 BAR｜振奮篇", 2020, "film", "public", yt="C-hA826WPK8")
 W("taopan", "陶板屋", "18 週年｜家・溫度 第三篇《這一天》", 2020, "film", "food",
   yt="JhAs0MiWZ6Q", src=r"食品_\18週年慶*.mp4")
-W("tianjiao", "三立台劇《天之嬌女》", "歐速纖置入", 2020, "drama tvc", "health", yt="gsH_toIX9P4")
+W("tianjiao", "三立台劇《天之嬌女》", "劇中演出", 2020, "drama", "ent", yt="gsH_toIX9P4")
 
 # ---------------------------------------------------------------- 2019
-W("eva_usa", "長榮航空 EVA AIR USA", "Birthday", 2019, "tvc", "travel", "cabin",
-  yt="hCptcRlMKDo", src=r"知性女_\USA長榮航空Birthday.mp4")
+W("eva_usa", "長榮航空 EVA AIR USA", "Birthday", 2019, "tvc", "travel",
+  yt="hCptcRlMKDo", src=r"知性女_\USA長榮航空Birthday.mp4",
+  preview=False, cover=29.0)  # artist: no uniform on covers
 W("neulive", "紐力活", "葡萄糖胺形象篇", 2019, "tvc", "health", yt="Rfx-Cc3StFg")
 W("trplus", "特力屋", "66 好宅節｜LED 燈具篇", 2019, "tvc", "home", "sport",
   yt="c67KvSUedFs", src=r"律動_\H. 特力屋*.mp4")
@@ -369,7 +378,7 @@ W("pizzahut", "必勝客", "皇家起司七重奏", 2014, "tvc", "food", yt="Xqi
 # ---------------------------------------------------------------- drama
 W("queen", "Netflix《影后》", "第一集｜飾 葉小姐", 2024, "drama", "ent")
 W("hkfilm", "港片《真相禁區》", "飾 女警", 2016, "drama", "ent", "pro")
-W("dadai", "民視八點檔《大時代》", "鮮一杯咖啡｜劇中置入", None, "drama tvc", "food", "ol",
+W("dadai", "民視八點檔《大時代》", "劇中演出", None, "drama", "ent", "ol",
   check="年份待藝人確認")
 
 # ---------------------------------------------------------------- music video
@@ -377,8 +386,8 @@ MV = r"MV_\MV"
 W("mv_michael", "光良", "那些愛過的事", 2015, "mv", "ent", yt="nRpyf28NRGo",
   src=MV + r"\光良*官方 Official 完整版 MV.mp4", more=[("MV 花絮", "tGdvPhYMpQU")], feat=15)
 W("mv_joi", "蔡淳佳", "我是我", 2017, "mv", "ent", yt="Dxh4edMWXKk", src=MV + r"\蔡淳佳*.mp4")
-W("mv_amber", "安心亞", "別再撐了", 2016, "mv", "ent", yt="UVzRPqbOGvU", src=MV + r"\安心亞*.mp4")
-W("mv_vision", "魏晨", "Where Went Yesterday", 2016, "mv", "ent", yt="Xj89j5Y4kUY", src=MV + r"\魏晨*.mp4")
+W("mv_amber", "安心亞", "別再撐了", 2016, "mv", "ent", live=False)  # artist: text only
+W("mv_vision", "魏晨", "Where Went Yesterday", 2016, "mv", "ent", live=False)  # artist: text only
 W("mv_rainie", "楊丞琳", "失憶的金魚", 2014, "mv", "ent", yt="kn6_RH1t7_I", src=MV + r"\楊丞琳*.mp4")
 W("mv_aya", "柳翰雅", "火鍋爽", 2014, "mv", "ent", yt="aV8vSA3nEJM", src=MV + r"\柳翰雅*.mp4")
 W("mv_alex", "李韋", "我說", 2014, "mv", "ent", yt="2txEJ97_iRc", src=MV + r"\李韋*.mp4")
@@ -430,7 +439,6 @@ YT_SRC = {
     "sks": r"YouTube\中保科技集團簡介(未來篇)\*.mp4",
     "loreal": r"YouTube\巴黎萊雅 #紫熨斗PRO #全新品牌肌膚代言人 #楊謹華    首推最強撫紋單品\*.mp4",
     "ty_lotus": r"YouTube\2024桃園蓮花季 30秒CF廣告\*.webm",
-    "stokke": r"YouTube\【YOYO】Stokke YOYO 全能型輕量推車｜功能大解析！\*.mp4",
     "yungshin": r"YouTube\永信藥品 時刻在乎篇 30sec HQ\*.mp4",
     "smarter": r"YouTube\【超能淨顏洗卸凝露】天使和惡魔在腦海中糾結？👿最後的選擇會\*.mp4",
     "chaoyang": r"YouTube\做對一個選擇，比努力更重要｜如何給孩子最好的\*.mp4",
@@ -454,7 +462,6 @@ YT_SRC = {
     "dennai": r"YouTube\20220630德恩奈 x 大頭兒挺你大口享樂篇20秒\*.mp4",
     "qgas": r"YouTube\Q.GAS廣告(家庭篇)\*.mp4",
     "tiandi": r"YouTube\桂格天地合補_一起篇_30秒\*.mp4",
-    "chen_ad": r"YouTube\往後，誰可以接住你\*.mp4",
     "meiji": r"YouTube\明治巧克力  治造美好篇\*.mp4",
     "px_stamp": r"YouTube\【全聯福利中心】2022全店印花 - 德國雙人 重磅回歸篇\*.mp4",
     "brands_xb": r"YouTube\【心焙雞精】用心上市篇\*.mp4",
@@ -495,6 +502,7 @@ YT_SRC = {
     "metro_culture": r"YouTube\臺北捷運廣告影片 MRT TVCF 男女篇 (主演;古程丰 邱玫玉)\*.mp4",
     "energy": r"YouTube\能源選擇─工作團隊面試甄選篇\*.mp4",
     "pizzahut": r"YouTube\必勝客皇家起司七重奏,一起Cheese 更歡樂!\*.mp4",
+    "amway_pot": r"YouTube\安麗_zHUUt_CpuLg\*.mp4",
 }
 for _w in WORKS:
     if not _w["src"] and _w["key"] in YT_SRC:
@@ -512,20 +520,17 @@ CLIP = {
     "jusheng": (40.0, 5),       # kitchen scenes with 溫昇豪
     "hualien": (21.5, 5),       # mum close-up
     "tourism_th": (29.0, 3.5),  # ? woman in the IG photo
-    "pome": (67.0, 3.5),        # ? woman with the man
-    "weider": (21.4, 5),        # white blouse
+    "pome": (68.5, 2.0),        # ? woman with the man
+    "weider": (25.0, 1.8),      # dancing in the centre
     "aov": (11.45, 1.4),        # leather jacket, her only close shot
     "omron": (26.0, 3.5),       # mum at the end card
     "hot": (12.75, 1.5),        # passenger in the straw hat
     "shenpu": (25.0, 3.0),      # drinking
     "sienta": (12.2, 2.4),      # blonde wig
     "taopan": (84.5, 5),        # ? wife (or the waitress)
-    "eva_usa": (9.2, 4.5),      # flight attendant
     "chagall": (38.6, 5),       # mum on the bed
     "mv_michael": (84.0, 2.8),  # ? woman beside 光良
     "mv_joi": (136.0, 5),       # ? birthday party friends
-    "mv_amber": (36.3, 2.0),    # ? wedding guest, long dark hair
-    "mv_vision": (136.7, 2.5),  # ? woman in black blazer at the cafe
     "mv_rainie": (10.0, 1.8),   # ? friend in the striped top
     "mv_alex": (66.0, 5),       # ? women by the car
     "trplus": (3.3, 2.4),       # close-up, then the wide shot with her at the left
@@ -543,7 +548,7 @@ CLIP = {
     "metro_fresh": (3.0, 2.5),
     "anbu": (7.0, 4.0),
     "ohtrust": (7.5, 2.4),
-    "px_bread": (4.0, 2.2),     # ? woman in the blue blouse eating the sandwich
+    "px_bread": (5.8, 2.2),     # ? woman in the blue blouse eating the sandwich
     "miaoershu": (17.0, 4.5),   # researchers in lab coats
     "sinyi": (19.0, 4.5),       # ? mum in the checked shirt hugging the boy
     "cleverin": (17.0, 1.9),    # ? woman in the split-screen bathroom
@@ -564,8 +569,7 @@ CLIP = {
     "fujia": (48.85, 2.55),           # braided close-up with red item, smiling [high]
     "tiandi": (24.9, 2.5),            # lilac top hugging grandma, family sofa [med]
     "px_stamp": (8.6, 3.1),           # hands cutting apple and cucumber [high]
-    "philips": (59.3, 1.7),           # ? mom in bathroom, smiling close-up [low]
-    "moi_rent": (1.4, 3.3),           # ? long hair woman kissing cat [low]
+    "moi_rent": (6.5, 1.8),           # the mother, family sofa shot only
     "drcare": (1.9, 3.5),             # hand reaching, hand over hand close-up [med]
     "darlie": (0, 2),                 # ? fingertip tapping product box [low]
     "googlemini": (4.1, 3.4),         # blue sweater close-up on sofa [high]
@@ -580,7 +584,6 @@ CLIP = {
     "lbion": (7, 4),                  # open palm, then cupped hands with water [high]
     "funai": (9.8, 2),                # ? hand pressing a glowing button (ends on the formula graphic) [low]
     "sks": (82.6, 2.8),               # ? mom holding the baby (wide family shot) [low]
-    "stokke": (135.2, 3.6),           # mom in cream by the stroller [med]
     "chaoyang": (0.3, 3.4),           # mom helping her son write [med]
     "lima": (34.3, 2.4),              # woman in orange overall sniffing a spice jar [med]
     "zhang": (22.1, 2.3),             # hand grasping the soap, then lathering [med]
@@ -588,7 +591,6 @@ CLIP = {
     "ntpc": (5.1, 2.5),               # ? volunteer in pink vest swiping a card [low]
     "taiyen": (21.9, 3),              # ? woman jogging on the bridge (back view) [low]
     "dennai": (8, 3.2),               # mom in pink with her daughter, OK sign [med]
-    "chen_ad": (36.7, 2.2),           # main character face close-up [med]
     "brands_xb": (0.01, 2),           # cupped hands, then the cup in her hands [med]
     "bedworld": (3.3, 2.4),           # woman in beret laughing on the bed [med]
     "judge": (154.2, 3.4),            # young woman in white blouse at the restaurant table [med]
@@ -609,8 +611,7 @@ CLIP = {
     "loreal": (0.6, 1.0),             # hand holding the tube (celeb: no face)
     "yungshin": (19.52, 2),           # ? caregiver in blue uniform smiling at the elder [low]
     "happygo": (29.7, 3.6),           # mum in beige dress with her son at the HAPPY GO kiosk [med]
-    "huggies": (10.2, 3),             # hand stroking the baby's skin [high]
-    "jueshi": (2.85, 1.3),            # hand holding the apple (celeb: no face)
+    "huggies": (11.0, 2.8),           # hand stroking the baby's skin only [high]
     "omnia": (14.25, 3),              # hands turning the MagSafe stand, tapping the phone [med]
     "tfc": (28.3, 3.25),              # wife with long curls smiling beside her husband [high]
     "benq_trevolo": (73.15, 2.95),    # mum with ponytail and daughter with the tablet on the bed [med]
@@ -620,7 +621,6 @@ CLIP = {
     "inada": (4.4, 3),                # wife in apron on the husband's back, then her close-up [high]
     "huayang": (26.5, 1.7),           # ? woman in light green top at the hotpot table [low]
     "buffalo": (196.95, 3.5),         # hands pressing and turning the lid knob [high]
-    "fuji": (13.95, 2.9),             # ? body-double hand and thigh, then the leg massager [low]
     "amway_bruno": (44.8, 3),         # hands pouring the drink into the glass [high]
     "anxin": (4.85, 3.8),             # young wife in pink cardigan beside her husband [med]
     "bodyshop": (77, 3.5),            # mum with long curls on the sofa, texting then calling [med]
@@ -629,6 +629,8 @@ CLIP = {
     "coco": (14.1, 2.25),             # woman in pink cardigan with bubble tea in the crowd [med]
     "wra": (160.6, 3.2),              # woman in pink sports top drinking by the lake [med]
     "pizzahut": (0.6, 3.3),           # ? two young women with pizza in the front row [low]
+    "kige": (69.9, 1.2),              # her face only
+    "amway_pot": (7.0, 2.4),          # hands lifting the lid, before the cut
 }
 for _w in WORKS:
     if _w["key"] in CLIP:

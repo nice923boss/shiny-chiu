@@ -107,6 +107,7 @@
   .back__grid figure { position: relative; overflow: hidden; background: var(--paper); }
   .back__grid figure:first-child { grid-row: span 2; }
   .back__grid img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .back__grid img.whole { object-fit: contain; }
 
   .back__stats {
     display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -171,13 +172,15 @@
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
   // pick the smallest stored width that still covers the target, else the largest one
+  // full-body poses the artist wants uncropped (her feet must stay in frame)
+  const WHOLE = ['s-yoga-dancer'];
   const img = (slug, want, alt) => {
     const i = IMG[slug];
     if (!i) return '';
     const ws = (i.widths || []).slice().sort((a, b) => a - b);
     const w = ws.find((x) => x >= want) || ws[ws.length - 1];
     const f = i.focus || [50, 50];
-    return '<img src="assets/img/' + slug + '-' + w + '.webp" alt="' + esc(alt || i.cap || S.name) + '" style="object-position:' + f[0] + '% ' + f[1] + '%;background:' + (i.color || '#ccc') + '" decoding="async">';
+    return '<img' + (WHOLE.includes(slug) ? ' class="whole"' : '') + ' src="assets/img/' + slug + '-' + w + '.webp" alt="' + esc(alt || i.cap || S.name) + '" style="object-position:' + f[0] + '% ' + f[1] + '%;background:' + (i.color || '#ccc') + '" decoding="async">';
   };
 
   const spec = [['身高', P.height, 'cm']];

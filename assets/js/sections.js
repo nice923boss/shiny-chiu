@@ -152,7 +152,7 @@
     else if (it.id === 'print') shots = ['p-cape-1', 'p-rouge-1', firstOfSet('editorial'), firstOfSet('qipao'), firstOfSet('bridal')].map((s) => M.imgShot(s, big));
     else if (it.id === 'special') shots = ['s-yoga-red', 's-golf-swing', 'q-headpiece', 'c-rouge'].map((s) => M.imgShot(s, big));
     // ad / screen: curated stills of her (work posters often show co-stars or products)
-    else if (it.id === 'ad') shots = ['x-uniqlo', 'x-rinnai', 'x-cabin-1', 'x-beauty', 'x-blouse'].map((s) => M.imgShot(s, big));
+    else if (it.id === 'ad') shots = ['x-uniqlo', 'x-rinnai', 'x-exec', 'x-beauty', 'x-blouse'].map((s) => M.imgShot(s, big));
     else if (it.id === 'screen') shots = ['x-drama-2', 'c-night', 'x-drama-1', 'c-blonde', 'c-poster'].map((s) => M.imgShot(s, big));
     else shots = it.picks.map((k) => WORK[k] && M.shot(WORK[k], big));
     return shots.filter(Boolean);
@@ -320,7 +320,6 @@
       if (!w) return;
       const box = $('.fcard__inner', c);
       if (w.loop) App.loopOn(box, w.loop);
-      else App.ytPreviewOn(box, w);
     });
 
     const now = $('#featNow'), bar = $('#featBar');
@@ -411,10 +410,10 @@
 
   // ================================================================== ROLES
   const ROLE_EN = {
-    mom: 'Wife & Mother', ol: 'Urban Professional', cabin: 'Flight Attendant', pro: 'Specialist',
+    mom: 'Wife & Mother', ol: 'Urban Professional', pro: 'Specialist',
     sport: 'Sport & Motion', period: 'Period', special: 'Character',
   };
-  const ROLE_SET = { mom: 'still', ol: 'still', cabin: 'still', pro: 'still', sport: 'sport', period: 'qipao', special: 'character' };
+  const ROLE_SET = { mom: 'still', ol: 'still', pro: 'still', sport: 'sport', period: 'qipao', special: 'character' };
 
   App.modules.push(function roles() {
     const ids = Object.keys(L.roles);

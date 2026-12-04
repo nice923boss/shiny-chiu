@@ -1772,52 +1772,6 @@
     36.6
    ]
   },
-  "x-cabin-1": {
-   "sig": 816482,
-   "w": 1440,
-   "h": 1920,
-   "widths": [
-    480,
-    960,
-    1440
-   ],
-   "focus": [
-    71.4,
-    21.7
-   ],
-   "color": "#9c8d85",
-   "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAADQBACdASoSABgAPu1oqk+ppaOiKA1RMB2JZQDKABGHuab7p9eMINMsB81YntKegAD875JkmChqBcc6qBQqjNrvEvi687W2GKWHS4F8dCA5bX/+g7SN7d9/rx7j8+ygboeM+SuEB8IwYy4P3KYIoRpcM3xvYcd3cuiagC8jjpxhShl8rAJvKfP5us/dW1YgOLKGlBVA8QxQAA==",
-   "set": "still",
-   "key": null,
-   "cap": "空服員造型",
-   "auto_focus": [
-    71.4,
-    21.7
-   ]
-  },
-  "x-cabin-2": {
-   "sig": 846038,
-   "w": 1440,
-   "h": 1920,
-   "widths": [
-    480,
-    960,
-    1440
-   ],
-   "focus": [
-    55.2,
-    16.4
-   ],
-   "color": "#91857f",
-   "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBQCdASoSABgAPu1oqVAppiOiqA1RMB2JZwDGQBE2U0novT/ZE1SNICNM6JYiJ2/UgAAA/rIzO/e9KJJR60CdfHqaLea+C9m0CZrGoO2ZFkodkZDMcl5am0JSqCmOdHdDRPz+Z3A6ZOTlRvD5eNTQid7iHWCpKDmX3OUw3ANwvINsc10BQsM7lwrMRQLK+wAAAA==",
-   "set": "still",
-   "key": null,
-   "cap": "空服員造型",
-   "auto_focus": [
-    55.2,
-    16.4
-   ]
-  },
   "x-exec": {
    "sig": 4071073,
    "w": 6000,
@@ -2231,6 +2185,118 @@
     54.8,
     22.9
    ]
+  },
+  "w-pome": {
+   "sig": 254777,
+   "w": 1600,
+   "h": 1200,
+   "widths": [
+    480,
+    960
+   ],
+   "focus": [
+    72.0,
+    25.0
+   ],
+   "auto_focus": [
+    72.5,
+    30.7
+   ],
+   "color": "#7e6c65",
+   "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAABQBQCdASoYABIAPu1sq1EppaOiqAqpMB2JQBOmW03oAVdXh97aczw2UkBD8zLmwDyg+uYA/tJiEtHEUmTwPk6MwB7SMytrJfSPJEvhV3WdI3mteGqfVYlss0bkogf+P1Gd1DU+QTPe0A/2YxCUpSeg8kHbhEtTWGsUcluOwOhYMbAg3rSvunIX2UKK6vqZplOwom0VoDh5iW1HDmk/uXhzlheRS/Xhqdrux7474+/5uBUuc1Z3HdRprJqGAAAA",
+   "set": "work",
+   "key": "pome",
+   "cap": "Panasonic PoME｜鏡週刊報導"
+  },
+  "w-taiyen": {
+   "sig": 158733,
+   "w": 1040,
+   "h": 1040,
+   "widths": [
+    480,
+    960
+   ],
+   "focus": [
+    60.0,
+    45.0
+   ],
+   "auto_focus": [
+    35.5,
+    25.6
+   ],
+   "color": "#d0d4d3",
+   "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAADwBQCdASoYABgAPu1krE6ppaSiKA1RMB2JQBgfpDE/wED/zgSfyYKKL8uhdGrzcDVesWButKNQAAD+x1lYEVNzEYDFunaZFzPQgNokmd9oFuKbii/WfzRMS2VvQCsfYig1uY9EVuEDr2iVfLXiqmGXwo334sbLq19H1cgb7rEroXo+VLI7aT6vKd0r/NGYeyRO5+ZLWG2ziVD8MzoA36w75FXK3Zx+jjgUkUot3V05Nz+2NHMvaXt90AA=",
+   "set": "work",
+   "key": "taiyen",
+   "cap": "台鹽生技｜平面"
+  },
+  "w-smarter": {
+   "sig": 123393,
+   "w": 1199,
+   "h": 920,
+   "widths": [
+    480,
+    960,
+    1199
+   ],
+   "focus": [
+    49.0,
+    40.0
+   ],
+   "auto_focus": [
+    49.2,
+    45.6
+   ],
+   "color": "#ded2cd",
+   "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABQBQCdASoYABIAPu1ur1IppiQiqAgBMB2JQBdhxAACPfntdq3KwG4aMoUOlZXcnDpL1gAA/vBHCdfNbtu5AJUbR2WqmY0k+Y/VgDiZBKzEoFHlSfIoqIXPb7fBZ2ujZuwXz5+iOTUDBJ99sadmwy4hjyuIIXLjyuIIYMEGo++xwwfNOFJs+0mJcAA=",
+   "set": "work",
+   "key": "smarter",
+   "cap": "SPA 減壓按摩課程｜平面"
+  },
+  "w-eva-ig": {
+   "sig": "261686|None|(0, 31.7, 100, 61.9)",
+   "w": 1080,
+   "h": 608,
+   "widths": [
+    480,
+    960
+   ],
+   "focus": [
+    72.5,
+    34.7
+   ],
+   "auto_focus": [
+    72.5,
+    34.7
+   ],
+   "color": "#403837",
+   "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAACwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JZQAAPKvNlPXVwhiCwAD+zrSvi3O8OobKKhOKzNbsARZHm6kEWvJoUcFj4M/2W5z6HoZUywVMX8cxr6cgeylciiQZJmK4QCKlt+i6M2P58lMcgwrfjMPdvI5RygAA",
+   "set": "work",
+   "key": "eva_usa",
+   "cap": "長榮航空｜官方 Instagram"
+  },
+  "w-eva-web": {
+   "sig": "243883|None|(0, 7.2, 100, 59)",
+   "w": 1125,
+   "h": 1006,
+   "widths": [
+    480,
+    960,
+    1125
+   ],
+   "focus": [
+    69.5,
+    22.9
+   ],
+   "auto_focus": [
+    69.5,
+    22.9
+   ],
+   "color": "#473e3d",
+   "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABwBACdASoYABUAPu1qrlCppaQiqAqpMB2JYwC3uA6zU2eQG7Kw7u9BaU6aQAD+q7LUFbGF9rUQkxwaNW0D9xe4A1nAlVEC+8W1XlQ7U3yR+zmafb3hzJSKrr0XBQCOFhsAXAah51dB7DuCcM4wN05JL03sOkX3HrUu9oVrl3T/PxbQY9SQXC1DITvc6sWyAAA=",
+   "set": "work",
+   "key": "eva_usa",
+   "cap": "長榮航空｜官方網站"
   }
  },
  "clips": {
@@ -2445,7 +2511,8 @@
    "hd": null,
    "loop_kb": 187,
    "poster_widths": [
-    480
+    480,
+    960
    ],
    "pw": 960,
    "ph": 540,
@@ -2565,12 +2632,13 @@
    "dur": 2.8,
    "best_t": 8.9,
    "score": null,
+   "crop": null,
    "loop": "assets/video/wuming.mp4",
    "hd": null,
    "loop_kb": 103,
    "poster_widths": [
     480,
-    854
+    960
    ],
    "pw": 854,
    "ph": 472,
@@ -2733,64 +2801,66 @@
    "src_w": 1920,
    "src_h": 1080,
    "src_dur": 90.14,
-   "start": 67.0,
-   "dur": 3.5,
-   "best_t": 68.75,
+   "start": 68.5,
+   "dur": 2.0,
+   "best_t": null,
    "score": null,
+   "crop": null,
    "loop": "assets/video/pome.mp4",
    "hd": null,
-   "loop_kb": 172,
+   "loop_kb": 100,
    "poster_widths": [
     480,
     960
    ],
-   "pw": 1920,
-   "ph": 1080,
+   "pw": 1600,
+   "ph": 1200,
    "focus": [
-    42.2,
-    37.1
+    72.0,
+    25.0
    ],
-   "color": "#8a8c8a",
-   "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAQBACdASoYAA4APu1kqk4ppaQiMAgBMB2JYwC2yBjeIqgVChVZJnwG8AD+50EvmgA9DZdXeSOrN/b+hjAazqrQc50OD581uDYe5UfZ0cqF64AYJ6Qs+86Nz9mIloduz1LOycQ1sY9HdmGW8ZSUDZw/Sow6Q5sjNz6FOZhrQFKNyfWIl9BhouBML02dZAAA"
+   "color": "#7e6c65",
+   "lqip": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAABQBQCdASoYABIAPu1sq1EppaOiqAqpMB2JQBOmW03oAVdXh97aczw2UkBD8zLmwDyg+uYA/tJiEtHEUmTwPk6MwB7SMytrJfSPJEvhV3WdI3mteGqfVYlss0bkogf+P1Gd1DU+QTPe0A/2YxCUpSeg8kHbhEtTWGsUcluOwOhYMbAg3rSvunIX2UKK6vqZplOwom0VoDh5iW1HDmk/uXhzlheRS/Xhqdrux7474+/5uBUuc1Z3HdRprJqGAAAA"
   },
   "weider": {
    "sig": 5493482,
    "src_w": 1920,
    "src_h": 1080,
    "src_dur": 30.09,
-   "start": 21.4,
-   "dur": 5,
-   "best_t": 23.9,
+   "start": 25.0,
+   "dur": 1.8,
+   "best_t": 26.0,
    "score": null,
-   "crop": "crop=1920:818:0:130",
+   "crop": "crop=1920:816:0:132",
    "loop": "assets/video/weider.mp4",
    "hd": null,
-   "loop_kb": 190,
+   "loop_kb": 71,
    "poster_widths": [
     480,
     960
    ],
    "pw": 1920,
-   "ph": 818,
+   "ph": 816,
    "focus": [
-    72.3,
-    32.1
+    52.2,
+    29.4
    ],
-   "color": "#8c7563",
-   "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAACwBACdASoYAAoAPu1kqU2ppaQiMAgBMB2JZACdMoR1sCXFSAA0fcXbJtCHTNIAAP35t7gViZDZlUmI+K44dMYaiopmKZN3zZX1ZOIlMT0sL8/2FPr8PfoWDvuog8fzQHhzmk9q5ryU40PwcgrzEiV6YmTngBc7n7lc492onuh8ajZhZWVk4wAA"
+   "color": "#7d6754",
+   "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoYAAoAPu1iqk2ppaQiMAgBMB2JYgCdABujw6kMmT1DWKfBAAD+wEOVKjXrQrorC4sQf15U28oLWxxf+12271NXqlEDibQQYpLlU7U5OtxQ4bWjMtxTaFXy1Hb0TRD21uNxjir7nDDE+tCnhVnK9O/0PGCkwAAA"
   },
   "px_bread": {
    "sig": 8423001,
    "src_w": 1920,
    "src_h": 1080,
    "src_dur": 30.12,
-   "start": 4.0,
+   "start": 5.8,
    "dur": 2.2,
-   "best_t": 5.1,
+   "best_t": 6.0,
    "score": null,
+   "crop": null,
    "loop": "assets/video/px_bread.mp4",
    "hd": null,
-   "loop_kb": 97,
+   "loop_kb": 105,
    "poster_widths": [
     480,
     960
@@ -2798,11 +2868,11 @@
    "pw": 1920,
    "ph": 1080,
    "focus": [
-    8.3,
-    89.9
+    47.0,
+    25.6
    ],
-   "color": "#707473",
-   "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBOmUDX/wDo0TlCdYVVZcCcAAP7rZ7uZtypQ6lpcUK3MrzDwxl642FCTrHD8lYnREZxHAb6be5EpeVtFwGjy7KGpYBSUOvKyhT6PX1oTDxqLUetn8Bsu0wVIlY0XsP9lzdF/4cKfXRwkCFF4zwUH7NP9eVbVUxRYlK96MsAAAA=="
+   "color": "#7d7876",
+   "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JaACdMoAChVq+a5yGzSlSXHAA/rD2AKz6bYMExeJaQ0CKofpRfuouas21tlN1Mnpr/surszqchG2zfcAc7pzwrc7mpfmbHuNW7k9LC1ZlV5ZWgTJeBCD5kN0zZKeoJs51Re0ZzYNWxZGSkeCgq3QAAAA="
   },
   "aov": {
    "sig": 20852972,
@@ -2934,13 +3004,14 @@
    "src_w": 1920,
    "src_h": 1080,
    "src_dur": 96.34,
-   "start": 86.0,
-   "dur": 5.0,
-   "best_t": 88.5,
-   "score": 0.9,
+   "start": 69.9,
+   "dur": 1.2,
+   "best_t": 70.2,
+   "score": null,
+   "crop": null,
    "loop": "assets/video/kige.mp4",
    "hd": null,
-   "loop_kb": 200,
+   "loop_kb": 35,
    "poster_widths": [
     480,
     960
@@ -2948,11 +3019,11 @@
    "pw": 1920,
    "ph": 1080,
    "focus": [
-    45.8,
-    77.1
+    39.2,
+    39.9
    ],
-   "color": "#9b8f8d",
-   "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JYwCsAYyKusQCZjl+S9rkhsRs9AD+05i4dWdTwDCrcZLKLBzCF7MCIyeapUnSwS8/jZ7NTMxKaHBpTyZgMWLVVi+t3pxOPVm/z2Qnbl7rQ+zkEReetv96GxudqoB9fNGIiwC/VvgRAz+2DDS9fTSegLka8UcLN99iunab53kaX69y9jIAAA=="
+   "color": "#beb6b4",
+   "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwAwCdASoYAA4APu1iqU2ppaQiMAgBMB2JZQC+SCFQ8l+3nhIRaCkAAP7wkxIa/bTbW/aSjtIgo5AUCpJgq58J5XPyzPYZisOdwSru1+3sn/29Rl0eeM44gnmNzpFZ/mPR6vkTVu8VqBhqCLoEDn/qkS7Vc3bKAAA="
   },
   "miaoershu": {
    "sig": 7764708,
@@ -3179,22 +3250,26 @@
    "src_w": 1920,
    "src_h": 1080,
    "src_dur": 30.09,
-   "start": 9.2,
-   "dur": 4.5,
-   "best_t": 11.45,
+   "start": 29.0,
+   "dur": 0,
+   "best_t": 29.0,
    "score": null,
-   "loop": "assets/video/eva_usa.mp4",
+   "crop": null,
+   "loop": null,
    "hd": null,
-   "loop_kb": 102,
+   "loop_kb": 0,
    "poster_widths": [
     480,
     960
    ],
    "pw": 1920,
    "ph": 1080,
-   "focus": null,
-   "color": "#4c484a",
-   "lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAwCdASoYAA4ALrV2u12jqampiYC0SzgABSX6buOBp6AA/uWeLUFq3qTPjfSNt+ZUG/syo1VnfYkCRYj/Nq3X6vAgAA=="
+   "focus": [
+    8.2,
+    39.0
+   ],
+   "color": "#3e3833",
+   "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACwAwCdASoYAA4APu1iqk2ppaQiMAgBMB2JZQAARUZlDo71kU08AAD+6SHT4pQrGqWd72YE5t1uVzueIS+zZu33RwKrDzgogIceQ5V4KGC+WvL+CWxp7/Zfl1upDqh0u9lKwuB5ttIAAA=="
   },
   "trplus": {
    "sig": 3386291,
@@ -3456,56 +3531,6 @@
    "color": "#6e6762",
    "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQAGcoyEVoBObkJkDtVpT4JB94AD+rArcrtG3xBIhU63jysHV8xvLxGv0V1uO4F4n8GHC7JyUsGQ/fJUE8gUJ91T71pACqGIV5rpLu/70L2RNJMX30pcSW+Oj6mfh9ygpwRDgmku/ZKHggLQIBwBpqMKbYrIyInlOHLl3Xrs6NQ8Xzb4HuwfUYXEWP0AA"
   },
-  "mv_amber": {
-   "sig": 77814273,
-   "src_w": 1920,
-   "src_h": 1080,
-   "src_dur": 360.14,
-   "start": 36.3,
-   "dur": 2.0,
-   "best_t": 37.3,
-   "score": null,
-   "loop": "assets/video/mv_amber.mp4",
-   "hd": null,
-   "loop_kb": 134,
-   "poster_widths": [
-    480,
-    960
-   ],
-   "pw": 1920,
-   "ph": 1080,
-   "focus": [
-    41.7,
-    43.4
-   ],
-   "color": "#535b6b",
-   "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAADQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdMoMxg0kpVFHAJUkaJcdVvUyYQAD9dWqqonlbCzmHYOypM65IibNyOc5Vcnj25hnh5W1is6QIceRjvy2PYauMmNETl0Zo60AYhJo3yPY19kZ0grXkPx077Ji3metNf2JLRBCOxN0OM1UbLlQs+ZPELn6xx6tk4W0qylRb9F8i/zv+TzMSPckIxn88uD8sa9tEqEBKiIR5XMagAA=="
-  },
-  "mv_vision": {
-   "sig": 18605085,
-   "src_w": 640,
-   "src_h": 360,
-   "src_dur": 317.49,
-   "start": 136.7,
-   "dur": 2.5,
-   "best_t": 137.95,
-   "score": null,
-   "loop": "assets/video/mv_vision.mp4",
-   "hd": null,
-   "loop_kb": 44,
-   "poster_widths": [
-    480,
-    640
-   ],
-   "pw": 640,
-   "ph": 360,
-   "focus": [
-    54.1,
-    43.6
-   ],
-   "color": "#363936",
-   "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAACQBACdASoYAA4APu1iqk4ppaQiMAgBMB2JZwDE2CP4fRFHIotVpUCXuDzgmwAA/oP9mHG6fm40JPnibARD7BoqAMg5WN6LhzyEyIbOumJr93RBYfvCtvoc8+ZoH4DTEChlXsbcrMdttPLq4gy4OzBAAAA="
-  },
   "mv_rainie": {
    "sig": 95821319,
    "src_w": 1920,
@@ -3705,12 +3730,13 @@
    "dur": 3.4,
    "best_t": 13.549999999999999,
    "score": null,
+   "crop": null,
    "loop": "assets/video/centrum.mp4",
    "hd": null,
    "loop_kb": 172,
    "poster_widths": [
     480,
-    854
+    960
    ],
    "pw": 854,
    "ph": 474,
@@ -3783,7 +3809,7 @@
    "loop_kb": 48,
    "poster_widths": [
     480,
-    854
+    960
    ],
    "pw": 854,
    "ph": 402,
@@ -3800,12 +3826,13 @@
    "dur": 4,
    "best_t": 9.0,
    "score": null,
+   "crop": null,
    "loop": "assets/video/lbion.mp4",
    "hd": null,
    "loop_kb": 113,
    "poster_widths": [
     480,
-    854
+    960
    ],
    "pw": 854,
    "ph": 476,
@@ -4005,31 +4032,6 @@
    "color": "#9da488",
    "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JagC7ABeDi8/efmyYdWoxAADOPJZa9LMyVU6iIzMYcOIoSuOAblTQkdXuRDp8CtKwW/3+d1oJtVQcojPMN1n+iM2VVdN8VQ8FxabSmDQ+nPrhGf/gjE/azufB4LAvR+306zzNGVDXre2qWOrpCqZkFK9QfOvLQ/2IFAikQAA="
   },
-  "stokke": {
-   "sig": 173491416,
-   "src_w": 3840,
-   "src_h": 2160,
-   "src_dur": 181.81,
-   "start": 135.2,
-   "dur": 3.6,
-   "best_t": 137.0,
-   "score": null,
-   "loop": "assets/video/stokke.mp4",
-   "hd": null,
-   "loop_kb": 206,
-   "poster_widths": [
-    480,
-    960
-   ],
-   "pw": 3840,
-   "ph": 2160,
-   "focus": [
-    34.9,
-    50.9
-   ],
-   "color": "#7b8676",
-   "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAwBACdASoYAA4APu1iqU2ppaQiMAgBMB2JZgCo9Bikr9b4aYrGaEOeTAAA/o0vNb36LJjkvZiBZ++EURBwvpaVd5IWohTYLYuwfEf3bt9et2575IS+rhP50XxLzrMvBLQBTQkjXq90CH6nwHYA4cKLzV5YFC7RPhBMe4bIslbRSuOMrx3Q2vZffvrcBLf/5AZv7h3+/w7UqgAA"
-  },
   "yungshin": {
    "sig": 7543201,
    "src_w": 1920,
@@ -4185,13 +4187,14 @@
    "src_w": 1920,
    "src_h": 1080,
    "src_dur": 30.09,
-   "start": 10.2,
-   "dur": 3,
-   "best_t": 11.7,
+   "start": 11.0,
+   "dur": 2.8,
+   "best_t": 12.4,
    "score": null,
+   "crop": null,
    "loop": "assets/video/huggies.mp4",
    "hd": "assets/video/huggies-hd.mp4",
-   "loop_kb": 55,
+   "loop_kb": 53,
    "poster_widths": [
     480,
     960
@@ -4199,8 +4202,8 @@
    "pw": 1920,
    "ph": 1080,
    "focus": null,
-   "color": "#c5b4bf",
-   "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACQAwCdASoYAA4ALrV2u12jqampiYC0SygE6AHo6Qm3ZhDMNImAAP7rHFez5A2kUA0I5NzG+xzdpFZgjcnhk2cGnUpUcAYUO4CDWdTcktJbT//GAAA="
+   "color": "#c7b9c5",
+   "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACwAwCdASoYAA4APu1krU2ppaSiMAgBMB2JYwC7AGYRiK1GbjQ6AAD+90E0oKLpR2B21L/COTfIOHSmnWf9jJtsB+bEUernW3pnAg4uvTZwxvdJ4DGdH/fAAAA="
   },
   "biore_spray": {
    "sig": 3891473,
@@ -4256,23 +4259,26 @@
    "src_w": 3840,
    "src_h": 2160,
    "src_dur": 42.61,
-   "start": 2.85,
-   "dur": 1.3,
-   "best_t": 3.5,
+   "start": 9.0,
+   "dur": 0,
+   "best_t": 9.0,
    "score": null,
    "crop": null,
-   "loop": "assets/video/jueshi.mp4",
+   "loop": null,
    "hd": null,
-   "loop_kb": 40,
+   "loop_kb": 0,
    "poster_widths": [
     480,
     960
    ],
    "pw": 3840,
    "ph": 2160,
-   "focus": null,
-   "color": "#b4c8ba",
-   "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JYgC7MoADP4JeowWwhzKja6AAAP7tfAJ8fMW/aOkcaYM+m7NtE34zQMnf9VG6tp5KPglL8gl+I79f8FwSRkYnl9oVRMh54AA="
+   "focus": [
+    24.4,
+    9.6
+   ],
+   "color": "#585346",
+   "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBACdASoYAA4APu1iqU2ppaQiMAgBMB2JZQC7MoAC2+OgIG/nJkMqbwAA/bDlzVrlzlImp7i4KqBCoI+HQw0eHqweI3V6NMc7r76vNSnYnANHGb/8ppE4ywDFo6XDPjBttvSK8YbBjLdfITwM8RhAAAA="
   },
   "linfengying": {
    "sig": 3830963,
@@ -4375,12 +4381,13 @@
    "dur": 2.5,
    "best_t": 6.35,
    "score": null,
+   "crop": null,
    "loop": "assets/video/ntpc.mp4",
    "hd": null,
    "loop_kb": 83,
    "poster_widths": [
     480,
-    854
+    960
    ],
    "pw": 854,
    "ph": 470,
@@ -4445,8 +4452,9 @@
    "src_dur": 35.09,
    "start": 21.9,
    "dur": 3,
-   "best_t": 23.4,
+   "best_t": 31.5,
    "score": null,
+   "crop": null,
    "loop": "assets/video/taiyen.mp4",
    "hd": null,
    "loop_kb": 104,
@@ -4456,9 +4464,12 @@
    ],
    "pw": 1920,
    "ph": 1080,
-   "focus": null,
-   "color": "#949ba7",
-   "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBOg1gAVfN2X5lqs3iVSAAD+0575Auc/jwKz/bKY0TPJxgFnFdrZwh5c4ZcTnCN0dY9X3NIxMu0R6Xn9QRfyYa6tWswgFJ6bglzaRtaUvUCCerPUPNDcWwTny+3bSI6HNB4lM+xX0WV3NwTAAA=="
+   "focus": [
+    43.7,
+    28.6
+   ],
+   "color": "#c5d0da",
+   "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdMoAC8Dajp+57xX5QAP7Utne80qo5T0AWWU3buQ4ZP3oTramg/AsGZ3gohAbmKzdSSncaQl26L+X0PkAJnNDZgE8aeYEBTI8DnNz8+eFUDleJTOtjEzYltxlUJj6FQjConASLDj35+/b3a40dOHUAAA=="
   },
   "benq_trevolo": {
    "sig": 22429028,
@@ -4494,12 +4505,13 @@
    "dur": 2.55,
    "best_t": 50.125,
    "score": null,
+   "crop": null,
    "loop": "assets/video/fujia.mp4",
    "hd": null,
    "loop_kb": 55,
    "poster_widths": [
     480,
-    854
+    960
    ],
    "pw": 854,
    "ph": 480,
@@ -4579,31 +4591,6 @@
    "focus": null,
    "color": "#ad9493",
    "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAQBACdASoYAAwAPu1iqU2ppaOiMAgBMB2JaACdACFWj0eRhIG95rMM4AD+r1T1Aa0+8RNOiLHGtr3otu+Q48yl2YbCfMNLDob3+IhWQSG2M0JhnrfpC5SnMZVlH/KR2llOl+ufsPA9TUg3P22GcCwAAAA="
-  },
-  "chen_ad": {
-   "sig": 33339732,
-   "src_w": 1920,
-   "src_h": 1080,
-   "src_dur": 150.21,
-   "start": 36.7,
-   "dur": 2.2,
-   "best_t": 37.800000000000004,
-   "score": null,
-   "loop": "assets/video/chen_ad.mp4",
-   "hd": null,
-   "loop_kb": 35,
-   "poster_widths": [
-    480,
-    960
-   ],
-   "pw": 1920,
-   "ph": 1080,
-   "focus": [
-    59.3,
-    38.1
-   ],
-   "color": "#232422",
-   "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAwCdASoYAA4APu1Ct1apoqakGAEwHYljAMKAIbvq/Nh21rDvQAD+8Mp2p3lMm/ePbcsiUickftHK81Xha1DVgw1dA+q4zT7JiqIAAAA="
   },
   "meiji": {
    "sig": 4841227,
@@ -4704,26 +4691,26 @@
    "src_w": 1920,
    "src_h": 888,
    "src_dur": 68.45,
-   "start": 59.3,
-   "dur": 1.7,
-   "best_t": 60.15,
+   "start": 60.6,
+   "dur": 0,
+   "best_t": 60.6,
    "score": null,
-   "crop": "crop=1576:688:172:134",
-   "loop": "assets/video/philips.mp4",
+   "crop": null,
+   "loop": null,
    "hd": null,
-   "loop_kb": 48,
+   "loop_kb": 0,
    "poster_widths": [
     480,
     960
    ],
-   "pw": 1576,
-   "ph": 688,
+   "pw": 614,
+   "ph": 622,
    "focus": [
-    68.6,
-    40.5
+    21.3,
+    46.3
    ],
-   "color": "#5a6a7a",
-   "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAADwAwCdASoYAAsAPu1iqU2ppaQiMAgBMB2JQBOgA3RAw1Nfb8mSF08IAPOeY34N9CB71a2rNxOhqZh2stRxCbZ0AafGeIi1jNN2AzDcATwj5dItRprKKQ2NXNpvoNr/GPMPpbY9LgdLryVDW1x2e0wnxTpdWzPq/I/ZSHc5NegYXrFuGKmYdogn+Nfk8lIzgj2szPl4RcAAAA=="
+   "color": "#73859a",
+   "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAAAQBQCdASoYABgAPu1usFIppiSiqAgBMB2JYgCdABEueJVXAqTrYjgzyWRge+Hm/pIAAP7Xmq00QntRKLIuf3aSB6EhzGAHOZFbbWzApNbZqysd5GtVj0VcnGO5xKJkStaZiSlEayBzYl3fe+KiA/ypiAf3d6rhW1HCbmr+cpWxrOdWtV2f7rIxKRNkBF1utp2Rf+HvNEqrXqp4/EC+h+0F8H3GIFsgWJhe4PCcAIAAAA=="
   },
   "bedworld": {
    "sig": 5684038,
@@ -4780,13 +4767,14 @@
    "src_w": 1920,
    "src_h": 1080,
    "src_dur": 30.09,
-   "start": 1.4,
-   "dur": 3.3,
-   "best_t": 3.05,
+   "start": 6.5,
+   "dur": 1.8,
+   "best_t": 21.5,
    "score": null,
+   "crop": null,
    "loop": "assets/video/moi_rent.mp4",
    "hd": null,
-   "loop_kb": 99,
+   "loop_kb": 56,
    "poster_widths": [
     480,
     960
@@ -4794,11 +4782,11 @@
    "pw": 1920,
    "ph": 1080,
    "focus": [
-    50.7,
-    28.1
+    36.4,
+    34.6
    ],
-   "color": "#aea29d",
-   "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwAwCdASoYAA4APu1iqU2ppaQiMAgBMB2JQBOgBCV6Dqk2O5ny6GQAAP6VsxFxbiQyzvpbVw1ks4e0J5i+RCEmqcSe4H1xgUbO433BBj06+r0Cm/jklc19V2r7aIR/f7BRugDLLhZoE3cdeFzO534jM0oj3eZ8gAA="
+   "color": "#877b5d",
+   "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdMoADfzMyIjujNpgljSAA/sItIDilAAzaLj6M6mbGUbEeXcVAEgXA86Yukcqs666dyh7m8Q1EFAg7wmljjYqWiT5HY3rRiYSBdYwzeqyYnzS8OfjTAsMC/yDZun5rXu/34NDnl+MZQLCwIIt0gOyzkwAA"
   },
   "judge": {
    "sig": 90842581,
@@ -4969,22 +4957,23 @@
    "src_w": 1920,
    "src_h": 1080,
    "src_dur": 30.09,
-   "start": 13.95,
-   "dur": 2.9,
-   "best_t": 15.399999999999999,
+   "start": 12.6,
+   "dur": 0,
+   "best_t": 12.6,
    "score": null,
-   "loop": "assets/video/fuji.mp4",
+   "crop": null,
+   "loop": null,
    "hd": null,
-   "loop_kb": 79,
+   "loop_kb": 0,
    "poster_widths": [
     480,
     960
    ],
-   "pw": 1920,
-   "ph": 1080,
+   "pw": 1228,
+   "ph": 842,
    "focus": null,
-   "color": "#6d606d",
-   "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JYgC7ABU2hQJ5KkPvpECAAP6I985nk0NPlVrTLooSa9JSObVruCBbdMCi7/1Q3+aoOXT01LeBkN5a3nDvig6mi77y7ftsRuhaXxuCps/GOUsat4G/uiinPK+H0AAA"
+   "color": "#4f5263",
+   "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAQBACdASoYABAAPu1kq04ppaQiMAgBMB2JYwBV0AcFURTxZvuIAXxAAAD+oWj10C/IygXAKTRwIqOCxZ5aa3oN8RsUHPYWFKcCqkPojDWgh/2O3XN/GZa3vqzj3J0P9b6lqFqQqXX1+7/azYB/6oIEhGwZ1ATB0wwAAA=="
   },
   "googlemini": {
    "sig": 4747401,
@@ -5554,7 +5543,7 @@
    "loop_kb": 160,
    "poster_widths": [
     480,
-    654
+    960
    ],
    "pw": 654,
    "ph": 374,
@@ -5564,6 +5553,29 @@
    ],
    "color": "#a47c62",
    "lqip": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAACQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JagCdMoMYA0h1yn8WHK2oMmPlo3AA+RPDC2Grg/F2SXsKcrvW28nB0fQeUvIHLJDcvEzsilXV86vRQzGHcfiAtMsuTPfpI2UL9STSAFNXK5C10yRv7XWxPXR4HqRnOwAl06+sfUV98XvN5VsekF5y0aHmmWhuhtV078OXlA4bYV3OMSqM+NXjCeqSv18vo5CYCLYg4bU+L/EQeJfykOyE6mlvQ0c9gAA="
+  },
+  "amway_pot": {
+   "sig": 11667503,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 32.48,
+   "start": 7.0,
+   "dur": 2.4,
+   "best_t": 8.2,
+   "score": null,
+   "crop": null,
+   "loop": "assets/video/amway_pot.mp4",
+   "hd": null,
+   "loop_kb": 85,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#8e8e87",
+   "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JYwC7ABa5/9c0i+RMth81msAA/uqVCvZkCYjkTyypg88Nd+NOCNkwn7Y8UPp9J9ZkB3VrcP7RMEUE6BKx4i3031fKv2LsAVYdjHetMDltev6yJdv0C8Eqna6ezotW5wFfFHK5CBRrRPc0PdpwjI/ABqxhNcL0q0AAAA=="
   }
  },
  "hero": {

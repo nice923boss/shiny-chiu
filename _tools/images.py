@@ -10,6 +10,7 @@ Sets
   character  特殊造型
   hand       手部模特兒
   still      廣告劇照
+  work       作品頁專用（不進相簿），含藝人提供、已裁掉平台介面的截圖
 
 Left out on purpose: screenshots with platform UI (Instagram / Facebook / web
 pages), composite cards made for print (MD Card, 手模MDcard, 時裝.jpg,
@@ -119,8 +120,6 @@ IMAGES = [
     # ---------------------------------------------------------------- still
     (r"知性女_\polish_save1.jpg", "x-uniqlo", "still", "uniqlo", "UNIQLO AIRism"),
     (r"知性女_\IMG_4776.PNG", "x-uniqlo-2", "still", "uniqlo", "UNIQLO AIRism｜都市篇"),
-    (r"知性女_\71A976C6-52C8-4C14-99D8-FAD238CB8418.jpg", "x-cabin-1", "still", None, "空服員造型"),
-    (r"知性女_\CB3F5815-A0DB-4FEE-A5CF-50A0FFACCE1C.jpg", "x-cabin-2", "still", None, "空服員造型"),
     (r"知性女_\3859BE06-65BE-4B70-8F67-67D02A84B790.jpg", "x-exec", "still", None, "都會知性｜劇照"),
     (r"知性女_\IMG_6906.jpg", "x-beauty", "still", None, "保養品｜劇照"),
     (r"食品_\IMG_6909.jpg", "x-px-hotpot", "still", "px_hotpot", "全聯火鍋祭"),
@@ -140,6 +139,13 @@ IMAGES = [
     (r"台灣戲劇_\IMG_3900.PNG", "x-drama-1", "still", "dadai", "民視八點檔《大時代》"),
     (r"台灣戲劇_\IMG_3902.PNG", "x-drama-2", "still", "dadai", "民視八點檔《大時代》"),
     (r"試鏡照_\戲名：葉小姐.jpg", "x-queen", "still", "queen", "Netflix《影后》葉小姐"),
+
+    # ---------------------------------------------------------------- work (work page only)
+    (r"補充修改需求\S__124928302_0.jpg", "w-pome", "work", "pome", "Panasonic PoME｜鏡週刊報導"),
+    (r"補充修改需求\S__124928299_0.jpg", "w-taiyen", "work", "taiyen", "台鹽生技｜平面"),
+    (r"補充修改需求\S__124928301_0.jpg", "w-smarter", "work", "smarter", "SPA 減壓按摩課程｜平面"),
+    (r"補充修改需求\S__124928297_0.jpg", "w-eva-ig", "work", "eva_usa", "長榮航空｜官方 Instagram"),
+    (r"補充修改需求\S__124928298_0.jpg", "w-eva-web", "work", "eva_usa", "長榮航空｜官方網站"),
 ]
 
 # Hand-checked overrides, all in percent of the SOURCE image (before CROP).
@@ -157,6 +163,8 @@ CROP = {
     "x-gov-1": (0, 0, 100, 89),
     "x-gov-2": (0, 0, 100, 89),
     "x-gov-3": (0, 0, 100, 89),
+    "w-eva-ig": (0, 31.7, 100, 61.9),
+    "w-eva-web": (0, 7.2, 100, 59),
 }
 
 FOCUS = {
@@ -171,4 +179,7 @@ FOCUS = {
     "x-gov-1": (22, 45),
     "x-gov-2": (46, 55),
     "x-gov-3": (22, 55),
+    "w-pome": (72, 25),
+    "w-taiyen": (60, 45),
+    "w-smarter": (49, 40),
 }

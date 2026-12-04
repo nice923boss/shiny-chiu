@@ -47,6 +47,7 @@ FONT_CJK = r"C:\Windows\Fonts\msjh.ttc"
 IMG_WIDTHS = [480, 960, 1600]
 BIG_WIDTHS = [480, 960, 1600, 2400]          # full-bleed portraits
 BIG_SLUGS = {"p-cape-1", "p-cape-2", "p-rouge-1", "p-white-full"}
+POSTER_WIDTHS = [480, 960]                   # fixed file names the front end builds URLs from
 LOOP_SECONDS = 5.0
 IVORY = (243, 238, 231)
 
@@ -368,33 +369,68 @@ def build_one_clip(w, old, force):
     sig = os.path.getsize(path)
     vw, vh, dur = probe(path)
     hand = "hand" in w["types"] and not w["roles"]
-    if w["clip"]:
+    cover = w["cover"]
+    if not w["preview"] and not w["clip"]:
+        # still only: no loop, so no need to score the whole video
+        t0 = cover[0] if isinstance(cover, tuple) else cover if isinstance(cover, float) else 0.0
+        start, length, best_t, score = t0, 0, t0, None
+    elif w["clip"]:
         start, length = w["clip"]
         best_t, score = start + length / 2, None
     elif old and old.get("sig") == sig and not force:
         start, length, best_t, score = old["start"], old["dur"], old["best_t"], old.get("score")
     else:
         start, length, best_t, score = analyse(path, vw, vh, dur, hand)
-    crop = detect_crop(path, start, length, vw, vh)
     loop = os.path.join(OUT_VID, f"{key}.mp4")
-    same = old and old.get("sig") == sig and old.get("start") == start and old.get("dur") == length and old.get("crop") == crop
-    if force or not same or not os.path.isfile(loop):
-        encode_loop(path, loop, start, length, 640, 28, crop)
-    hd = None
-    if w["feat"]:
-        hd = os.path.join(OUT_VID, f"{key}-hd.mp4")
-        if force or not same or not os.path.isfile(hd):
-            encode_loop(path, hd, start, length, 1280, 26, crop)
-    frame = grab_frame(path, best_t, crop)
-    pws = widths_for(frame.width, [480, 960])
+    hd = os.path.join(OUT_VID, f"{key}-hd.mp4")
+    if w["preview"]:
+        crop = detect_crop(path, start, length, vw, vh)
+        same = old and old.get("sig") == sig and old.get("start") == start and old.get("dur") == length and old.get("crop") == crop
+        if force or not same or not os.path.isfile(loop):
+            encode_loop(path, loop, start, length, 640, 28, crop)
+        if w["feat"]:
+            if force or not same or not os.path.isfile(hd):
+                encode_loop(path, hd, start, length, 1280, 26, crop)
+        else:
+            hd = None
+    else:
+        crop = None
+        for f in (loop, hd):
+            if os.path.isfile(f):
+                os.remove(f)
+        loop = hd = None
+    # cover: float = frame time, (t, l, top, r, b) = frame cropped in source percent,
+    # str = an images.py slug (a still from the shoot); default = middle of the loop
+    focus = None
+    if isinstance(cover, str):
+        src = next(i[0] for i in I.IMAGES if i[1] == cover)
+        frame = patch_and_crop(load_image(os.path.join(C.SRC_ROOT, src)), cover)
+        focus = focus_override(cover)
+        best_t = None
+    elif isinstance(cover, tuple):
+        t, l, top, r, b = cover
+        frame = grab_frame(path, t)
+        frame = frame.crop((round(frame.width * l / 100), round(frame.height * top / 100),
+                            round(frame.width * r / 100), round(frame.height * b / 100)))
+        best_t = t
+    else:
+        if cover is not None:
+            best_t = cover
+        frame = grab_frame(path, best_t, crop)
+    # The front end always asks for -480 and -960: a source under 960 px wide is saved at its own
+    # width under the -960 name (a missing file shows as a broken image on high-DPR phones).
+    for stale in glob.glob(os.path.join(OUT_POSTER, f"{key}-*.webp")):
+        if not stale.endswith(("-480.webp", "-960.webp")):
+            os.remove(stale)
+    pws = POSTER_WIDTHS
     for pw in pws:
         save_webp(frame, os.path.join(OUT_POSTER, f"{key}-{pw}.webp"), pw, 78)
     entry = {
         "sig": sig, "src_w": vw, "src_h": vh, "src_dur": round(dur, 2),
         "start": start, "dur": length, "best_t": best_t, "score": score, "crop": crop,
-        "loop": rel(loop), "hd": rel(hd) if hd else None,
-        "loop_kb": round(os.path.getsize(loop) / 1024), "poster_widths": pws,
-        "pw": frame.width, "ph": frame.height, "focus": face_focus(frame),
+        "loop": rel(loop) if loop else None, "hd": rel(hd) if hd else None,
+        "loop_kb": round(os.path.getsize(loop) / 1024) if loop else 0, "poster_widths": pws,
+        "pw": frame.width, "ph": frame.height, "focus": focus or face_focus(frame),
         "color": avg_color(frame), "lqip": lqip(frame),
     }
     print(f"clip {key:16} {start:7.2f}s +{length}s  score={score}  {entry['loop_kb']}KB")
@@ -416,7 +452,8 @@ def build_clips(only=None, force=False):
     for key in [k for k in m["clips"] if k not in known]:
         del m["clips"][key]
     save_manifest(m)
-    clip_sheets(m, todo)
+    if any(m["clips"][w["key"]]["loop"] for w in todo):
+        clip_sheets(m, todo)
     total = sum(e["loop_kb"] for e in m["clips"].values())
     print("clips:", len(m["clips"]), f"loops {total / 1024:.1f} MB")
 
@@ -427,6 +464,8 @@ def clip_sheets(m, works, per=10):
     rows = []
     for w in works:
         e = m["clips"][w["key"]]
+        if not e["loop"]:
+            continue
         strip = clip_strip(os.path.join(ROOT, e["loop"]))
         label = f"{w['key']}  {w['brand']}｜{w['title']}  [{' '.join(w['types'] + w['roles'])}]  @{e['start']}s"
         rows.append((label, strip))
@@ -614,7 +653,7 @@ if __name__ == "__main__":
         reel_sheet()
     if cmd == "hero" or cmd == "all" and HERO_SHOTS:
         build_hero()
-    if cmd in ("contact", "all"):
+    if cmd == "contact":  # the artist asked to drop the contact background; kept for reuse
         build_contact()
     if cmd in ("og", "all"):
         build_og()
