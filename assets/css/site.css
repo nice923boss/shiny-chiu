@@ -581,6 +581,13 @@ html:not(.is-fine) .intent__thumbs { display: flex; }
 }
 .quick__a i { font-style: normal; font-size: 10px; }
 .quick__a:hover { background: var(--ink); color: var(--ivory); border-color: var(--ink); }
+/* Narrow screens: label on its own line, the four links as an even 2 x 2 grid instead of a ragged wrap.
+   The single row needs about 630px, so the grid takes over below 680px to leave room for wider fonts. */
+@media (max-width: 679px) {
+  .quick { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .quick__label { grid-column: 1 / -1; margin: 0 0 4px; }
+  .quick__a { justify-content: center; padding: 12px 10px; }
+}
 
 /* ================================================================ peek (cursor-trailing preview) */
 .peek { position: fixed; left: 0; top: 0; width: 0; height: 0; z-index: 40; pointer-events: none; }
@@ -855,6 +862,8 @@ html:not(.is-fine) .hands__note { display: none; }
 .tile--loop:hover .tile__box > img, .tile--loop:hover .tile__box > .yt-still { transform: scale(1.05); }
 
 .hands__cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; margin-top: clamp(40px, 5vw, 72px); }
+/* Phones: the two stacked pills share one width instead of ending at different points. */
+@media (max-width: 599px) { .hands__cta .btn { flex: 1 1 100%; justify-content: center; } }
 
 /* hover zoom for GL images only when GL is off */
 html:not(.has-gl) .tile--img img,
