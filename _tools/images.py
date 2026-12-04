@@ -102,7 +102,6 @@ IMAGES = [
     (r"手模_\IMG_9983.PNG", "h-biore-spray", "hand", "biore_spray", "Bioré 水霧防曬"),
     (r"手模_\S__95748209.jpg", "h-biore-uv", "hand", "biore_water", "Bioré UV 防曬"),
     (r"手模_\Albion日本化妝水.jpg", "h-lbion", "hand", "lbion", "日本化妝水"),
-    (r"手模_\IDIO橙纖凍（安心亞）.jpg", "h-idio", "hand", "idio", "IDIO 橙纖凍"),
     (r"手模_\img_2780E.jpg", "h-nivea", "hand", "nivea21", "妮維雅 護手霜"),
     (r"手模_\img_2794__1.jpg", "h-nivea-portrait", "hand", "nivea21", "妮維雅｜平面"),
     (r"手模_\img_1312E.jpg", "h-clorox", "hand", "clorox", "高樂氏 清潔劑"),

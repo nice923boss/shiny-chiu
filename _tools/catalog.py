@@ -86,7 +86,7 @@ W("cht", "中華電信", "HiNet 光世代｜給我一個穩 讓愛更靠近", 20
 W("niangjia", "娘家", "舒芙淨私密益生菌", 2026, "tvc", "health",
   yt="Dp6QrZW7rtk", src=r"食品_\娘家*.mp4")
 W("nivea26", "妮維雅", "630 肌光水乳", 2026, "hand", "beauty", celeb="郭雪芙",
-  yt="RUi8jXOpJu4", feat=14)
+  yt="RUi8jXOpJu4")  # no loop: her face is in every frame
 W("mandarin", "文華東方酒店", "品牌形象", 2026, "film", "travel")
 W("zhaopu", "兆璞建設", "品牌形象", 2026, "film", "estate")
 W("hsbc", "匯豐銀行", "品牌形象", 2026, "film", "estate")
@@ -357,7 +357,7 @@ W("linetoday", "LINE TODAY", "向右一點 精彩多一點｜辦公室篇", 2018
 W("kiwi", "紐西蘭奇異果", "TVC", 2018, "tvc", "food")
 W("wra", "經濟部水利署", "前瞻水環境建設｜未來篇", 2018, "film", "public", yt="A9HonDt2dnA")
 W("biore_cleanse", "Bioré 卸粧", "溫感淨透卸粧精華乳", 2017, "hand", "beauty", celeb="孟耿如",
-  yt="QMjlPk2oSvQ", src=r"手模_\Biore 卸粧*.mp4")
+  yt="QMjlPk2oSvQ")  # no loop: no shot without her face
 W("metro_culture", "台北捷運", "文化節｜關懷禮讓篇", 2016, "film", "travel", yt="vsKgTCqPXeE",
   check="PDF 記為 2017")
 W("cpc", "台灣中油", "微電影", 2016, "film", "public")
@@ -416,7 +416,6 @@ W("bivega", "拜維佳", "B 群發泡錠｜神清氣爽 OL 篇", None, "print tv
 # 2026-12-04 into SRC_ROOT\YouTube, so they get local hover loops too.
 YT_SRC = {
     "cht": r"YouTube\中華電信│HiNet光世代│給我一個穩 讓愛更靠近 (30秒)\*.mp4",
-    "nivea26": r"YouTube\妮維雅630肌光水乳 全新上市🔥雪芙肌膚放閃的秘密 14天透光白 縮毛孔 掃暗黃\*.mp4",
     "sampo_mw": r"YouTube\Sampo🐟蒸烘烤微波爐RE-N205PDW🐟你的【料理長】 料理一手掌握！！\*.mp4",
     "centrum": r"YouTube\2025善存｜益生菌｜邱彩妮_媽媽\*.mp4",
     "qiaohu": r"YouTube\2025巧連智｜巧虎媽｜邱彩妮\*.mp4",
@@ -504,7 +503,8 @@ for _w in WORKS:
 # ---------------------------------------------------------------- loop windows
 # (start s, length s) picked frame by frame so the hover loop shows her, not the
 # lead, a child or the product. Entries marked "?" are a best guess at which
-# person she plays: the artist should confirm them.
+# person she plays: the artist should confirm them. Hand works tagged celeb=
+# show only the hands or the product, never the celebrity (portrait rights).
 CLIP = {
     "niangjia": (0.3, 5),       # ? one of the three women before the doctor card
     "px_hotpot": (3.2, 1.9),    # serving hotpot
@@ -530,7 +530,6 @@ CLIP = {
     "mv_alex": (66.0, 5),       # ? women by the car
     "trplus": (3.3, 2.4),       # close-up, then the wide shot with her at the left
     "katina": (4.05, 2.0),      # hands cutting the bag
-    "biore_cleanse": (14.55, 1.7),  # finger on the eye, pulling a wipe
     "metro_jieke": (51.3, 2.55),    # ? mum in the family selfie
     "dv": (3.8, 1.4),           # pink dress, long hair
     "farglory": (21.25, 2.6),   # orange scarf on the exercise bike
@@ -553,13 +552,13 @@ CLIP = {
     "cht": (12, 2.4),                 # mom in pink apron cooking [med]
     "centrum": (11.85, 3.4),          # ? family dancing, mom on the right, small [low]
     "ndc": (0.6, 2.25),               # ? grey-blue shirt woman seated, then close-up [low]
-    "idio": (5.95, 2),                # hands holding two jelly packs [med]
+    "idio": (2.3, 1.4),               # jelly pack only (celeb: no face)
     "unitedway": (36.1, 3.5),         # yellow shirt close-up talking with 陳柏霖 [med]
     "ty_lotus": (4.65, 2.3),          # white shirt woman with camera in lotus field [high]
     "smarter": (35, 2.8),             # white tee headband woman with cleanser, smiling [high]
     "lienshuo": (31.25, 2.7),         # bun white tee close-up holding papers [high]
-    "biore_spray": (7.45, 2.4),       # hand rubbing shoulder then pressing spray [med]
-    "linfengying": (8.6, 2.1),        # ? hand with milk carton beside face, pouring [low]
+    "biore_spray": (8.45, 1.4),       # hand pressing the spray against the sky (celeb: no face)
+    "linfengying": (9.92, 0.8),       # milk pouring into the glass (celeb: no face)
     "ozio": (26.85, 3),               # headband close-up pressing face, smiling [med]
     "compeed": (4.95, 1.9),           # ? mom cutting vegetables, cut finger [low]
     "fujia": (48.85, 2.55),           # braided close-up with red item, smiling [high]
@@ -577,7 +576,6 @@ CLIP = {
     "weidale": (9.1, 3.8),            # office worker stomach ache then drinking [high]
     "neuter": (0.3, 2.6),             # red sweater waving with boyfriend, family [med]
     "metro_culture": (54.6, 2.9),     # ponytail profile close-up [med]
-    "nivea26": (8.4, 2.5),            # hands pressing lotion on her cheeks, face close-up [med]
     "qiaohu": (20.9, 2.6),            # ? mom reading a picture book to her daughter [med]
     "lbion": (7, 4),                  # open palm, then cupped hands with water [high]
     "funai": (9.8, 2),                # ? hand pressing a glowing button (ends on the formula graphic) [low]
@@ -594,7 +592,7 @@ CLIP = {
     "brands_xb": (0.01, 2),           # cupped hands, then the cup in her hands [med]
     "bedworld": (3.3, 2.4),           # woman in beret laughing on the bed [med]
     "judge": (154.2, 3.4),            # young woman in white blouse at the restaurant table [med]
-    "joyoung": (13.6, 2.4),           # ? hands with the jar and cup (fast cuts) [med]
+    "joyoung": (15.0, 1.3),           # hands with the folding cup [med]
     "ferri": (17.1, 3.6),             # hand reaching for the necklace, ring sliding on [high]
     "kirin": (0.01, 3.1),             # hand grabbing the tea bottle, pouring [med]
     "brands_clam": (14.45, 2.4),      # nurse in green scrubs smiling [med]
@@ -606,13 +604,13 @@ CLIP = {
     "energy": (47.65, 3.4),           # ? wind-power candidate in white suit [low]
     "sampo_mw": (16.55, 3.1),         # hands sprinkling herbs on the fish (vertical video) [high]
     "otrivin": (7.7, 2.45),           # housewife in blue apron, pinching her nose, face close-up [med]
-    "oneboy": (9.71, 2),              # ? body-double hands zipping the pink jacket [low]
+    "oneboy": (10.3, 1.3),            # hand zipping the jacket, arm against the sky (celeb: no face)
     "sampo_oven": (12.6, 3.5),        # hands pushing the tray into the oven, pressing the panel [high]
-    "loreal": (0.22, 2),              # ? hand holding the straightener cable [low]
+    "loreal": (0.6, 1.0),             # hand holding the tube (celeb: no face)
     "yungshin": (19.52, 2),           # ? caregiver in blue uniform smiling at the elder [low]
     "happygo": (29.7, 3.6),           # mum in beige dress with her son at the HAPPY GO kiosk [med]
     "huggies": (10.2, 3),             # hand stroking the baby's skin [high]
-    "jueshi": (11.5, 2.1),            # hands placing strawberries on the cake [med]
+    "jueshi": (2.85, 1.3),            # hand holding the apple (celeb: no face)
     "omnia": (14.25, 3),              # hands turning the MagSafe stand, tapping the phone [med]
     "tfc": (28.3, 3.25),              # wife with long curls smiling beside her husband [high]
     "benq_trevolo": (73.15, 2.95),    # mum with ponytail and daughter with the tablet on the bed [med]

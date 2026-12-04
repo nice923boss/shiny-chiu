@@ -452,8 +452,12 @@
   // ------------------------------------------------------------------ media helpers
   const imgPath = (slug, w) => 'assets/img/' + slug + '-' + w + '.webp';
   const pos = (f) => (f ? f[0] + '% ' + f[1] + '%' : '50% 50%');
+  // YouTube id whose thumbnail and embed may be shown: none for hand works with a
+  // celebrity (portrait rights); those keep only the link out to YouTube
+  const ytPic = (w) => (w.celeb ? '' : w.yt);
   const M = (App.media = {
     pos,
+    ytPic,
     srcset: (i) => i.widths.map((w) => imgPath(i.slug, w) + ' ' + w + 'w').join(', '),
     src: (i, want = 960) => imgPath(i.slug, i.widths.find((w) => w >= want) || i.widths[i.widths.length - 1]),
     ytThumb: (id, t = 'hqdefault') => 'https://i.ytimg.com/vi/' + id + '/' + t + '.jpg',
@@ -477,7 +481,7 @@
           '" style="object-position:' + pos(w.focus) + ';background-color:' + (w.color || '#1d1916') + '"' + lz + ' decoding="async">';
       }
       if (w.images && D.IMG[w.images[0]]) return M.img(w.images[0], { cls: 'fill ' + (o.cls || ''), sizes, alt, eager: o.eager });
-      if (w.yt) {
+      if (ytPic(w)) {
         const t = w.thumb || 'hqdefault';
         const lb = t === 'sddefault' || t === 'hqdefault';
         const set = t === 'maxresdefault' ? ' srcset="' + M.ytThumb(w.yt, 'mqdefault') + ' 320w, ' + M.ytThumb(w.yt, t) + ' 1280w" sizes="' + sizes + '"' : '';
@@ -486,12 +490,12 @@
       }
       return '';
     },
-    hasStill: (w) => !!(w.poster || (w.images && D.IMG[w.images[0]]) || w.yt),
+    hasStill: (w) => !!(w.poster || (w.images && D.IMG[w.images[0]]) || ytPic(w)),
     // {url, lb} of a work's still for floating previews; big = about 960px wide
     shot(w, big) {
       if (w.poster) return { url: w.poster + (big ? '-960' : '-480') + '.webp' };
       if (w.images && D.IMG[w.images[0]]) return { url: M.src(D.IMG[w.images[0]], big ? 960 : 480) };
-      if (w.yt) {
+      if (ytPic(w)) {
         const t = w.thumb || 'hqdefault';
         return { url: M.ytThumb(w.yt, t === 'maxresdefault' && !big ? 'mqdefault' : t), lb: t === 'sddefault' || t === 'hqdefault' };
       }
@@ -510,7 +514,7 @@
     thumbUrl(w) {
       if (w.poster) return w.poster + '-480.webp';
       if (w.images && D.IMG[w.images[0]]) return M.src(D.IMG[w.images[0]], 480);
-      if (w.yt) return M.ytThumb(w.yt, w.thumb === 'maxresdefault' ? 'mqdefault' : w.thumb || 'hqdefault');
+      if (ytPic(w)) return M.ytThumb(w.yt, w.thumb === 'maxresdefault' ? 'mqdefault' : w.thumb || 'hqdefault');
       return '';
     },
   });
@@ -565,7 +569,7 @@
 
   // YouTube preview after a short hover, for works without a local loop
   App.ytPreviewOn = (box, w) => {
-    if (!env.fine || env.file || env.reduced || !w.yt) return;
+    if (!env.fine || env.file || env.reduced || !ytPic(w)) return;
     const host = box.closest('[data-hover-host]') || box;
     let timer = 0;
     host.addEventListener('pointerenter', () => {

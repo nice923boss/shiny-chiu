@@ -279,10 +279,10 @@
     const v = w.hd || w.loop;
     if (v) {
       return '<video src="' + v + '" muted autoplay loop playsinline' + (w.poster ? ' poster="' + w.poster + '-960.webp"' : '') + '></video>' +
-        '<p class="player__tag">片段預覽（無聲）</p>';
+        '<p class="player__tag">' + (w.yt && !yt ? '手部片段（無聲），完整影片請在 YouTube 觀看' : '片段預覽（無聲）') + '</p>';
     }
     if (w.images && IMG[w.images[0]]) return '<div class="player__img">' + M.img(w.images[0], { sizes: '70vw', eager: true }) + '</div>';
-    return '<div class="player__ph"><span>' + esc(App.text.typeText(w)) + '</span><b>' + esc(w.brand) + '</b><small>此作品目前沒有公開影片</small></div>';
+    return '<div class="player__ph"><span>' + esc(App.text.typeText(w)) + '</span><b>' + esc(w.brand) + '</b><small>' + (w.yt ? '完整影片請在 YouTube 觀看' : '此作品目前沒有公開影片') + '</small></div>';
   }
   function body(w) {
     const facts = [];
@@ -293,11 +293,14 @@
     if (w.dur) facts.push(['片長', fmt.dur(w.dur)]);
     if (w.views) facts.push(['觀看', 'YouTube 觀看 ' + fmt.views(w.views) + ' 次（' + SITE.stats.asOf + '）']);
     if (w.note) facts.push(['備註', w.note]);
-    const versions = w.more && w.yt ? '<div class="wm__versions" role="group" aria-label="影片版本">' +
+    const versions = w.more && M.ytPic(w) ? '<div class="wm__versions" role="group" aria-label="影片版本">' +
       '<button type="button" class="chip is-on" data-v="' + w.yt + '">主要版本</button>' +
       w.more.map(([label, id]) => '<button type="button" class="chip" data-v="' + id + '">' + esc(label) + '</button>').join('') + '</div>' : '';
     const links = [];
     if (w.yt) links.push('<a class="btn btn--ghost" href="' + App.yt.watch(w.yt, w.t) + '" target="_blank" rel="noopener">在 YouTube 開啟<span class="btn__arrow">↗</span></a>');
+    // celebrity works are not embedded, so their other cuts become links too
+    if (w.yt && !M.ytPic(w)) (w.more || []).forEach(([label, id]) => links.push('<a class="btn btn--ghost" href="' + App.yt.watch(id, 0) +
+      '" target="_blank" rel="noopener">' + esc(label) + '（YouTube）<span class="btn__arrow">↗</span></a>'));
     (w.alt || []).forEach(([label, url]) => links.push('<a class="btn btn--ghost" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(label) + '<span class="btn__arrow">↗</span></a>'));
     links.push('<button type="button" class="btn btn--ghost" data-copy>複製作品連結</button>');
     const imgs = (w.images || []).filter((s) => IMG[s]);
@@ -323,7 +326,7 @@
       '<a href="#work/' + prev.key + '" data-replace data-step="-1"><span>← 上一件</span><b>' + esc(prev.brand) + '</b></a>' +
       '<span class="wm__pos">' + pad(i + 1) + ' / ' + pad(list.length) + '</span>' +
       '<a href="#work/' + next.key + '" data-replace data-step="1"><span>下一件 →</span><b>' + esc(next.brand) + '</b></a></nav>' : '';
-    App.modal.open('<article class="wm"><div class="wm__player player">' + player(w, w.yt) + '</div>' + body(w) + nav + '</article>', {
+    App.modal.open('<article class="wm"><div class="wm__player player">' + player(w, M.ytPic(w)) + '</div>' + body(w) + nav + '</article>', {
       cls: 'modal--work',
       label: w.brand + ' ' + w.title,
       onClose: (o) => {

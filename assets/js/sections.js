@@ -493,7 +493,7 @@
       ['img', 'h-emerald', 'tall'], ['loop', 'rinnai', 'wide'], ['img', 'h-sg-1', ''], ['img', 'h-oil', ''],
       ['loop', 'esteelauder', 'big'], ['img', 'h-diamond-2', 'tall'], ['img', 'h-jy-ear', ''], ['loop', 'katina', 'wide'],
       ['img', 'h-nivea-portrait', 'tall'], ['img', 'h-lbion', ''], ['loop', 'media_petal', ''], ['img', 'h-711-tea-1', ''],
-      ['loop', 'biore_cleanse', 'wide'], ['img', 'h-bosch-1', ''],
+      ['loop', 'sampo_oven', 'wide'], ['img', 'h-bosch-1', ''],
     ].filter(([k, id]) => (k === 'img' ? IMG[id] : WORK[id] && WORK[id].loop));
     const slugs = TILES.filter((t) => t[0] === 'img').map((t) => t[1]);
 
