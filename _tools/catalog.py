@@ -119,7 +119,8 @@ W("oneboy", "ONE BOY", "冰鋒衣 6.0", 2025, "hand", "fashion", celeb="郭雪�
   yt="JkCbIGS1hH8", feat=13,
   alt=[("雲端影片", "https://drive.google.com/file/d/1MW4Q5PzorkiB_QC1_d3RQoEZceH7gPen/view")])
 W("idio", "IDIO", "橙纖凍", 2025, "hand", "health", celeb="安心亞",
-  yt="JLnJrPMguic", more=[("廣告編舞版", "R2qAwnu1EVk")])
+  yt="JLnJrPMguic", more=[("廣告編舞版", "R2qAwnu1EVk")],
+  preview=False, cover=(6.6, 52, 58, 100, 100))  # thumb holding the sachet, no face
 W("funai", "船井生醫", "burner 極纖錠", 2025, "hand", "health", celeb="林心如",
   yt="iO2LsUuvrZE", feat=10)
 W("chazidang", "茶籽堂", "商品平面・動態", 2025, "hand print", "beauty", note="後製中")
@@ -515,28 +516,28 @@ for _w in WORKS:
 # show only the hands or the product, never the celebrity (portrait rights).
 CLIP = {
     "niangjia": (0.3, 5),       # ? one of the three women before the doctor card
-    "px_hotpot": (3.2, 1.9),    # serving hotpot
+    "px_hotpot": (3.8, 1.4),    # ? family at the table, before the red-jacket man cuts in
     "rinnai": (5.4, 5),         # bath scene, pink bow and shiba
     "jusheng": (40.0, 5),       # kitchen scenes with 溫昇豪
     "hualien": (21.5, 5),       # mum close-up
     "tourism_th": (29.0, 3.5),  # ? woman in the IG photo
-    "pome": (68.5, 2.0),        # ? woman with the man
-    "weider": (25.0, 1.8),      # dancing in the centre
+    "pome": (68.2, 2.0),        # ? woman with the man
+    "weider": (24.85, 1.7),      # dancing in the centre
     "aov": (11.45, 1.4),        # leather jacket, her only close shot
     "omron": (26.0, 3.5),       # mum at the end card
     "hot": (12.75, 1.5),        # passenger in the straw hat
     "shenpu": (25.0, 3.0),      # drinking
-    "sienta": (12.2, 2.4),      # blonde wig
-    "taopan": (84.5, 5),        # ? wife (or the waitress)
+    "sienta": (12.2, 0.85),      # blonde wig in pink, before the car shot
+    "taopan": (83.8, 2.6),        # ? wife (or the waitress)
     "chagall": (38.6, 5),       # mum on the bed
     "mv_michael": (84.0, 2.8),  # ? woman beside 光良
     "mv_joi": (136.0, 5),       # ? birthday party friends
     "mv_rainie": (10.0, 1.8),   # ? friend in the striped top
     "mv_alex": (66.0, 5),       # ? women by the car
-    "trplus": (3.3, 2.4),       # close-up, then the wide shot with her at the left
+    "trplus": (4.8, 3.2),       # wide shot with the man, her at the left, before the caption card
     "katina": (4.05, 2.0),      # hands cutting the bag
     "metro_jieke": (51.3, 2.55),    # ? mum in the family selfie
-    "dv": (3.8, 1.4),           # pink dress, long hair
+    "dv": (4.0, 0.95),           # pink dress, long hair
     "farglory": (21.25, 2.6),   # orange scarf on the exercise bike
     "lpga": (10.85, 1.85),      # white blouse, pink skirt
     "esteelauder": (23.3, 2.8), # dropper on the hand, then rubbing
@@ -545,19 +546,18 @@ CLIP = {
     "eva_skyshop": (11.9, 2.7), # orange lounge
     "wuming": (7.5, 2.8),
     "judicial": (6.5, 2.4),
-    "metro_fresh": (3.0, 2.5),
+    "metro_fresh": (3.8, 2.3),
     "anbu": (7.0, 4.0),
     "ohtrust": (7.5, 2.4),
     "px_bread": (5.8, 2.2),     # ? woman in the blue blouse eating the sandwich
-    "miaoershu": (17.0, 4.5),   # researchers in lab coats
+    "miaoershu": (17.0, 2.5),   # ? two researchers in lab coats, before the product shot
     "sinyi": (19.0, 4.5),       # ? mum in the checked shirt hugging the boy
     "cleverin": (17.0, 1.9),    # ? woman in the split-screen bathroom
-    "fresh": (1.0, 1.45),       # ? long hair, white top, eyes closed
+    "fresh": (1.2, 1.45),       # ? long hair, white top, eyes closed
     # YouTube-only works (windows picked from frame scans; [low] and ? are guesses)
-    "cht": (12, 2.4),                 # mom in pink apron cooking [med]
+    "cht": (11.6, 1.0),                 # mom in pink apron cooking [med]
     "centrum": (11.85, 3.4),          # ? family dancing, mom on the right, small [low]
     "ndc": (0.6, 2.25),               # ? grey-blue shirt woman seated, then close-up [low]
-    "idio": (2.3, 1.4),               # jelly pack only (celeb: no face)
     "unitedway": (36.1, 3.5),         # yellow shirt close-up talking with 陳柏霖 [med]
     "ty_lotus": (4.65, 2.3),          # white shirt woman with camera in lotus field [high]
     "smarter": (35, 2.8),             # white tee headband woman with cleanser, smiling [high]
@@ -571,7 +571,7 @@ CLIP = {
     "px_stamp": (8.6, 3.1),           # hands cutting apple and cucumber [high]
     "moi_rent": (6.5, 1.8),           # the mother, family sofa shot only
     "drcare": (1.9, 3.5),             # hand reaching, hand over hand close-up [med]
-    "darlie": (0, 2),                 # ? fingertip tapping product box [low]
+    "darlie": (0.2, 0.7),                 # fingertip touching the box only
     "googlemini": (4.1, 3.4),         # blue sweater close-up on sofa [high]
     "philips_pot": (88.35, 2.55),     # hands wrapping zongzi [high]
     "marathon": (115.1, 2.6),         # orange sports bra runner leading the pack [med]
@@ -582,7 +582,7 @@ CLIP = {
     "metro_culture": (54.6, 2.9),     # ponytail profile close-up [med]
     "qiaohu": (20.9, 2.6),            # ? mom reading a picture book to her daughter [med]
     "lbion": (7, 4),                  # open palm, then cupped hands with water [high]
-    "funai": (9.8, 2),                # ? hand pressing a glowing button (ends on the formula graphic) [low]
+    "funai": (9.95, 0.85),                # hand pressing the glowing button, before the formula graphic (celeb: no face)
     "sks": (82.6, 2.8),               # ? mom holding the baby (wide family shot) [low]
     "chaoyang": (0.3, 3.4),           # mom helping her son write [med]
     "lima": (34.3, 2.4),              # woman in orange overall sniffing a spice jar [med]
@@ -591,12 +591,12 @@ CLIP = {
     "ntpc": (5.1, 2.5),               # ? volunteer in pink vest swiping a card [low]
     "taiyen": (21.9, 3),              # ? woman jogging on the bridge (back view) [low]
     "dennai": (8, 3.2),               # mom in pink with her daughter, OK sign [med]
-    "brands_xb": (0.01, 2),           # cupped hands, then the cup in her hands [med]
+    "brands_xb": (0.01, 1.7),           # cupped hands only, before the cup shot
     "bedworld": (3.3, 2.4),           # woman in beret laughing on the bed [med]
     "judge": (154.2, 3.4),            # young woman in white blouse at the restaurant table [med]
     "joyoung": (15.0, 1.3),           # hands with the folding cup [med]
     "ferri": (17.1, 3.6),             # hand reaching for the necklace, ring sliding on [high]
-    "kirin": (0.01, 3.1),             # hand grabbing the tea bottle, pouring [med]
+    "kirin": (0.01, 1.35),             # hand reaching for the bottle only
     "brands_clam": (14.45, 2.4),      # nurse in green scrubs smiling [med]
     "selfdrive": (175.4, 3.5),        # pregnant woman close-up smiling [med]
     "tianjiao": (3.1, 2.5),           # ? three women in dresses [low]
@@ -616,7 +616,7 @@ CLIP = {
     "tfc": (28.3, 3.25),              # wife with long curls smiling beside her husband [high]
     "benq_trevolo": (73.15, 2.95),    # mum with ponytail and daughter with the tablet on the bed [med]
     "qgas": (30.3, 3.8),              # wife in beige cardigan on the sofa beside her husband [high]
-    "meiji": (4.55, 2.25),            # top-down stop-motion: her hands typing [med]
+    "meiji": (1.65, 0.75),            # hands opening the notebook only
     "aroma": (12.7, 3.8),             # hands scooping grains, then rice from the pot [high]
     "inada": (4.4, 3),                # wife in apron on the husband's back, then her close-up [high]
     "huayang": (26.5, 1.7),           # ? woman in light green top at the hotpot table [low]
@@ -629,8 +629,13 @@ CLIP = {
     "coco": (14.1, 2.25),             # woman in pink cardigan with bubble tea in the crowd [med]
     "wra": (160.6, 3.2),              # woman in pink sports top drinking by the lake [med]
     "pizzahut": (0.6, 3.3),           # ? two young women with pizza in the front row [low]
-    "kige": (69.9, 1.2),              # her face only
+    "kige": (52.8, 1.85),              # her with the sleeping girl, before the cut
     "amway_pot": (7.0, 2.4),          # hands lifting the lid, before the cut
+    "shengli": (12.1, 4.7),
+    "linetoday": (6.4, 1.15),
+    "carrefour": (8.7, 1.3),          # ? red cardigan beside the man, before the mall scene
+    "ty_women": (3.5, 3.4),           # ? long wavy hair on the phone, then with the clipboard
+    "mv_jj": (572.2, 5.0),            # schoolgirl with the bob at the classroom desk
 }
 for _w in WORKS:
     if _w["key"] in CLIP:
