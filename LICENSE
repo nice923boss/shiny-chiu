@@ -1,0 +1,44 @@
+本 repository 分兩種授權：程式碼用 MIT，內容保留一切權利。
+
+========================================================================
+一、程式碼：MIT License
+========================================================================
+
+適用：assets/css/、assets/js/ 內的程式邏輯（data.js 的資料內容除外）、
+_tools/*.py 的程式邏輯，以及 index.html、comp.html 的版面結構。
+
+MIT License
+
+Copyright (c) 2026 黃政文
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+========================================================================
+二、內容：保留一切權利（All rights reserved）
+========================================================================
+
+適用：assets/img/、assets/video/、og.jpg 的照片與影片；網站上的自我介紹、
+經歷、作品資料、身形資料與聯絡方式（含 assets/js/data.js、_tools/ 內的
+資料欄位）；以及各廣告、影片的畫面。
+
+著作權與肖像權屬邱彩妮 Shiny Chiu 及各作品的權利人。
+公開在此僅供學習網站製作時參考，不得重製、改作、散布，
+也不得用於其他網站、作品集範本、AI 訓練資料或任何商業用途。
+
+學員自己練習時，請換成自己的照片、影片與文字。

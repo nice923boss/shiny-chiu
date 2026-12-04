@@ -1,0 +1,5 @@
+# GitHub Pages (Jekyll) settings: serve the static files as they are, skip the docs.
+exclude:
+  - README.md
+  - GAPS.md
+  - _tools

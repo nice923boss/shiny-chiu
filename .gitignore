@@ -1,0 +1,5 @@
+# 不上傳：內部待辦與待藝人確認清單
+GAPS.md
+# 不上傳：原始素材的聯絡表（含其他演出者畫面），build_media.py reel-sheet 產生
+_tools/_sheets/
+__pycache__/

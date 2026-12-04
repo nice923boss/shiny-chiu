@@ -1,0 +1,5674 @@
+{
+ "images": {
+  "p-cape-1": {
+   "sig": 9973826,
+   "w": 3840,
+   "h": 5760,
+   "widths": [
+    480,
+    960,
+    1600,
+    2400
+   ],
+   "focus": [
+    47.7,
+    18.7
+   ],
+   "color": "#65656e",
+   "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwAwCdASoQABgAPu1iqk2ppaQiMAgBMB2JYwAASobS1Pgog6d1WPDoAP7uoMuhDQPLpMLbvpFby7/xUR6tvSTkOZlc6sln4RSmmICJ7mE5DeynAqqH3rZlyYHJ8Dpk4koQahEJmQEyoKFiWmW0Ew+jFBVLDmHIxRjmPNYkppLZ2OAA",
+   "set": "portrait",
+   "key": null,
+   "cap": "形象照｜白色披肩",
+   "auto_focus": [
+    47.7,
+    18.7
+   ]
+  },
+  "p-cape-2": {
+   "sig": 10145997,
+   "w": 3840,
+   "h": 5760,
+   "widths": [
+    480,
+    960,
+    1600,
+    2400
+   ],
+   "focus": [
+    45.5,
+    21.2
+   ],
+   "color": "#575864",
+   "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JZQAASorTWea3p2bGYUcAAP7r/5N4F3N3B/cwD7YhyiYrmyEMHJma+5efkORx6bYgwQO3hs4Xwuwd2Q9KiyjCI5UuYnzvX60A3geqxjEtNmaaVPGPWQAA",
+   "set": "portrait",
+   "key": null,
+   "cap": "形象照｜白色披肩",
+   "auto_focus": [
+    45.5,
+    21.2
+   ]
+  },
+  "p-rouge-1": {
+   "sig": 9542947,
+   "w": 3840,
+   "h": 5760,
+   "widths": [
+    480,
+    960,
+    1600,
+    2400
+   ],
+   "focus": [
+    48.0,
+    20.0
+   ],
+   "color": "#93394a",
+   "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdACIG/TXYEm+pE0z5SAD+6N9GZim+NTXfDDlAVo6+/cBiwD0jgUwPxsUATjL1inurw0uj7/kE4nombZf3GpV5WoQyO9nyoaP85GTbK10dCGcxAAAA",
+   "set": "portrait",
+   "key": null,
+   "cap": "形象照｜點點洋裝",
+   "auto_focus": [
+    48.0,
+    72.9
+   ]
+  },
+  "p-rouge-2": {
+   "sig": 7146261,
+   "w": 3840,
+   "h": 5760,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    51.0,
+    40.4
+   ],
+   "color": "#9b3352",
+   "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABQBACdASoQABgAPu1mqk4ppaOiMAgBMB2JbAB2AEiAAR9wsDTkVcKmwZ+gAP7uoVg3BYmmUFSY7QsKszFKbQ4S5dpiMWBLKQih0KcpvkLR6/+TJsuP9dwtPb7lXUVJ9vGr5jeTR49e5DZjpqh6iTVfu2xCxmUYZI0H5BRqMCN/cJg+LtfACCak8PfHyiPk3/H1FgAA",
+   "set": "portrait",
+   "key": null,
+   "cap": "形象照｜印花洋裝",
+   "auto_focus": [
+    51.0,
+    40.4
+   ]
+  },
+  "p-white-full": {
+   "sig": 2921277,
+   "w": 3840,
+   "h": 5760,
+   "widths": [
+    480,
+    960,
+    1600,
+    2400
+   ],
+   "focus": null,
+   "color": "#e6e5e4",
+   "lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAwCdASoQABgAPu1iqU2ppaQiMAgBMB2JZwAAV5EuY/7iVrHgAP7x4KfgrHP6pP4HQ1W1LdSGdFTlNCWFbucdQUwAAA==",
+   "set": "portrait",
+   "key": null,
+   "cap": "形象照｜白色洋裝全身",
+   "auto_focus": null
+  },
+  "p-profile-side": {
+   "sig": 1566682,
+   "w": 1365,
+   "h": 2048,
+   "widths": [
+    480,
+    960,
+    1365
+   ],
+   "focus": [
+    34.5,
+    37.4
+   ],
+   "color": "#aba8ac",
+   "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADQAwCdASoQABgAPu1iqU2ppaQiMAgBMB2JYwC7ABK0h2yjt6RK0bAA9x5CGES6Tz9w6SktK3srY0Rw/p6NUYwFQo0cpkdmJ+LB5bK6gEgcUxideUtyk7bkY96VyTKvPCTmXdhM6cLRDF5zNbN+ld171iOAAA==",
+   "set": "portrait",
+   "key": null,
+   "cap": "側臉｜素顏感",
+   "auto_focus": [
+    34.5,
+    37.4
+   ]
+  },
+  "p-profile-white": {
+   "sig": 1580285,
+   "w": 1365,
+   "h": 2048,
+   "widths": [
+    480,
+    960,
+    1365
+   ],
+   "focus": [
+    45.2,
+    32.8
+   ],
+   "color": "#a9a8ad",
+   "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JYwCo9B2C37r79a7A9H+AANVQOFgXzs65ZkiW9EnuOqfkXpJEQ/TeWY01LvHiXIBJDx7Nou+34t9Mm4sBUlHvceqlSgyc/SpyxwqIOt3Gv8lRAAA=",
+   "set": "portrait",
+   "key": null,
+   "cap": "半身｜白 T",
+   "auto_focus": [
+    45.2,
+    32.8
+   ]
+  },
+  "p-camel": {
+   "sig": 1441962,
+   "w": 2176,
+   "h": 3264,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    43.2,
+    22.6
+   ],
+   "color": "#a18d7f",
+   "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBACdASoQABgAPu1iqU2ppaQiMAgBMB2JQBOkBshHrZYrsFZnPvsRXwAA/lQj8x7euKmrGSjyOpZVxdlpLRLJvXNjS/+spvEnj/VyeRNwSO4tXPMsKUXRqBBSyLtt+NL0cambmip1/2t4aHq98Tg6l1qYt+puLeMFlMokZ1BAAA==",
+   "set": "portrait",
+   "key": null,
+   "cap": "半身｜駝色上衣",
+   "auto_focus": [
+    43.2,
+    22.6
+   ]
+  },
+  "p-camel-full": {
+   "sig": 559769,
+   "w": 1733,
+   "h": 2941,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    51.0,
+    17.8
+   ],
+   "color": "#a3948a",
+   "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABQBACdASoOABgAPu1iqU2ppaOiMAgBMB2JQBOld/kwafwEDZooNb/TQngAAP5UJ7Lnh9Ksc/LAp28oc4nxD59n79qJilsKbxUtReQ7X9fNjB1dQzLrEuBj5C3/WkT65aYAAA==",
+   "set": "portrait",
+   "key": null,
+   "cap": "全身｜駝色洋裝",
+   "auto_focus": [
+    51.0,
+    17.8
+   ]
+  },
+  "p-orange": {
+   "sig": 1946480,
+   "w": 1365,
+   "h": 2048,
+   "widths": [
+    480,
+    960,
+    1365
+   ],
+   "focus": [
+    49.5,
+    27.8
+   ],
+   "color": "#ab7e78",
+   "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdACBiiTtKTVmP9fQUPSUAAOG9Ifm1im5Bc3OfsjfYSUGGYHFXPhaiFmXa7+Xt5pS2PZaUx3KDrHsgLQV8bQ8/REDa9o+zeWm1+hKCi2pZBj7nDKX+MHbibElDu+SNGPCEuibcg+MKGyH34dKO7jahX5dW/Q7Dj+DdL5ouAA==",
+   "set": "portrait",
+   "key": null,
+   "cap": "半身｜橘色洋裝",
+   "auto_focus": [
+    49.5,
+    27.8
+   ]
+  },
+  "p-orange-2": {
+   "sig": 183662,
+   "w": 862,
+   "h": 1433,
+   "widths": [
+    480,
+    862
+   ],
+   "focus": [
+    47.6,
+    30.0
+   ],
+   "color": "#a88e82",
+   "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADwBACdASoOABgAPu1iqU2ppaOiMAgBMB2JZACdMoIj/zmb9gAHWVxZ2jSZI66C74wA9x49Jf+r3HCHYjSMCprmDhcsH23q/JCyw+9Q3zsg2A0QQDqR1NCzNBPGRJmxPpHw9F8uAchB288tVJT0pATCkX9lgt8A9KpdIv0vzWkLiSQPbJgAAA==",
+   "set": "portrait",
+   "key": null,
+   "cap": "半身｜橘色洋裝",
+   "auto_focus": [
+    47.6,
+    30.0
+   ]
+  },
+  "p-mint": {
+   "sig": 524956,
+   "w": 1536,
+   "h": 2304,
+   "widths": [
+    480,
+    960,
+    1536
+   ],
+   "focus": [
+    81.9,
+    38.6
+   ],
+   "color": "#acacb0",
+   "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQAqvsPRCWd77dNHTDFfSMAD+7VZzIVsi3nDrHJeLl8viVQYZgnWbdV4hNU5rajx0dpmJy3ovHALZI14OTrzoaRZHal2ZY/F0Xc6aE9GR7Fv/X0hTeY77JvrjeU/jpa6EY6AA",
+   "set": "portrait",
+   "key": null,
+   "cap": "半身｜薄荷針織",
+   "auto_focus": [
+    81.9,
+    38.6
+   ]
+  },
+  "p-cream": {
+   "sig": 2975910,
+   "w": 3767,
+   "h": 6000,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    51.5,
+    22.6
+   ],
+   "color": "#d8d4da",
+   "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACQAwCdASoPABgALrV2u12jqampiYC0SxgF2AIFMEDB0VuhMZMcAP7035V4XJ7JdQ3CAUdiiLiu2S7jJHhFD0ZORqg0VRVTsh+am5kEC/AEfjHtaQhceYdyFMoS8OH2KIDuAA==",
+   "set": "portrait",
+   "key": null,
+   "cap": "全身｜米白針織",
+   "auto_focus": [
+    51.5,
+    22.6
+   ]
+  },
+  "p-blouse": {
+   "sig": 216527,
+   "w": 960,
+   "h": 1706,
+   "widths": [
+    480,
+    960
+   ],
+   "focus": [
+    54.2,
+    23.8
+   ],
+   "color": "#a7917f",
+   "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABwBACdASoOABgAPu1iqU2ppaOiMAgBMB2JQBOmUI7LAyZOWgtB10AKzy3GAAD+jPZsrSymmyrLKPB2b3Rh5NNvy6GMofPq1bT6bYm6N3HNiQPAgEwYJxyWpDwqLuVnhdp+Q335FgH5xH/Ek6TmIk0VJZtqg2ti0WK3a27eAD0tdqeDE+EmwUp2bRQAAA==",
+   "set": "portrait",
+   "key": null,
+   "cap": "半身｜白襯衫",
+   "auto_focus": [
+    54.2,
+    23.8
+   ]
+  },
+  "p-pink": {
+   "sig": 154538,
+   "w": 1044,
+   "h": 1570,
+   "widths": [
+    480,
+    960
+   ],
+   "focus": [
+    53.9,
+    31.8
+   ],
+   "color": "#bca6a1",
+   "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwCsAB6yYPRL/4RakVVo00AA/o0uPsEyG6NTPGviLrwCr95u8Wx26B9xzIydagSMm9L6UK7OY66ypMVGMEXMA2TBWCNJU9fVyXHGbRQJ8XuYSya/seQA",
+   "set": "portrait",
+   "key": null,
+   "cap": "半身｜粉色削肩",
+   "auto_focus": [
+    53.9,
+    31.8
+   ]
+  },
+  "p-pink-full": {
+   "sig": 2686976,
+   "w": 3264,
+   "h": 4912,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    49.5,
+    17.4
+   ],
+   "color": "#9a8f8c",
+   "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAwCdASoQABgAPu1iqk2ppaQiMAgBMB2JZQC7AA6a2eL2FmWRAAD+VAeq7bjsyzLc1mbI0xj19Qi/XBzq8u2vGrbZEvEXGyp5KiEzAAA=",
+   "set": "portrait",
+   "key": null,
+   "cap": "全身｜粉色洋裝",
+   "auto_focus": [
+    49.5,
+    17.4
+   ]
+  },
+  "e-pink-sofa": {
+   "sig": 585579,
+   "w": 1023,
+   "h": 685,
+   "widths": [
+    480,
+    960
+   ],
+   "focus": [
+    39.6,
+    15.5
+   ],
+   "color": "#b68d79",
+   "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdL1BlgAawjvaKw9nO4RdLAAD+1r0/YKYXHwI/9FZP0pkf+eXNBibL+U4h/EllBeQVX7ak+kizYzJBO3RgyYtGzzv2FkjoR3Cb2HjadHbMwHlcURO4aoOiWmTjX+y8rIYPSQjSgdcxCsQltMykdavjCrdO0iAAAA==",
+   "set": "editorial",
+   "key": null,
+   "cap": "居家生活感｜平面",
+   "auto_focus": [
+    39.6,
+    15.5
+   ]
+  },
+  "e-cover": {
+   "sig": 131228,
+   "w": 1634,
+   "h": 1002,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    80.7,
+    72.6
+   ],
+   "color": "#a5a197",
+   "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAQBACdASoYAA8APu1iqk4ppaQiMAgBMB2JQBOmUABMQ1rlEKhzYQ3KAAD5VXPoUZxi7ivLy2XIWPyW/hvixK+YdWR3ujwbHCY3/K117WFU9bKOa06Vp+VeTM8jYHK5obxNAh81Ckl1QpLXI3BApNxJRZM2wfIFseWYnXEkrnyR7wgIhYAAAA==",
+   "set": "editorial",
+   "key": null,
+   "cap": "自然光｜形象",
+   "auto_focus": [
+    80.7,
+    72.6
+   ]
+  },
+  "e-floral-jump": {
+   "sig": 4779892,
+   "w": 2554,
+   "h": 3830,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    53.4,
+    12.1
+   ],
+   "color": "#ddd5ce",
+   "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JYwDCgBjdNPF8dE/j1XAA/sPybdcv0T1pQ5X/RCu92Mn+lnCeyH65PY22g1HUwENykx8gEuxHc7/BizUXPt7zIiqNNmnAAAA=",
+   "set": "editorial",
+   "key": null,
+   "cap": "印花洋裝｜動態平面",
+   "auto_focus": [
+    53.4,
+    12.1
+   ]
+  },
+  "e-jewel-portrait": {
+   "sig": 342378,
+   "w": 1108,
+   "h": 1478,
+   "widths": [
+    480,
+    960,
+    1108
+   ],
+   "focus": [
+    50.4,
+    18.2
+   ],
+   "color": "#887875",
+   "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAAAwBQCdASoSABgAPu1ur1IppiQiqAgBMB2JQBOmWYArUu4pCQZlpdt4idSU8017y4PQQAD+q98qRXKAn36kz6LNgfnmwMr/UD3u3au/O9Sd9brlzjkEPy+D8HR1qQCUw6XUuaPtOIvY4Mdlqizl+wuDQqpD/7fcNtoYHKrknT/HgOpRoxLYlKjYVgZS9Mnjfp25q8HAMSDMCWxd55Cb1AnUdOZvbiTofJJQwVd8jQ1cjNg6sHw49aO4AAA=",
+   "set": "editorial",
+   "key": null,
+   "cap": "珠寶形象｜平面",
+   "auto_focus": [
+    50.4,
+    18.2
+   ]
+  },
+  "e-agri-cover": {
+   "sig": 228306,
+   "w": 702,
+   "h": 960,
+   "widths": [
+    480,
+    702
+   ],
+   "focus": [
+    74.2,
+    20.4
+   ],
+   "color": "#8b9a61",
+   "lqip": "data:image/webp;base64,UklGRtQAAABXRUJQVlA4IMgAAADwBACdASoSABgAPu1sq1EppaOiqAqpMB2JagCo9AyISvq86zskcvcfR36d/sXAE0AA/cGe3WMkDE2lGU0uuDYy6LtduFMGATg1k34eC5WnVZJWL66JylX1MmZJmtc8KXzHzKUq/0qHBKObiCbryn0hUEQABGqTZ5ve0jd3U/k+iKfJgpG1u7+/KCWbdCReNFwnBDSAIDp772tFNaMjelTjdIvJEGJMQSXoxOHGdaHSpc6qOEbg6cQn/1f2FgtvT+Aash64UboQAA==",
+   "set": "editorial",
+   "key": null,
+   "cap": "政府刊物封面",
+   "auto_focus": [
+    74.2,
+    20.4
+   ]
+  },
+  "e-casual": {
+   "sig": 214594,
+   "w": 1134,
+   "h": 1870,
+   "widths": [
+    480,
+    960,
+    1134
+   ],
+   "focus": [
+    51.2,
+    14.4
+   ],
+   "color": "#c3a180",
+   "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoPABgAPu1iqU2ppaQiMAgBMB2JQBadBC1tFtkwGoKVRhYFAAD8TqC3hWa2Tjf11KWn5dk/jiR5S6GYvI5xhNJOiU25a9DSD2WubPdRm36edJmMIsP/EAAA",
+   "set": "editorial",
+   "key": null,
+   "cap": "休閒穿搭｜平面",
+   "auto_focus": [
+    51.2,
+    14.4
+   ]
+  },
+  "s-yoga-split": {
+   "sig": 155501,
+   "w": 2048,
+   "h": 808,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": null,
+   "color": "#d3cfce",
+   "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACwAwCdASoYAAkAPu1orU2ppqSiMAgBMB2JZQAAW2Prf1Yxy0I6AAD+779bSwawy0UbeZm7twhS90kO+y7SpAp/7+6BQeQS6G9KHg33cdia7Kd2iNRYo9stlXQAY1bMpmUAAA==",
+   "set": "sport",
+   "key": null,
+   "cap": "瑜珈｜劈腿伸展",
+   "auto_focus": null
+  },
+  "s-yoga-dancer": {
+   "sig": 168497,
+   "w": 2048,
+   "h": 1365,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    79.2,
+    36.9
+   ],
+   "color": "#e2e1e0",
+   "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACQAwCdASoYABAAPu1mqk4ppaOiMAgBMB2JZwAAW+xpmknZokH4AP7x2otNpOIwl6Etk4/37AY9T0BfdPvjjzP0XsaWY/48RFwruCKBr8hgn36dI2TXpJlvy5LZ/qdcooAAAA==",
+   "set": "sport",
+   "key": null,
+   "cap": "瑜珈｜舞王式",
+   "auto_focus": [
+    79.2,
+    36.9
+   ]
+  },
+  "s-yoga-triangle": {
+   "sig": 385827,
+   "w": 1904,
+   "h": 2048,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": null,
+   "color": "#ddd9db",
+   "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAwBQCdASoWABgAPu1mqk+ppSOiMBgIATAdiWUAz2Q0b/UJddFogUzZGhH4fDUKlQUIAAD+9ND+KF7OCakRhfFwld9nT/PfR/khpkaJPlpyt3RpnBVY0Bn2M+9JXTSMs467UBGNAPVzRU7tvpvmwuKqizrN+3as1rkQjLCy8MCzIAAA",
+   "set": "sport",
+   "key": null,
+   "cap": "瑜珈｜三角式",
+   "auto_focus": null
+  },
+  "s-yoga-stand": {
+   "sig": 128763,
+   "w": 923,
+   "h": 1365,
+   "widths": [
+    480,
+    923
+   ],
+   "focus": null,
+   "color": "#d7d3d3",
+   "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZwDLLYvMpMLsM9Woc2Y+HAAA/u/Xmg0QjKMMIW4UoaGH9W0H+58I1agzjcI4KaqzDfrKp8hzk6ysJeDRt0TMxDBo6gR4qcauFQqMuyKrtlTNtAHuM1SdDoS8crnsZRpzVM8kXxYAAA==",
+   "set": "sport",
+   "key": null,
+   "cap": "瑜珈｜站姿",
+   "auto_focus": null
+  },
+  "s-yoga-duo": {
+   "sig": 197392,
+   "w": 2085,
+   "h": 1171,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": null,
+   "color": "#d8d3d1",
+   "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAABQBACdASoYAA0APu1iqU2ppaQiMAgBMB2JZwDKAYvq3m2UmV8+7s37C5gAAP7yBbZI2W1DRkJ9TlvZkvKpKViwGf023UD/2aew6B/GcRQ8/IjyxDFnmAz+wlMgMRmRCNCfg1rBXv1j0TwWZyH22HG/699zUoh0U93YreD15tnpiFo8LRJAAA==",
+   "set": "sport",
+   "key": null,
+   "cap": "瑜珈｜雙人",
+   "auto_focus": null
+  },
+  "s-yoga-home": {
+   "sig": 102729,
+   "w": 707,
+   "h": 992,
+   "widths": [
+    480,
+    707
+   ],
+   "focus": [
+    45.8,
+    45.4
+   ],
+   "color": "#a8a997",
+   "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABQBQCdASoRABgAPu1opU2ppiMiMBgMATAdiWIAyAF/2fgAthH4netUkHiXijlWPTMHXmAA/sV/WQR0cAM+rjoFU6nOlXXXNdLU8Pj4YqRu5e4Bf0GSaMDrFM1Nw3DMeEAtCnozf3FoPXDuiKHrkqtMvERQT74myV1Tg8zPPvjxOdERly23iICLFwAAAA==",
+   "set": "sport",
+   "key": null,
+   "cap": "瑜珈｜居家",
+   "auto_focus": [
+    45.8,
+    45.4
+   ]
+  },
+  "s-yoga-red": {
+   "sig": 597526,
+   "w": 1417,
+   "h": 1920,
+   "widths": [
+    480,
+    960,
+    1417
+   ],
+   "focus": [
+    48.6,
+    18.2
+   ],
+   "color": "#3f292f",
+   "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADQBACdASoSABgAPuVgo02pJaMjMAwBIByJZgAAW+y84HbWR9EVrnO8RYMfwRjLQAD+9CTvYzJpFQ4mCnUiVQ25BcmkE1rBsofNC31tbk8/TEZvLbuc4ibiv5zfDY+DKCf10GRjwXMBBXVrnHyl4qsorirIJ6VL9gH+s0zsOrIstd+7gKCNl6IAAAA=",
+   "set": "sport",
+   "key": null,
+   "cap": "瑜珈｜東方印象",
+   "auto_focus": [
+    48.6,
+    18.2
+   ]
+  },
+  "s-befit-1": {
+   "sig": 261753,
+   "w": 1409,
+   "h": 1805,
+   "widths": [
+    480,
+    960,
+    1409
+   ],
+   "focus": null,
+   "color": "#c6ced6",
+   "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAACQBACdASoTABgAPuFeqU2opSQiMAwBEBwJZwAAW+vlFShl8gHYbiVlEPXntEgA/t6HS8HaCB3lVc+NRBAz/6j2tjtPar5EAu8L4CidJO6iZ6JZ9kWoqmtAJf8w/TINt2mmJ1GLxO4USwSVZ3WGYFvlDuv5nEnEcWO86TQwDG43iMW4JA4UBwAA",
+   "set": "sport",
+   "key": null,
+   "cap": "健身器材｜BEFIT",
+   "auto_focus": null
+  },
+  "s-befit-2": {
+   "sig": 253602,
+   "w": 1441,
+   "h": 1813,
+   "widths": [
+    480,
+    960,
+    1441
+   ],
+   "focus": null,
+   "color": "#cecfd3",
+   "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwAwCdASoTABgAPu1qr1CppiQiqAqpMB2JaQDN/BENaVY1kss1eMAAAP7oR0wRRQGcqMMVCjWhm2AGByBC5jSetB+Xw2Knh2gSHesPqGCSdqJQ4c3J8YXJzOqIluH4EahltYfcsDieAAoSEAA=",
+   "set": "sport",
+   "key": null,
+   "cap": "健身器材｜BEFIT",
+   "auto_focus": null
+  },
+  "s-tokuyo": {
+   "sig": 124003,
+   "w": 800,
+   "h": 600,
+   "widths": [
+    480,
+    800
+   ],
+   "focus": [
+    46.4,
+    13.8
+   ],
+   "color": "#cdc9cb",
+   "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACwBACdASoYABIAPu1wsFKppiSiqAgBMB2JZQAALo27R86u0JM6uMdzmNN08N9AAP7XFA9psdmZQcg4zZy5In5wU3dETj2z8aLpylnS/HN2E0futFId0NvSyLTD6GMbAPAisvIHoH4QoPkQtbVmq7zBdmr9LucZD1Y0E1wOL2CGIN2m1qRSctXX7XZhX/Pg4keoTUfkT6CHpZ4adlFuZ4AA",
+   "set": "sport",
+   "key": "tokuyo",
+   "cap": "Tokuyo｜健身器材平面",
+   "auto_focus": [
+    46.4,
+    13.8
+   ]
+  },
+  "s-golf-swing": {
+   "sig": 425653,
+   "w": 970,
+   "h": 1468,
+   "widths": [
+    480,
+    960
+   ],
+   "focus": [
+    56.5,
+    65.4
+   ],
+   "color": "#b4bfa9",
+   "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAQBACdASoQABgAPu1kqU2ppaQiMAgBMB2JagC/OGlgWD3m7JUrrQOWAAD+/i/uSSfKlvvBMi/r2x3SxPR2/KruSgMcUYzeUg8w4DKsDuTrd9NUP9z6Dvdx8XCiFcji071q+QomLd0aA5ToA9CmpEYzw4O5a1Pkbe2WKE+nAaFXVWSYP6r1TsCttUYDDvoTrnJ934AA",
+   "set": "sport",
+   "key": null,
+   "cap": "高爾夫｜揮桿",
+   "auto_focus": [
+    56.5,
+    65.4
+   ]
+  },
+  "s-golf-green": {
+   "sig": 10865500,
+   "w": 3648,
+   "h": 5472,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    52.8,
+    28.6
+   ],
+   "color": "#a2b6a9",
+   "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZgC7AYxOwxo4s0eyYZ/qsAD+1rkRvYtN3rg/eB5EtXDsmIYjLeAMhixJT6gnq2x78X45kSrDRHXUNbwNoc5GWxc24HzoJLefGww4zcG/l6J5IZnM5GZP54LNhhHQhUc9J5dfPq9PUKD/ue7cP/4nRNvoe+yc/EKScJqfsHWUk2w+7kEZcxDCUhIcRgAA",
+   "set": "sport",
+   "key": null,
+   "cap": "高爾夫｜球場",
+   "auto_focus": [
+    52.8,
+    28.6
+   ]
+  },
+  "s-golf-putt": {
+   "sig": 10311373,
+   "w": 2448,
+   "h": 3264,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": null,
+   "color": "#6e7b5f",
+   "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACwBACdASoSABgAPu1cq02ppKQjMBgMATAdiWMAuwAPY66ZY9Q8wh03pHF62nDQAP6jBSwx1FiE7PZonr3ogFkjq1fPYjsc00XXWq5yo2XXP8EiVO2+UEjequheJY+Eq3E91BjO3jOlXMEQzEJBL569juT/xB4y8uSTGKJOC6bz7JgmF51WJHVSAo07G9CFoRuvDnpCxQMnO9ve573gAAAA",
+   "set": "sport",
+   "key": null,
+   "cap": "高爾夫｜推桿",
+   "auto_focus": null
+  },
+  "s-golf-pink": {
+   "sig": 380795,
+   "w": 727,
+   "h": 1342,
+   "widths": [
+    480,
+    727
+   ],
+   "focus": [
+    54.4,
+    21.3
+   ],
+   "color": "#7e7b77",
+   "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADwAwCdASoNABgAPu1iqU2ppaOiMAgBMB2JYwC06BwgGFLNe1Oqh2uAAN4p2sNairO0VVCS3CvGK6+7/5QHMEhX6nsen109LXVsK9Fajs1g6r6N7QrEGt20YVGH4ohfBLYU/lh9yR3ia1Oi4dxHKPaNtOFe7k7cpuLY4RvgCwAAAA==",
+   "set": "sport",
+   "key": null,
+   "cap": "高爾夫｜粉色球裝",
+   "auto_focus": [
+    54.4,
+    21.3
+   ]
+  },
+  "s-golf-catalog": {
+   "sig": 89663,
+   "w": 796,
+   "h": 960,
+   "widths": [
+    480,
+    796
+   ],
+   "focus": [
+    34.9,
+    17.6
+   ],
+   "color": "#d0cccc",
+   "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACwBACdASoUABgAPu1qqFCppaOiqA1RMB2JZwDM0A69FfZUZLPxeB4otFb9k0AAAP7D3yEsdLwJNfncY+q7i1spTd83Ytl4bWR61tvmSQZrjEx4eIClcTumKIFd/D9lo5lmVblSp7gFb+sffhc8UEc16dszCcd7cegd+85+NYn30HlflT5mpEk5bO/hD36WBFMO7Nrzm66Nj1T6ynrU4Qb8VeUPigAA",
+   "set": "sport",
+   "key": null,
+   "cap": "高爾夫服飾｜型錄",
+   "auto_focus": [
+    34.9,
+    17.6
+   ]
+  },
+  "q-hall": {
+   "sig": 946823,
+   "w": 1366,
+   "h": 2048,
+   "widths": [
+    480,
+    960,
+    1366
+   ],
+   "focus": [
+    49.3,
+    20.6
+   ],
+   "color": "#544337",
+   "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwCdMoADTtxut/RvxWwkKphRGAAA/uXitNDhVx9L4Im9+IE11vQEv++YZFGw5KZMFQkLKPLkAUd8Mst18HYl00a0jkguxq3VfPgYbwAv/dSdsAhVZFaM4AA=",
+   "set": "qipao",
+   "key": null,
+   "cap": "旗袍｜書房",
+   "auto_focus": [
+    49.3,
+    20.6
+   ]
+  },
+  "q-headpiece": {
+   "sig": 914257,
+   "w": 1202,
+   "h": 1680,
+   "widths": [
+    480,
+    960,
+    1202
+   ],
+   "focus": [
+    33.5,
+    36.2
+   ],
+   "color": "#685b50",
+   "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAQBQCdASoRABgAPu1qrVCppaQiqAqpMB2JZADE2BBclqQH0JY5RCb+WMPbQtZgVncAAP7w2Pe4w4+ao5Mpqu6O2tmSp/WgpZzv40zmCpwXh07vxV1xXcu1xAZKfu/nIlyXCabdMJi8hGpHuVjersKnrWvAAU5ruTT+iNfb0HxpKPLnM5Cgxrx9y42wboSH9lIAAA==",
+   "set": "qipao",
+   "key": null,
+   "cap": "旗袍｜頭飾",
+   "auto_focus": [
+    33.5,
+    36.2
+   ]
+  },
+  "q-blossom": {
+   "sig": 526223,
+   "w": 1219,
+   "h": 1680,
+   "widths": [
+    480,
+    960,
+    1219
+   ],
+   "focus": [
+    45.8,
+    34.7
+   ],
+   "color": "#af987b",
+   "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADQBACdASoRABgAPu1mqk+ppaOiMBgIATAdiWIAuzLgr44AwiYr+8X1Aud0Ebr3EAD8XMAsB4ieGJShTYOuTJ9Iq6oEaRcVcy3HCdbFrfsjEAyMT3tiDP5vCT/DbVxfdAsjBdu8ieozXFTsgtIllNouNA6lu+eZGZsqURFuez+Cnk9YcRaX2UPvC8xAAAAA",
+   "set": "qipao",
+   "key": null,
+   "cap": "旗袍｜迎春",
+   "auto_focus": [
+    45.8,
+    34.7
+   ]
+  },
+  "q-fan-round": {
+   "sig": 643411,
+   "w": 1366,
+   "h": 2048,
+   "widths": [
+    480,
+    960,
+    1366
+   ],
+   "focus": [
+    55.1,
+    21.2
+   ],
+   "color": "#a5968f",
+   "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAACQAwCdASoQABgAPu1iqU2ppaQiMAgBMB2JYwCw7BSeZaB/nLcQAPxdX07Rxi9KFZo2hefLYjYndLSIj2SjrOwqJIeQKESAcaLY2hJiSOU80GskBxe9nBMSgxuAUiam4O0edcprckGCQRIyyGPdXAAA",
+   "set": "qipao",
+   "key": null,
+   "cap": "旗袍｜團扇",
+   "auto_focus": [
+    55.1,
+    21.2
+   ]
+  },
+  "q-magnolia": {
+   "sig": 64565,
+   "w": 640,
+   "h": 960,
+   "widths": [
+    480,
+    640
+   ],
+   "focus": [
+    59.8,
+    21.8
+   ],
+   "color": "#b8a796",
+   "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JYwCdMoABAntzO5Jj5AAA/o0fGO3ulPiBYruFKvgIpsqbNkpDrWwecmAbtK2tUUMIkX1suzgSdpcOLju7GZwsNN90qboeB73EThSSZ3ahHzd8aRDIuWeEDQAAAA==",
+   "set": "qipao",
+   "key": null,
+   "cap": "旗袍｜玉蘭",
+   "auto_focus": [
+    59.8,
+    21.8
+   ]
+  },
+  "q-fan": {
+   "sig": 72707,
+   "w": 640,
+   "h": 960,
+   "widths": [
+    480,
+    640
+   ],
+   "focus": [
+    64.4,
+    44.8
+   ],
+   "color": "#baaa9d",
+   "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JZQCdACFJdmfd+oLVRWAA/sOM51rFcF3Avv3IJpMdxYBUt+Hdb32YpQnFIbBr1wfW8TlJxvW3XsgOIP4I3eDuO0PNK1TUsG+YRcyqhKzF47HwDcGpELGRayNIrReveFUhAAAA",
+   "set": "qipao",
+   "key": null,
+   "cap": "旗袍｜摺扇",
+   "auto_focus": [
+    64.4,
+    44.8
+   ]
+  },
+  "b-flora": {
+   "sig": 1304588,
+   "w": 2730,
+   "h": 4096,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    45.9,
+    31.4
+   ],
+   "color": "#c7a89b",
+   "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAADwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZgCdMoR3ACrHj1U0qfteQMCfvAbc/9AA/sl06OY35OctQmy4+tJu9tKj/KIcDZ1A4MtqVAC1oYSzabWJj36PCfGc7GAEprmuOGCct8gHAoxBbWPhec8YxEc5JklUtr/qgxUhPjT9+EScawBzm1GZQNQGLk0gQZELXTHGYIyqqPpYtUV0XFSAAAA=",
+   "set": "bridal",
+   "key": null,
+   "cap": "花藝造型｜婚紗",
+   "auto_focus": [
+    45.9,
+    31.4
+   ]
+  },
+  "b-garden": {
+   "sig": 1507794,
+   "w": 2730,
+   "h": 4096,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    10.1,
+    19.6
+   ],
+   "color": "#655344",
+   "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUABe6jXrjtKZ/qMCd4AA/r5H8xg0EsLsysHs6J3Y0ohUMz5C5gUowlA9upQxgb06U6ZsJU99PaPEwJRK85Jh/GscolYcd/ktZun9s+MtmspfC+vhXz2k+RDc0qAGhbHsoyNgT1269ggAAA==",
+   "set": "bridal",
+   "key": null,
+   "cap": "花園婚紗",
+   "auto_focus": [
+    10.1,
+    19.6
+   ]
+  },
+  "b-lace": {
+   "sig": 1108304,
+   "w": 2730,
+   "h": 4096,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    54.2,
+    25.4
+   ],
+   "color": "#8a715e",
+   "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADwAwCdASoQABgAPu1iqU2ppaQiMAgBMB2JYgCw7BoQVZHYzIV3k83gAP7wMp1U6BVwQQU0EnmUKUtHdXI6XgpD/hwYr2CHvGsYocltrevB3ENgfDvGJgNe76wTj3G56GrSdtovHgYxXX9znnYXQRVinljOHRFnHCVB4qRimpBicp5kK8xsSQIBQrmAAAAA",
+   "set": "bridal",
+   "key": null,
+   "cap": "蕾絲婚紗",
+   "auto_focus": [
+    54.2,
+    25.4
+   ]
+  },
+  "b-gown": {
+   "sig": 52763,
+   "w": 639,
+   "h": 960,
+   "widths": [
+    480,
+    639
+   ],
+   "focus": [
+    63.3,
+    18.6
+   ],
+   "color": "#98909a",
+   "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADwAwCdASoQABgAPu1iqk2ppaQiMAgBMB2JQBWAAwUQHH/jjkqjiMhyAP5xmCgjn038vxvh3JfPRHyS7flF55Mia5Ax3QSVDUZ/h5spBGwD1dSk5s8CkzpMy32xskJbJUFNFuPfaZL5fsvzNqDrgEfBhw91VdIxtzX4AAAA",
+   "set": "bridal",
+   "key": null,
+   "cap": "白紗｜棚拍",
+   "auto_focus": [
+    63.3,
+    18.6
+   ]
+  },
+  "st-dance-1": {
+   "sig": 1123979,
+   "w": 1120,
+   "h": 1680,
+   "widths": [
+    480,
+    960,
+    1120
+   ],
+   "focus": [
+    53.1,
+    21.0
+   ],
+   "color": "#593e44",
+   "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAACQBACdASoQABgAPu1kqU2ppaOiMAgBMB2JbABTAAgbGQzxWhTgdgLWPHqJuMAA/jQ6t2xg/u6gmriB9VuT1Z20uHBJd3CK8AgRKQKI7he56XCE9177sY59JH5DmsUHeIoO2dbBkaIhj+6H7Rvlb/3GEG2Wakk4IMFTosFqcJHVFXlvv+kD6SJvDyn3mtTfDA/TufgvVLF+c7mNadjiBW8OP3H6/6M9Hzr2EAAA",
+   "set": "stage",
+   "key": null,
+   "cap": "印度舞蹈｜舞台",
+   "auto_focus": [
+    53.1,
+    21.0
+   ]
+  },
+  "st-dance-2": {
+   "sig": 110442,
+   "w": 640,
+   "h": 960,
+   "widths": [
+    480,
+    640
+   ],
+   "focus": [
+    45.9,
+    16.2
+   ],
+   "color": "#4f3b44",
+   "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbAC/ZwBkgDZejqwbXHXNZh5nLrAA/BBf6gaK/utesMZIsAdmwk3IL2mU8LN9yPuhQGFMjvyPdA+jQR41dLbpFS+qgC192FWY9eCpZjwOSvzyiZUXU064SnOS7tV3op192yduk+s77lDbRjQ2vVvhqaSFZBhviwQlzeTokv3YSbF4yoHGdrbIlfIwzgLNWwh4W74/unwTn2H/KKkAAA==",
+   "set": "stage",
+   "key": null,
+   "cap": "印度舞蹈｜舞台",
+   "auto_focus": [
+    45.9,
+    16.2
+   ]
+  },
+  "st-dance-studio": {
+   "sig": 192950,
+   "w": 1054,
+   "h": 1554,
+   "widths": [
+    480,
+    960
+   ],
+   "focus": [
+    49.2,
+    34.5
+   ],
+   "color": "#c5b3b1",
+   "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwAwCdASoQABgAPu1mq04ppaQiMAgBMB2JaACdFQABYraawNhDxc2wAP741swmLNvZtkboDYk50SeQ7A/lEhUTyo1+2QTsDdOsIdxA1l9Q9trowL/OLOkOu/599PQD9znYM62Q3MxAGD3X742DNYrSpCngAA==",
+   "set": "stage",
+   "key": null,
+   "cap": "印度舞蹈｜棚拍",
+   "auto_focus": [
+    49.2,
+    34.5
+   ]
+  },
+  "st-crown-1": {
+   "sig": 423015,
+   "w": 1120,
+   "h": 1680,
+   "widths": [
+    480,
+    960,
+    1120
+   ],
+   "focus": [
+    27.4,
+    28.5
+   ],
+   "color": "#493e38",
+   "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOgMZPbRtNebvPVTqsgoAD+7FglhafiZot7EmDgzjmbRx5KHQdAdA8E8bqyRTDz8CDdWe3m8eR1TDUeNcTbGvh3olS3QTUwzF++SZD/22L6Xne/ord0Fqp9xjdFJBMYXP7+8vj73NL06f1JjJQUMWAdPwAZl6jwAE1iYzNn5HCCYAA=",
+   "set": "stage",
+   "key": null,
+   "cap": "2018 形象美后冠軍",
+   "auto_focus": [
+    27.4,
+    28.5
+   ]
+  },
+  "st-crown-2": {
+   "sig": 437472,
+   "w": 1680,
+   "h": 1120,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    46.0,
+    30.0
+   ],
+   "color": "#4b3b3a",
+   "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQBOmUAS3Iy//lyRODCRv8FbWC+3wAP6mrgX1Pl/kHu9ST+CnZ+Xiz9OftWk7F3ZcnjEtDbddt41L42rALLs9nqt5gir/4k1cSWdfA8fk1s3FVr2PoWVYcAs+uuuUv+bBm1zt/eL7TY23V7GdizPuApJe+Ypz7Me8PGInMbVT5S+IucCamOzCtloe4AAA",
+   "set": "stage",
+   "key": null,
+   "cap": "2018 形象美后加冕",
+   "auto_focus": [
+    96.1,
+    52.0
+   ]
+  },
+  "c-blonde": {
+   "sig": 86468,
+   "w": 911,
+   "h": 575,
+   "widths": [
+    480,
+    911
+   ],
+   "focus": [
+    68.9,
+    38.7
+   ],
+   "color": "#5a5651",
+   "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAACwAwCdASoYAA8APu1iqU2ppaOiMAgBMB2JQAAIYPiGFm6DLlh1UAD+5jCn8uA0sHyUcG5+jzfuP5GRlVvlK93JlavtQJi39NYmO4uMvKCK5q3q9URf1q8AaK193AIHmtGvPfylUcgiPiRFHIKEV3deJDe8UvmHz89v/TlVT4ANwAAA",
+   "set": "character",
+   "key": null,
+   "cap": "金髮造型｜喜劇表演",
+   "auto_focus": [
+    68.9,
+    38.7
+   ]
+  },
+  "c-rouge": {
+   "sig": 273203,
+   "w": 1215,
+   "h": 1620,
+   "widths": [
+    480,
+    960,
+    1215
+   ],
+   "focus": [
+    48.6,
+    18.2
+   ],
+   "color": "#341915",
+   "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBACdASoSABgAPu1qrlCppaQjqAqpMB2JQBdgAZC2tLils53aQLbeKOAA/vL+AIvGHbJ4HMAHMdsyhmuS7gNC3PGn0rgD+WyrWUyJ1UY6PFBzf7BiqsGwjnXxVGCZ32w1jGv2+WKSB94f30xCP5X5wAA=",
+   "set": "character",
+   "key": null,
+   "cap": "暗黑童話造型",
+   "auto_focus": [
+    48.6,
+    18.2
+   ]
+  },
+  "c-night": {
+   "sig": 2525594,
+   "w": 4016,
+   "h": 6016,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    47.6,
+    17.9
+   ],
+   "color": "#3c221d",
+   "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAABwBACdASoQABgAPu1iqU2ppaQiMAgBMB2JZAC7MoMrZEiYyaTPAyawHIvmgAD+8qukXabmyD+xk1oAEdf6PKMDhI6nZA+MoSEfU4ww8PZ8F3QOrqu5m1x35V0V1CR+A+9W27RcXsYUoEafCvrVqVY7xeAAAA==",
+   "set": "character",
+   "key": null,
+   "cap": "電影感｜夜景",
+   "auto_focus": [
+    47.6,
+    17.9
+   ]
+  },
+  "c-poster": {
+   "sig": 3301331,
+   "w": 6016,
+   "h": 4016,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    56.0,
+    25.0
+   ],
+   "color": "#6e431d",
+   "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAACQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JbACdLwEMAATurBfY3uuyvmqpDQAA/sBPoqpuEr1oFEFlNnF4pnUd5Si0vR0YtM33MbhBV6a1FX558foktM61xhu1G6oq0a50Ixk6LD+FiGKhermx8WuKWvI376PsfcwrdnIrbLbniS8TJ8x/OoSG7HKMUsLz04JGciJV36urFFwYApnpBoMuSmkDzj4LLjba+mzW2MRXb9AQAAA=",
+   "set": "character",
+   "key": null,
+   "cap": "電影海報感",
+   "auto_focus": [
+    48.3,
+    23.7
+   ]
+  },
+  "h-jy-ear": {
+   "sig": 90891,
+   "w": 960,
+   "h": 628,
+   "widths": [
+    480,
+    960
+   ],
+   "focus": [
+    38.2,
+    17.1
+   ],
+   "color": "#7e747c",
+   "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQBOkCYhAbw8Yi99dspzJZ/SAAP5f2F7XJIvqm5kMIKvIlE7H8WkILwd2AdMfzRkFvwa5V2pDzr2T5Mb+D2E/kt51xm1JwFAygU9ATgnd+88PHRVtTAnkMkDf7cY5yUQgjrB3BdruVvnKLMQ893Yvcq2AAA==",
+   "set": "hand",
+   "key": null,
+   "cap": "珠寶手模｜耳際",
+   "auto_focus": [
+    38.2,
+    17.1
+   ]
+  },
+  "h-jy-ring": {
+   "sig": 140062,
+   "w": 1838,
+   "h": 1225,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": null,
+   "color": "#d8c7cb",
+   "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACwAwCdASoYABAAPu1iqU2ppaQiMAgBMB2JQBWAA3TOyJGfojTWAAD+3ux9XK2V/BT95Ebatla5Ul6C1uMzC+M6wtZATyrqNramlIs+OBBDpzape2okMAAA",
+   "set": "hand",
+   "key": null,
+   "cap": "珠寶手模｜戒指",
+   "auto_focus": null
+  },
+  "h-emerald": {
+   "sig": 68296,
+   "w": 600,
+   "h": 600,
+   "widths": [
+    480,
+    600
+   ],
+   "focus": null,
+   "color": "#bfaca3",
+   "lqip": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4IOAAAAAQBgCdASoYABgAPu1gq1AppKOisBgIATAdiWIAnTMkv9ghY3cb/5Qr5YpYZpr6sSmBctgQXJdK6AAA/tecHlcTsucy/TjirIgTEuesH6A0RHHj0TDAG8paQ8g5uVpSIF2TdMYG+ui0ZTUPnxSRYbSFwQ16ADXNOlMzuAHCwkDNwp9kL8Loo78oRL7tHTTFA7hzQJJ8o5TaVQ8c7BILJ9D3PYwnaW9ZbhNQp/KsS32lexkgf101OtEY/+jXkYbbKD6RzvM0jEIl7Q8+mFajK7Y57enkcq3SNuV4JPAQPdEAAA==",
+   "set": "hand",
+   "key": null,
+   "cap": "珠寶手模｜祖母綠",
+   "auto_focus": null
+  },
+  "h-diamond-1": {
+   "sig": 439187,
+   "w": 2048,
+   "h": 2048,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    46.6,
+    71.9
+   ],
+   "color": "#cbb497",
+   "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAQBQCdASoYABgAPu1qqFAppiOiqA1RMB2JQBdgAb4KEz8KyW8GdAay97XPt3uQ84HoAPljCdJ/1kNZRMek/KhONEpK+9K6FGF0QV7wN+BSw4Ansqe1pz8jv4wlg3y8aShr3vjxjZ1K3i0LinGg4+P+/i17rJ96JIPJNWRl1gIr043Mnunq72qBu6cLgfVr3hzzy60dd1vuACCiOc8igi9gJ9cZN6cAAAA=",
+   "set": "hand",
+   "key": null,
+   "cap": "鑽石手模｜情人節",
+   "auto_focus": [
+    46.6,
+    71.9
+   ]
+  },
+  "h-diamond-2": {
+   "sig": 300844,
+   "w": 1000,
+   "h": 1422,
+   "widths": [
+    480,
+    960
+   ],
+   "focus": [
+    26.9,
+    23.6
+   ],
+   "color": "#d3bfa4",
+   "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAwBQCdASoRABgAPu1qrVEppaQiqAqpMB2JQBBcoIvowj/Rg4m0JYErlvevR9ZrLwe6AAD+BeS8RMgofpMrAtUCDGw61lx7pWSyBvQFwf1UZY+ptGFjqT/pEuK9fO34x4Tts0YDAsTs7olLAOw+GHnKMplq+ONX9fGv+yhntgRhmhIqKCutgAAA",
+   "set": "hand",
+   "key": null,
+   "cap": "鑽石手模",
+   "auto_focus": [
+    26.9,
+    23.6
+   ]
+  },
+  "h-mono": {
+   "sig": 609242,
+   "w": 1000,
+   "h": 1422,
+   "widths": [
+    480,
+    960
+   ],
+   "focus": null,
+   "color": "#9d9d9c",
+   "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAACQBACdASoRABgAPu1ur1IppiQiqAgBMB2JaQAAHAwI54vQCNrVqk7R+bW/qAAA/fok1rCGI8ZYB28LhDLbXMNiX7FgmeKYQTIOUk5Yfn7TXSxzX5KIzwfLqbai+APzimbhfldnZtGEorfYtrXMUQsoB2+mu7RFBk087BQJ/72CxJuWMBKOQ16ARKVP84fEiQPPAAAA",
+   "set": "hand",
+   "key": null,
+   "cap": "黑白｜珠寶手模",
+   "auto_focus": null
+  },
+  "h-sg-1": {
+   "sig": 183919,
+   "w": 1092,
+   "h": 1498,
+   "widths": [
+    480,
+    960
+   ],
+   "focus": null,
+   "color": "#c8a7b7",
+   "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABwBACdASoRABgAPu1mrE8ppaQjMBgIATAdiUAU4oGN5yQepiYmBJeBm6jj2AD+4TdVS58y5Dbn14W6Za0rHvgDqQ/D/XVTF6sD7KG5Xy96RJA2/VPz17Dry5kd4Y2TBu9A/4pm2uGkXbuJR6IJt1Pv28kUITfEat3ExuDV5A85P2MTkE1d/D+VcK0iAAAA",
+   "set": "hand",
+   "key": null,
+   "cap": "新加坡飾品",
+   "auto_focus": null
+  },
+  "h-sg-2": {
+   "sig": 252486,
+   "w": 1046,
+   "h": 1568,
+   "widths": [
+    480,
+    960
+   ],
+   "focus": null,
+   "color": "#b497a6",
+   "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZgCo9Bu1xcvu7ogg3poOruAA/rUVK5G79QTCVa8p/a3Mb7TVPBB+/FaJvOqntYGZeqOCZarSSNm2XeYSHTOCOBat0bmqERyd1gGjbOjQLQPfWFNL01JGg9P+ja5/IbeD4XUb3mVXql02P2FPP6rQCe+Yngb+wb2RfT67+ruvSFFJuuj66dSfKOfyAAAA",
+   "set": "hand",
+   "key": null,
+   "cap": "新加坡飾品",
+   "auto_focus": null
+  },
+  "h-sg-3": {
+   "sig": 263004,
+   "w": 1046,
+   "h": 1568,
+   "widths": [
+    480,
+    960
+   ],
+   "focus": [
+    45.5,
+    23.0
+   ],
+   "color": "#c398a8",
+   "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JaAC/OYx2oYrnx1pNNcjy/YjQAP7WjJiqmVst4hUvKnMS6dtW+Zeq+1F0VM7p3kNQ8WQTu/EbBS2LFw8mLJw3l656J3tDh+3s7Mb/suxxDmVF2l+C01HmZrvkdSrJwmD5WnFh7BjIDVEEUxbDrTn4dyvnXSVDx3Zl2i1ph/nsbizBWiGpffAA",
+   "set": "hand",
+   "key": null,
+   "cap": "新加坡飾品",
+   "auto_focus": [
+    45.5,
+    23.0
+   ]
+  },
+  "h-kirin": {
+   "sig": 304624,
+   "w": 1974,
+   "h": 1125,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": null,
+   "color": "#cecbb3",
+   "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACxGwABloYFTUnrtvSHaqsAAP7e85quIBkqfUilpBCiW7AH0UcF6azBq1kgUN1UDicTxY/2KDaXZsdVqJ0L+7EbS5nL2y883K/1fIMVX/4Lg0/WXP12tJCSyMyVFUWFnBv4tIx4kAAA",
+   "set": "hand",
+   "key": "kirin",
+   "cap": "KIRIN 午後の紅茶",
+   "auto_focus": null
+  },
+  "h-biore-spray": {
+   "sig": 119213,
+   "w": 1284,
+   "h": 707,
+   "widths": [
+    480,
+    960,
+    1284
+   ],
+   "focus": null,
+   "color": "#7ec0d7",
+   "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoYAA0APu1iqk2ppaQiMAgBMB2JbACdMoR4GCTFgQRj9TYshAD3IBlF3qT6IE01e4iP4xkjjVuRuu9+vKAXRzifqBfp1s3Rd0xYZtpHPMV3abPuX8rq5oke5qdPq/MG9xfi7mAo+7Vv38nj5AAAAA==",
+   "set": "hand",
+   "key": "biore_spray",
+   "cap": "Bioré 水霧防曬",
+   "auto_focus": null
+  },
+  "h-biore-uv": {
+   "sig": 144730,
+   "w": 1718,
+   "h": 952,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": null,
+   "color": "#bac1c4",
+   "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JZQCuHCPs2ZD91VZ0CAAA/sjYDo2Pbdr4k0HX2Tuuz+6hxI9A9RARo6vB33D59H1WWzkn5ptu6Yo7vujCHm3I9c8QAA==",
+   "set": "hand",
+   "key": "biore_water",
+   "cap": "Bioré UV 防曬",
+   "auto_focus": null
+  },
+  "h-lbion": {
+   "sig": "94093|[(88, 78, 98, 95)]|None",
+   "w": 1206,
+   "h": 666,
+   "widths": [
+    480,
+    960,
+    1206
+   ],
+   "focus": null,
+   "auto_focus": null,
+   "color": "#aabacf",
+   "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwBACdASoYAA0APu1iqk2ppaQiMAgBMB2JbACdMoMjbEiDdu//qqjpgmAA/sZ6LN6vjk7VNwdJI7sWvlw/UUKThT3ezXu0kQASLV+r37HOHVldzpJgOU+ap+gal0j3+QGxmxQ/OSYBgAAA",
+   "set": "hand",
+   "key": "lbion",
+   "cap": "日本化妝水"
+  },
+  "h-idio": {
+   "sig": 114865,
+   "w": 1206,
+   "h": 663,
+   "widths": [
+    480,
+    960,
+    1206
+   ],
+   "focus": [
+    42.6,
+    45.8
+   ],
+   "color": "#a88f7a",
+   "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAQBACdASoYAA0APu1iqU2ppaQiMAgBMB2JbACdMoADaj1lBTiHpJpiKAD+50G+qKBbEd/2f8GGiFqsSYnaaHjkT+25BJayfnNE8G58i44/zPPpy8C7k9+zuqDA/829L3/RF/P5NjjDuA/lQI8vjZx3+TbJykigeoLJ1fUuxm2GygN2ceYm+Wpno+volMif4fp9uY8VYqJB3JGgAAA=",
+   "set": "hand",
+   "key": "idio",
+   "cap": "IDIO 橙纖凍",
+   "auto_focus": [
+    42.6,
+    45.8
+   ]
+  },
+  "h-nivea": {
+   "sig": "183673|[(89, 91.5, 98, 99)]|None",
+   "w": 1242,
+   "h": 1540,
+   "widths": [
+    480,
+    960,
+    1242
+   ],
+   "focus": null,
+   "auto_focus": null,
+   "color": "#cbc4c6",
+   "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABwBACdASoTABgAPu1kqk+ppSOiMBgIATAdiUAXqwHo7bBaVWLN68STdmzZIAD+6pdd/ymk1x9LNdXmKNiCTyJb6DKNFw9kavTbqw3UgTptBmGS1654IR1R3Gd2F8X94gMVD/OqSaWglGIKzxxFuPoA",
+   "set": "hand",
+   "key": "nivea21",
+   "cap": "妮維雅 護手霜"
+  },
+  "h-nivea-portrait": {
+   "sig": 3294790,
+   "w": 2316,
+   "h": 3088,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    34.0,
+    33.6
+   ],
+   "color": "#a1938c",
+   "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADQBACdASoSABgAPu1wr1IppiQiqAgBMB2JQBfnAUr3ibhC+i4xD6RIqYry8iToAAD8WMsf8nhecuVJH7VWlLtIiqyr1U8x898AwvqgTdE/3QwNFP59jwOU4ch+ZagP03FFhEAksCbwt2MJp1RBX59CWliZ0wUhT30j876OhnzPCZCBtxCLaOTdKD1c/d4dDCgI/AgBQ78bVhJ8GIOKzWwoCXKUYQXU6AA=",
+   "set": "hand",
+   "key": "nivea21",
+   "cap": "妮維雅｜平面",
+   "auto_focus": [
+    34.0,
+    33.6
+   ]
+  },
+  "h-clorox": {
+   "sig": 219633,
+   "w": 1284,
+   "h": 564,
+   "widths": [
+    480,
+    960,
+    1284
+   ],
+   "focus": [
+    55.0,
+    40.0
+   ],
+   "color": "#b7795e",
+   "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAADQBACdASoYAAsAPu1kqU2ppaOiMAgBMB2JbACdMoRwGQgAcClAhFT4brpI7w2dgAD2nuCKpHsnQmZxZizeBwHpzBSg4CQjf8hTCnnMl12A+6pT+N3spba8qIM1cdTAaedQJmtmIwdCEDI3KuPnjKJkgnoHl/DMMUizKbmLr84fuYfUcySpcy+U8yc388m7p9/yOBcQBmLCAAAA",
+   "set": "hand",
+   "key": "clorox",
+   "cap": "高樂氏 清潔劑",
+   "auto_focus": [
+    15.5,
+    41.9
+   ]
+  },
+  "h-bosch-1": {
+   "sig": 2905099,
+   "w": 1159,
+   "h": 1712,
+   "widths": [
+    480,
+    960,
+    1159
+   ],
+   "focus": [
+    15.0,
+    55.0
+   ],
+   "color": "#99837c",
+   "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOgBD9YyjcqOsK+gXvEWhQAAP7gAQezByXDeMhpxr0/pinWv7O+SnqYO60XAhy7sCbQb6p+i++9dM8w4IDFDYcTt4AZzod/T4pPX99vnoev13/rlA469IskM3W1XXCBeYvqvSdQN7NVTxHf9Sj37qRF3yQku/ypXYcB6BEJbH4ud3ebCl+epESQNuYYiEZC6ggn9wAAAA==",
+   "set": "hand",
+   "key": "bosch",
+   "cap": "BOSCH 洗碗機",
+   "auto_focus": [
+    89.4,
+    74.4
+   ]
+  },
+  "h-bosch-2": {
+   "sig": 209802,
+   "w": 1227,
+   "h": 589,
+   "widths": [
+    480,
+    960,
+    1227
+   ],
+   "focus": [
+    94.2,
+    59.9
+   ],
+   "color": "#917972",
+   "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAACQBACdASoYAAwAPu1iqU2ppaOiMAgBMB2JYgCdMoADf1ISgRZM816pGB7gkAAA/rILFGdH9jl4WiLBbjIy33/uKZR1O4C6wCvHi3J6cJHztAporuWUKdUVtTJ1EfArocf2esXf9Q+VSJFL91nKV/lkar/cZt9GB/FMSPSP00h8MVPuu2FK3Rmncc3eSapJ7AA=",
+   "set": "hand",
+   "key": "bosch",
+   "cap": "BOSCH 洗碗機",
+   "auto_focus": [
+    94.2,
+    59.9
+   ]
+  },
+  "h-prima-jw": {
+   "sig": 934495,
+   "w": 2730,
+   "h": 4096,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": null,
+   "color": "#8c6c46",
+   "lqip": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdL1AViyyr65GnsOF1w4LyAAD+wbR8+tgejq4Y+oydzIhDg2aOzTuny6rWT34KLzkvQCMewKG9OaXb2xz7p3ZfvTOie+nF5+gJojxLaI1JmFoZmfcAjHH+c+NlmZvaLLXxgOZwi0lPVbMV5145ZIIr72Z7iatt/thehRlIy370LajgrN+wQpjP22jkevxYV+KwK1oGUf3dxdQjWBYrlKk9E5ujv4Vwo2R5lAVg+Gn8c6LOAA==",
+   "set": "hand",
+   "key": "citycafe_jw",
+   "cap": "CITY PRIMA × Johnnie Walker",
+   "auto_focus": null
+  },
+  "h-711-tea-1": {
+   "sig": 253024,
+   "w": 953,
+   "h": 955,
+   "widths": [
+    480,
+    953
+   ],
+   "focus": [
+    60.0,
+    35.0
+   ],
+   "color": "#663f37",
+   "lqip": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAADwBQCdASoYABgAPu1sq1EppaOiqAqpMB2JZACdMt9OAbUMhZbyB0/EVLuClXSU3AUtKGPHbNN4AAD+7E0Y+7yvXQz80vJnmC80BqktcsPKQjk39k6LQ+32bhe1inBR4b5ydhGKjmFTOGznzkIEffRSs4utsyYekCz2wA4Hw5vt3xyVDJMG68W3gndIhW0r7D33fawZR1D4ZmUsYuoF4bzFODHqpf8BytvyKAo81FOfpNwoDc26+FSQO3l5g5SaOeW7OD8q6Di9dmU178Khj11onKQRBYknYOYa5ctAAAA=",
+   "set": "hand",
+   "key": null,
+   "cap": "7-ELEVEN 提草茶 × 慕夏",
+   "auto_focus": [
+    76.9,
+    85.2
+   ]
+  },
+  "h-711-tea-2": {
+   "sig": 1323555,
+   "w": 3262,
+   "h": 2275,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": null,
+   "color": "#7b5952",
+   "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAACwBACdASoYABEAPu1sq1EppaOiqAqpMB2JQAADn4FehCdX9NuHjjzbBDOzEtPAAP62uDBECx/TxW9u7GFHD1tZMm/E2ee81iEvFLtAWpzKCPupX2oWW0qG67jKR7jTJeBV1O3q7rRYmfDRjtUoXz9ckwaJOER0njvZjGNBt+O0EbceLUpKeQv9NOWxcKgEpCzyciBU4HccrRyKmcyWlHGLWG/pk4oTkHAEzwAA",
+   "set": "hand",
+   "key": null,
+   "cap": "7-ELEVEN 提草茶｜平面",
+   "auto_focus": null
+  },
+  "h-oil": {
+   "sig": 3278219,
+   "w": 3728,
+   "h": 4630,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": null,
+   "color": "#af998e",
+   "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABQBQCdASoTABgAPu1mq06ppaOiKA1RMB2JYwC7IVyBZgo38tMpxwBfhpL2/umiT2J5iAAA/vK05c/vB/2O2ScdRWXNraEmE8dFgyKQt48QBHntQG4tsgyR8wFoJXQ4gIykwLHZexwzGQDEDW1tpyVjxaXxWuRuYzI18NBL6xBHpFLrDYHK9HnQRzeIXKQA",
+   "set": "hand",
+   "key": null,
+   "cap": "精油｜手部特寫",
+   "auto_focus": null
+  },
+  "h-gift": {
+   "sig": 136471,
+   "w": 1568,
+   "h": 1044,
+   "widths": [
+    480,
+    960,
+    1568
+   ],
+   "focus": null,
+   "color": "#422b32",
+   "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABQBACdASoYABAAPu1iqk4ppaQiMAgBMB2JQAB8jUX1i3wsadIv/sDtSowAAP7jtXB0824EYsupEOn1/hbXjjx/HRNrmlJPnwEbRLJ3c4T7h2a+3sEGtEY5QRUmOvmbEc74GoOH4lAMVtZAhOc/iLYdhaqfLg9dcxJ5wAAA",
+   "set": "hand",
+   "key": null,
+   "cap": "禮盒｜手部特寫",
+   "auto_focus": null
+  },
+  "h-xmas": {
+   "sig": 6086951,
+   "w": 7550,
+   "h": 4719,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": null,
+   "color": "#8f7766",
+   "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAAAQBACdASoYAA8APu1iqU2ppaOiMAgBMB2JZgCdMoACjQKEwSGozPBHAADN8fF6WfdBgpEAKaruLCpOGR8d1JSF8do2+hHJu+lN2kX7R9dt6dAZOWk8T4FxWhEHOCB3dlwbz0zitKdHv5LxR7yl4Pu8ZGGsoK1sD+f0+nzR3K8Dq5/9Qx8LL4/nQwprvVUcIGZ4SgrKz6Xk4zsYR9nhyg1BCO/HculgrXkJbYAA",
+   "set": "hand",
+   "key": null,
+   "cap": "聖誕餐桌｜平面",
+   "auto_focus": null
+  },
+  "h-set-biore": {
+   "sig": 375430,
+   "w": 960,
+   "h": 1706,
+   "widths": [
+    480,
+    960
+   ],
+   "focus": [
+    50.7,
+    49.6
+   ],
+   "color": "#70788e",
+   "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAQBACdASoOABgAPu1iqU2ppaOiMAgBMB2JbACdAB6XED+V1ZdziFalAAD+fItv44+7tEiLGy72+NnOOVQTv8Eym/Xuq+xUA0Ne93yY9Q1ph46T6FI63mFUCHgqXIBXrnEP8uKeOmooQ4Bbl4+/k6WOGXybYEKRW/8/LP7UxdNuIqzg97zMuL2AUphw+ouY9kFAu7SLQAA=",
+   "set": "hand",
+   "key": "biore_water",
+   "cap": "拍攝現場｜蜜妮防曬",
+   "auto_focus": [
+    50.7,
+    49.6
+   ]
+  },
+  "h-set-foundation": {
+   "sig": 318374,
+   "w": 1532,
+   "h": 1070,
+   "widths": [
+    480,
+    960,
+    1532
+   ],
+   "focus": [
+    48.4,
+    31.5
+   ],
+   "color": "#a4907c",
+   "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAACQBACdASoYABEAPu1qr1CppaSiqAqpMB2JQBdmW+A1QMYQJrfX+lwfsxmrH2AA/eO8lDev7DWRWeaUVdXiHSTGektLB2WAmxZwsfiz/Lp5B6ayDfRxJJox650W9c/MvpsZtnDvDp3u6OTTqZS04ryDgfncF6HNagF8/beya50m8gSdQWCLUFgi1BYI30By2f+EYBlTFWfgAAAA",
+   "set": "hand",
+   "key": null,
+   "cap": "拍攝現場｜粉底液",
+   "auto_focus": [
+    48.4,
+    31.5
+   ]
+  },
+  "x-uniqlo": {
+   "sig": 238707,
+   "w": 1920,
+   "h": 1080,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    41.2,
+    31.4
+   ],
+   "color": "#6f8593",
+   "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZACdL1yBaI2DotvkwSCld7mQAP6hGB04LOIGOEIdM84IaZZ85zYcDh1lnQfYYlvlDccl8gdJb0ONZkJeOhNzCxCWVcTlb+ZyNFp8OWtJdc/0l18urmtJQTzMPmhV0gGgAA==",
+   "set": "still",
+   "key": "uniqlo",
+   "cap": "UNIQLO AIRism",
+   "auto_focus": [
+    41.2,
+    31.4
+   ]
+  },
+  "x-uniqlo-2": {
+   "sig": 246693,
+   "w": 1284,
+   "h": 715,
+   "widths": [
+    480,
+    960,
+    1284
+   ],
+   "focus": [
+    67.6,
+    36.6
+   ],
+   "color": "#5e6d7b",
+   "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JQBYdgtrMFj5VFqzhjKJgAPuHND97gCo7eai1p3Xt1sQueJAWIelF4/qbZIp97zUFnN8/OZ2m6bSU9DKGKD705o1OIob7i9uC2BvUbHNElpiESNYGfRVmQXF1OwAA",
+   "set": "still",
+   "key": "uniqlo",
+   "cap": "UNIQLO AIRism｜都市篇",
+   "auto_focus": [
+    67.6,
+    36.6
+   ]
+  },
+  "x-cabin-1": {
+   "sig": 816482,
+   "w": 1440,
+   "h": 1920,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "focus": [
+    71.4,
+    21.7
+   ],
+   "color": "#9c8d85",
+   "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAADQBACdASoSABgAPu1oqk+ppaOiKA1RMB2JZQDKABGHuab7p9eMINMsB81YntKegAD875JkmChqBcc6qBQqjNrvEvi687W2GKWHS4F8dCA5bX/+g7SN7d9/rx7j8+ygboeM+SuEB8IwYy4P3KYIoRpcM3xvYcd3cuiagC8jjpxhShl8rAJvKfP5us/dW1YgOLKGlBVA8QxQAA==",
+   "set": "still",
+   "key": null,
+   "cap": "空服員造型",
+   "auto_focus": [
+    71.4,
+    21.7
+   ]
+  },
+  "x-cabin-2": {
+   "sig": 846038,
+   "w": 1440,
+   "h": 1920,
+   "widths": [
+    480,
+    960,
+    1440
+   ],
+   "focus": [
+    55.2,
+    16.4
+   ],
+   "color": "#91857f",
+   "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBQCdASoSABgAPu1oqVAppiOiqA1RMB2JZwDGQBE2U0novT/ZE1SNICNM6JYiJ2/UgAAA/rIzO/e9KJJR60CdfHqaLea+C9m0CZrGoO2ZFkodkZDMcl5am0JSqCmOdHdDRPz+Z3A6ZOTlRvD5eNTQid7iHWCpKDmX3OUw3ANwvINsc10BQsM7lwrMRQLK+wAAAA==",
+   "set": "still",
+   "key": null,
+   "cap": "空服員造型",
+   "auto_focus": [
+    55.2,
+    16.4
+   ]
+  },
+  "x-exec": {
+   "sig": 4071073,
+   "w": 6000,
+   "h": 4000,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    47.6,
+    43.7
+   ],
+   "color": "#83878c",
+   "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JZwDE2CHoSGfW78AUTnUAAP7q8kFIXAL+EyzQ3Szw5LElXU5crMU0eQBBaGVhgGLzMstXIdAxZo8i49OiuOSbz7tOG8Fs/mye+8bp3aCvoGiMZyrm03yrkFCU0VrJoRs1AAAA",
+   "set": "still",
+   "key": null,
+   "cap": "都會知性｜劇照",
+   "auto_focus": [
+    47.6,
+    43.7
+   ]
+  },
+  "x-beauty": {
+   "sig": 57460,
+   "w": 1008,
+   "h": 560,
+   "widths": [
+    480,
+    960
+   ],
+   "focus": [
+    55.5,
+    32.9
+   ],
+   "color": "#cebab1",
+   "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAwCdASoYAA0APu1iqk2ppaQiMAgBMB2JQBOgBCm5q+6y6MgXRAAA/rSyGwzQcQz7KhY1W+MPA6jVFuUPFxwP/lbnLB+4WBl93B5+UgJ7v4vOIsfW9lXB5WmFbwAA",
+   "set": "still",
+   "key": null,
+   "cap": "保養品｜劇照",
+   "auto_focus": [
+    55.5,
+    32.9
+   ]
+  },
+  "x-px-hotpot": {
+   "sig": 153376,
+   "w": 1206,
+   "h": 649,
+   "widths": [
+    480,
+    960,
+    1206
+   ],
+   "focus": [
+    74.9,
+    44.1
+   ],
+   "color": "#674933",
+   "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JZgCdMoR3ACV5lijFnMBvK0mAAP7mHkFxNxR1GjifgXhG2QhV/Xp7XnI88fFy5Qbpiwvun4lNI2XCU0n3PvskA7AaTt2lvvT8YRyywPQ0kVilGpC7SRrSc/askqrvDHH29JEJF96IqvsAgFvOCsPzyM6AAA==",
+   "set": "still",
+   "key": "px_hotpot",
+   "cap": "全聯火鍋祭",
+   "auto_focus": [
+    74.9,
+    44.1
+   ]
+  },
+  "x-centrum": {
+   "sig": 150931,
+   "w": 1206,
+   "h": 671,
+   "widths": [
+    480,
+    960,
+    1206
+   ],
+   "focus": [
+    71.8,
+    42.4
+   ],
+   "color": "#b5a085",
+   "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAwBACdASoYAA0APu1iqU2ppaOiMAgBMB2JaACdMoRwACGcLGF8wXrECQAA/rPjqREGMWRjqSsMgUXKA1jDa0/GWozhtoAp3WK6c5OOEr23RNcTl+6dju/rXaMZiSeQITBW1nJq8gT8yHTR/FafkcFA2NW9FSc/asWnCzg9C2ePgOYFLAAAAA==",
+   "set": "still",
+   "key": "centrum",
+   "cap": "善存｜全家人",
+   "auto_focus": [
+    71.8,
+    42.4
+   ]
+  },
+  "x-rinnai": {
+   "sig": 91737,
+   "w": 1206,
+   "h": 672,
+   "widths": [
+    480,
+    960,
+    1206
+   ],
+   "focus": [
+    35.4,
+    51.6
+   ],
+   "color": "#a59c91",
+   "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQBACdASoYAA0APu1iqk2ppaQiMAgBMB2JYwCdABRa83gurKnZK3KIAAD8q/ry9Hyv5pSpwT3/TiHNTjKDf2+yVnyCDdW7qkZw3vwBiL4mILeXJuhHcfW52vWHw8ZIdC7mzQxDpgsKO00AAAA=",
+   "set": "still",
+   "key": "rinnai",
+   "cap": "林內 熱水器",
+   "auto_focus": [
+    35.4,
+    51.6
+   ]
+  },
+  "x-rtmart": {
+   "sig": 569707,
+   "w": 2048,
+   "h": 2048,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    37.5,
+    34.8
+   ],
+   "color": "#cca693",
+   "lqip": "data:image/webp;base64,UklGRggBAABXRUJQVlA4IPwAAACQBQCdASoYABgAPu1qrFCppaQiqAqpMB2JbACdMtPxgCSIbOKLTQ8ENR8P7aoHyiuSvxD7IAD+W6UxBEnSsPEGL71Rs1CIBVW8J+2docrxKAODRVSiIgefnDROQPw1h8dMiXISD3JoXTrpnDFjdS6jZm0OZeUsp6NQj4DA1bSYJq7bx5XzouZ4fHNgAe2fL9Yr49FtxNL1ndRzTU2A9LlBYyghv9abQfQle3Q6ASVPMfhzPPYc8d/G8IbsvGscFsYfpE92uZKSYctbMqWWST2oDAbMMc1mlTyoQC3611uI9gdqlxzhhfbQj1KQL6prEdWHlvtVRymfoCm8AAA=",
+   "set": "still",
+   "key": "rtmart",
+   "cap": "寶家 開幕平面",
+   "auto_focus": [
+    37.5,
+    34.8
+   ]
+  },
+  "x-gov-1": {
+   "sig": "168846|None|(0, 0, 100, 89)",
+   "w": 1284,
+   "h": 643,
+   "widths": [
+    480,
+    960,
+    1284
+   ],
+   "focus": [
+    22.0,
+    50.6
+   ],
+   "auto_focus": [
+    54.7,
+    39.5
+   ],
+   "color": "#556d82",
+   "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAwBACdASoYAAwAPu1iqU2ppaQiMAgBMB2JagCdMoAB/TaMG/2ZFKn7BMAA/sWsjeMvf0a8TSMnWA94yqsd2uX+4lbRm5tKdRW4Yoz+qwCnbHaZqMvzBZdmbI8q1y0p8vO7TfgVWuDFvJlWXxf1adBke5RuaGl8UTVC9lPvEDr8vzijduFa2nYT5+HYbXRg96A6zj8NdfLXSAAA",
+   "set": "still",
+   "key": null,
+   "cap": "形象片劇照"
+  },
+  "x-gov-2": {
+   "sig": "188291|None|(0, 0, 100, 89)",
+   "w": 1284,
+   "h": 638,
+   "widths": [
+    480,
+    960,
+    1284
+   ],
+   "focus": [
+    46.0,
+    61.8
+   ],
+   "auto_focus": [
+    49.9,
+    41.2
+   ],
+   "color": "#66663f",
+   "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAABQBACdASoYAAwAPu1iqU2ppaOiMAgBMB2JbAC7MoAC5Q+fJJmS7rRHbeIAAPzsep1JO/tiP4J5EvvI9Z5PfDjKoUZM/8e3yjnQ4Tuz8jkpyVQP4JNYXSIQTj/1Hh/O7sFTIc4B6HjUcm8I+Xvtk6GGL0MWb701MiKI24a71xhD55vu16plAAAA",
+   "set": "still",
+   "key": null,
+   "cap": "形象片劇照"
+  },
+  "x-gov-3": {
+   "sig": "153878|None|(0, 0, 100, 89)",
+   "w": 1284,
+   "h": 632,
+   "widths": [
+    480,
+    960,
+    1284
+   ],
+   "focus": [
+    22.0,
+    61.8
+   ],
+   "auto_focus": [
+    55.6,
+    45.4
+   ],
+   "color": "#566b7e",
+   "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAQBACdASoYAAwAPu1iqk2ppaQiMAgBMB2JagCdMoABWXXqzLKEzbmo2AD+xEdfzCpwIBZjdNVYnSTOjj9K8jj+a5mi22vVl3jw5biWv6W2ljC9LshiRxvJhi79AKDw9u3rtTh/svgSIJgHX+RdQ/ydVg+ptmQmD1G7ZMGWYMxpT5Rqr90Xx6ZTq8lLyxXn5xt5+IPdONuBQ1im+p7B0RgLUqIAAA==",
+   "set": "still",
+   "key": null,
+   "cap": "形象片劇照"
+  },
+  "x-blouse": {
+   "sig": 1213884,
+   "w": 1036,
+   "h": 893,
+   "widths": [
+    480,
+    960
+   ],
+   "focus": [
+    52.8,
+    20.5
+   ],
+   "color": "#798b91",
+   "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAADwBQCdASoYABUAPu1sq1EppaOiqAqpMB2JaAC1Gt65btAA3Qglaow+dUg0oi/+i5uyGzJLZJuBgAD+7UufVDwRwzMuQYs2d5szZDgkvjoGC36g2YF/is3H9yPrSfx2jzwTrMsv5V8UoaE2kKAFGxLqwBiTk2bMIO35iZsKQH4iAaMLRa6jMuuC8q8pA0cmuNFGut8WLGkj4KStDoOZvuUlJDqwMhwHSqW5SmdM4dbJGRaUAbwAAA==",
+   "set": "still",
+   "key": null,
+   "cap": "形象片劇照",
+   "auto_focus": [
+    52.8,
+    20.5
+   ]
+  },
+  "x-serum-1": {
+   "sig": 1464724,
+   "w": 2000,
+   "h": 1334,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": null,
+   "color": "#dcc0ae",
+   "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABwBACdASoYABAAPu1iqU2ppaQiMAgBMB2JQBOkCYhga8jEfElX+B4fj8TWUAD+00naQLuKlNImtFuc7a2Lmg+PjTAM+02ty23Bo2KaTrGwHX7FvHNxV6cS6atp9XQFMX2B9ITcB+vDDe60Oj7MScxqENQRCK1ODAA=",
+   "set": "still",
+   "key": null,
+   "cap": "保養品｜平面",
+   "auto_focus": null
+  },
+  "x-serum-2": {
+   "sig": 1497883,
+   "w": 2000,
+   "h": 1334,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    52.1,
+    38.2
+   ],
+   "color": "#e1c2ab",
+   "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwBACdASoYABAAPu1iqU2ppaQiMAgBMB2JYgCdLwABz9ayrUKztBFKGAAA/tNJu9P/4XXYJ2IQGpcYx9TvHLE2falIHR5JBRDf6MsvhHdysSMnDxV3svZG5Yzp+kAz87LXPBdM2gA=",
+   "set": "still",
+   "key": null,
+   "cap": "保養品｜平面",
+   "auto_focus": [
+    52.1,
+    38.2
+   ]
+  },
+  "x-splash": {
+   "sig": 169720,
+   "w": 1284,
+   "h": 704,
+   "widths": [
+    480,
+    960,
+    1284
+   ],
+   "focus": null,
+   "color": "#a09aa0",
+   "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBACdASoYAA0APu1iqk4ppaQiMAgBMB2JZQC06BkqCzpHl6w0zCdGdvYA/MkG70OpNeFZQHSMeAU4S0w9h4VBC5iYxq28+VDgcK49lPGQTGdt+XflAjtprW+2BzGaueo9XDCm3B9qbLO6LoeyY7yAAAA=",
+   "set": "still",
+   "key": null,
+   "cap": "洗面乳｜潑水",
+   "auto_focus": null
+  },
+  "x-mirror": {
+   "sig": 108139,
+   "w": 1284,
+   "h": 714,
+   "widths": [
+    480,
+    960,
+    1284
+   ],
+   "focus": [
+    43.2,
+    32.4
+   ],
+   "color": "#afaba9",
+   "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwBACdASoYAA0APu1yrU+pp6QiMAgBMB2JQBdnf9gMIj4+6kogsf6U6FAA/t6+3HPLfqKmT7sdKwz/RbBJEIJcOE/ZJDMMs9NvTChdnoSqiDvhqBAel3g6ueMzX38sn9k/2gAA",
+   "set": "still",
+   "key": null,
+   "cap": "洗面乳｜鏡前",
+   "auto_focus": [
+    43.2,
+    32.4
+   ]
+  },
+  "x-pore": {
+   "sig": 141237,
+   "w": 1284,
+   "h": 701,
+   "widths": [
+    480,
+    960,
+    1284
+   ],
+   "focus": null,
+   "color": "#b8b0ae",
+   "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQBACdASoYAA0APu1qrU8ppiQiMAgBMB2JQBYdjS4ZRKhZZALHkkj6YAD++qqnjayLKH0y3lSJiO+3HFbT0C4dOl+d0kN1pK/D1VP2KyO3X4thCJZUNYtIo4x7Y/+76tRIGfMDqka4b0Yd1AA=",
+   "set": "still",
+   "key": null,
+   "cap": "洗面乳｜特寫",
+   "auto_focus": null
+  },
+  "x-tube": {
+   "sig": 90036,
+   "w": 1284,
+   "h": 704,
+   "widths": [
+    480,
+    960,
+    1284
+   ],
+   "focus": [
+    74.8,
+    36.6
+   ],
+   "color": "#cfcecc",
+   "lqip": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACwAwCdASoYAA0APu1yrU+pp6QiMAgBMB2JZQDCgCHe95xEp81GAAD+3mmm2YG4z4hib3WKiY73gO0SdR4QA1RdE01iYyN12XRrdVSGPAK366AA",
+   "set": "still",
+   "key": null,
+   "cap": "洗面乳｜產品",
+   "auto_focus": [
+    74.8,
+    36.6
+   ]
+  },
+  "x-drama-1": {
+   "sig": "10473644|None|(9.0, 0, 87.5, 92.5)",
+   "w": 2110,
+   "h": 1149,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    76.4,
+    41.1
+   ],
+   "auto_focus": [
+    28.9,
+    28.1
+   ],
+   "color": "#7b7576",
+   "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADwAwCdASoYAA0APu1iqU2ppaQiMAgBMB2JZQC/OBjukSMtpM3MbvwAAP3FCYVYsUvsNf/TXpqtlcSUknRUZ8Mcs39t6/KVeuaxGDB5+1h+Ka+tJut557HIqDPOK8etwPxmgDohFXlLyuqwM0mpo+46PI1chhc85RWmQrtvE3C23A0UnfNtdpRhTANZYeQA",
+   "set": "still",
+   "key": "dadai",
+   "cap": "民視八點檔《大時代》"
+  },
+  "x-drama-2": {
+   "sig": "8634371|None|(9.0, 0, 87.5, 95.0)",
+   "w": 2110,
+   "h": 1180,
+   "widths": [
+    480,
+    960,
+    1600
+   ],
+   "focus": [
+    57.3,
+    42.1
+   ],
+   "auto_focus": null,
+   "color": "#7f797a",
+   "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBACdASoYAA0APu1iqU2ppaOiMAgBMB2JYwDHE8ACpCWL/FDbkGstVJAA/sBjmSVpbugMOao1XqS8QLL6DU2M5tE748V+JdQgn9un2jZuL6XPZPBw3kwGywcq/iRbbdmwHGincJU4WA7mh87hVnrXRJIZu70LlwYyuWEAAAA=",
+   "set": "still",
+   "key": "dadai",
+   "cap": "民視八點檔《大時代》"
+  },
+  "x-queen": {
+   "sig": 254710,
+   "w": 1125,
+   "h": 631,
+   "widths": [
+    480,
+    960,
+    1125
+   ],
+   "focus": [
+    54.8,
+    22.9
+   ],
+   "color": "#706e81",
+   "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAAAwBACdASoYAA0APu1iqk4ppaQiMAgBMB2JagCsIHAC//pRDBI0pwcYpAAA/pvp1jK/lbtum/H9b6DTcrAImhbI8QAFpBdxuE3JklzRLjeL5/92nceOBD6HLektV4B69WeEaFCH3XTspajZ/fbAZ5fQSfoV8Vx/a21AdsoccUm6E91Ta+PSJ3lthbl+Y5NHvBjozoqcjASM9DpdbYSO+cfeW4aWgAAA",
+   "set": "still",
+   "key": "queen",
+   "cap": "Netflix《影后》葉小姐",
+   "auto_focus": [
+    54.8,
+    22.9
+   ]
+  }
+ },
+ "clips": {
+  "niangjia": {
+   "sig": 6945735,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.09,
+   "start": 0.3,
+   "dur": 5,
+   "best_t": 2.8,
+   "score": null,
+   "loop": "assets/video/niangjia.mp4",
+   "hd": null,
+   "loop_kb": 148,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    51.2,
+    34.7
+   ],
+   "color": "#ce9e96",
+   "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JQBOgBZadLD1yoAD+4m6fL5Stn2rzKuJBFFEjICRx21mPzKKEZ4S3ujNB8TTs19g8LUs8MuUkXErCFLfBCXgM034vZdGLW2m1boAA"
+  },
+  "eva_skyshop": {
+   "sig": 227563532,
+   "src_w": 3840,
+   "src_h": 2160,
+   "src_dur": 35.11,
+   "start": 11.9,
+   "dur": 2.7,
+   "best_t": 13.25,
+   "score": null,
+   "loop": "assets/video/eva_skyshop.mp4",
+   "hd": "assets/video/eva_skyshop-hd.mp4",
+   "loop_kb": 139,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 3840,
+   "ph": 2160,
+   "focus": [
+    48.1,
+    47.6
+   ],
+   "color": "#dbb389",
+   "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAABwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdMoMYADv1qsHMH+USa3P4AAD+xM/oTcPUvcYK730ArKm7jtxcV7rXQYzG2oz9UVLKsZxRUJsRtQ8Wga0D+Y15JiNg/GkTl7EpcpFAQXzrcyTAd+TXUzkkLXNEduVTJ8AtrZNYrOubZM9Pk1AA"
+  },
+  "px_hotpot": {
+   "sig": 6077639,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 15.12,
+   "start": 3.2,
+   "dur": 1.9,
+   "best_t": 4.15,
+   "score": null,
+   "loop": "assets/video/px_hotpot.mp4",
+   "hd": "assets/video/px_hotpot-hd.mp4",
+   "loop_kb": 165,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    78.9,
+    25.1
+   ],
+   "color": "#7a573d",
+   "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAACQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JaACdMoR4GCxrtfUo9V4bNldZtoAA/uoS8BI/4K5xw+D2BzAf5NvsIL2hzP2p1fM83j44YljlsRqFUsMTSF+KF5+61AmK3NdcXcEdFd7qlsbxFJatebQsv6XSk8OUi/cJCg3swc3K2h3FlEVl9IfpdacHHd2sHSLFNYjqZEY67BgtZB7zOoqxgAA="
+  },
+  "rinnai": {
+   "sig": 4389373,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.07,
+   "start": 5.4,
+   "dur": 5,
+   "best_t": 7.9,
+   "score": null,
+   "loop": "assets/video/rinnai.mp4",
+   "hd": null,
+   "loop_kb": 91,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    35.6,
+    50.2
+   ],
+   "color": "#a59c91",
+   "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JYwCdACPOeTZjGsRQhxTa1YAA/LJGouutvZi5U1PiJjlOqBKHpAP4VjlVXy437cLZSfMYn4h9gefpX4EqK3UQ9PjYOBVHAh/enAYPirpxXJxE6JJKBkAA"
+  },
+  "jusheng": {
+   "sig": 10818746,
+   "src_w": 1280,
+   "src_h": 702,
+   "src_dur": 75.46,
+   "start": 40.0,
+   "dur": 5,
+   "best_t": 42.5,
+   "score": null,
+   "loop": "assets/video/jusheng.mp4",
+   "hd": null,
+   "loop_kb": 151,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1280,
+   "ph": 702,
+   "focus": [
+    23.2,
+    86.7
+   ],
+   "color": "#836e60",
+   "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JQBOmUAA5VRlUMI4fZS58APz68KjjgqIWLhD8p1XbdhMvzZy2uWXo3fM+pEy5Tb/9lzC02JcXp4uthyuHuYq/bTXqss9tIZRwtLsFKmGOwIJNY4u9FkP+VgzSK7KXm5SQMD/A0gK5AAAA"
+  },
+  "metro_jieke": {
+   "sig": 24791654,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 67.5,
+   "start": 51.3,
+   "dur": 2.55,
+   "best_t": 52.574999999999996,
+   "score": null,
+   "loop": "assets/video/metro_jieke.mp4",
+   "hd": null,
+   "loop_kb": 156,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    59.0,
+    54.9
+   ],
+   "color": "#a27578",
+   "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdMoRwIszjwAmHo7ZONcuqISXp2gAA1swunF7Sh2plIKGkgEmaRHxbKzyxpoPh7GP1wJuwuJJuQ2WeMk3vYyMxX2pIdXvtt64zL47mFC3WdV1OJ3kvEwOhXC6mre97qUqgAAA="
+  },
+  "seirogan": {
+   "sig": 7108984,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 20.09,
+   "start": 8.5,
+   "dur": 5.0,
+   "best_t": 10.0,
+   "score": 0.673,
+   "loop": "assets/video/seirogan.mp4",
+   "hd": null,
+   "loop_kb": 257,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    53.4,
+    56.1
+   ],
+   "color": "#b38440",
+   "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAAAwBQCdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdMoRwEGAbv+BiNI+dZjeM/nq2JoSIAAD+iJhnQN9FljjClnWkPOe8kLOsXfw/o2bQFrTATAGEHu7uD61hj9t6OCaT6zInG/YWvosqEJKZz5zRSwmEzlR1kBVdWvDtR3cU3QXRk//+9LG6WLgDyO9Eg+H9vpz27zWOrKZ2VucYn9d1HXOL0oegx9Y7C06L/+oz8+ugXKC1tPcao63IwAA="
+  },
+  "dv": {
+   "sig": 6824025,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 20.09,
+   "start": 3.8,
+   "dur": 1.4,
+   "best_t": 4.5,
+   "score": null,
+   "loop": "assets/video/dv.mp4",
+   "hd": null,
+   "loop_kb": 68,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#5a4d4e",
+   "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBWABH8Rse8dtXLdNWtJABaAAP7kN5aCO6o6/nyKCf4HG1AKWseGNmvFIAMFRo4uAnWOsfVJeV3KV1/XbG/6sOr65hyx5LhlQFiWho74z7/XdG+d3Qavh4KMs1JHRmy2YyBma8IpMS0ymPqsuH0unbH9ZgAA"
+  },
+  "ty_women": {
+   "sig": 4377191,
+   "src_w": 960,
+   "src_h": 720,
+   "src_dur": 30.16,
+   "start": 2.0,
+   "dur": 5.0,
+   "best_t": 3.0,
+   "score": 0.729,
+   "crop": "crop=960:540:0:90",
+   "loop": "assets/video/ty_women.mp4",
+   "hd": null,
+   "loop_kb": 187,
+   "poster_widths": [
+    480
+   ],
+   "pw": 960,
+   "ph": 540,
+   "focus": [
+    72.7,
+    33.9
+   ],
+   "color": "#8a775e",
+   "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JZACdMoABbq0aRwcnKwkAAM43ZR7Ns5eiA5v6cEUhM3To5XsoU+o6UE0Wy5ews2e209NmsockpE2COrEG0cq8KGONtwp0u19SNorI+DUp4zk8M6ckEfTEr/ZdbJikp0rppEJMUNRrWcf/2aVhGAAA"
+  },
+  "jinguashi": {
+   "sig": 157416925,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 342.49,
+   "start": 71.5,
+   "dur": 5.0,
+   "best_t": 72.5,
+   "score": 0.737,
+   "loop": "assets/video/jinguashi.mp4",
+   "hd": null,
+   "loop_kb": 194,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    61.6,
+    33.4
+   ],
+   "color": "#707173",
+   "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQBACdASoYAA4APu1iqk2ppaQiMAgBMB2JYwCdABuMWavN1zdxxuaeAAD90ScnNyC/RHZPVrTspSygVORVAPZ2LVKqXwO7otVLM7UkTq6wzCUtqWsRKAu9flx9LWj8nWYx6vsoMLx44AAA"
+  },
+  "hualien": {
+   "sig": 122378336,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 256.09,
+   "start": 21.5,
+   "dur": 5,
+   "best_t": 24.0,
+   "score": null,
+   "loop": "assets/video/hualien.mp4",
+   "hd": null,
+   "loop_kb": 125,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    51.2,
+    34.7
+   ],
+   "color": "#7f7a70",
+   "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JQAAJ1vqm2Tb7C3/LVwoAAP6mBlCMqOua+wT5RmgGt9E1dKRehROBRqo4K1qVmfWnsJ9y6g2YEBzGFgZsJW24msn8CYsvP0q54pa4Rbycc6jRfwECPbR3WOQvKmKqVgAAAA=="
+  },
+  "homedesyne": {
+   "sig": 6079038,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 28.28,
+   "start": 1.5,
+   "dur": 5.0,
+   "best_t": 2.5,
+   "score": 0.494,
+   "loop": "assets/video/homedesyne.mp4",
+   "hd": null,
+   "loop_kb": 122,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    57.1,
+    41.7
+   ],
+   "color": "#c3b29e",
+   "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABQBACdASoYAA4APu1iqk2ppaQiMAgBMB2JQBOmUI7gA3KJIwRjgJwlkr+gAM02HvojvOLxrkwAhvuYAO5ZZjuvLGFoQMFpcW6kM+P/0LEUNtYzCsV5wc8YdvZJrXpx30tc1lBcBMjfLRHwAAA="
+  },
+  "tourism_th": {
+   "sig": 99373053,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 182.86,
+   "start": 29.0,
+   "dur": 3.5,
+   "best_t": 30.75,
+   "score": null,
+   "loop": "assets/video/tourism_th.mp4",
+   "hd": null,
+   "loop_kb": 154,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    67.2,
+    43.1
+   ],
+   "color": "#8f9f98",
+   "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABQBACdASoYAA4APu1iqU2ppaQiMAgBMB2JZACdMvICoEjNeusd/i3xXLMAAP4VhW0Tm6qEHYB8sX2KrXJg5L4vZKH9LJBkjAnhZBwro67+K8FJ/ac91coces9BhgSOKeBvHtdty5bunz/dZQELerMs/kfeFT7xJNWSMENBIgAAAA=="
+  },
+  "wuming": {
+   "sig": 1140943,
+   "src_w": 854,
+   "src_h": 472,
+   "src_dur": 11.89,
+   "start": 7.5,
+   "dur": 2.8,
+   "best_t": 8.9,
+   "score": null,
+   "loop": "assets/video/wuming.mp4",
+   "hd": null,
+   "loop_kb": 103,
+   "poster_widths": [
+    480,
+    854
+   ],
+   "pw": 854,
+   "ph": 472,
+   "focus": [
+    61.5,
+    50.2
+   ],
+   "color": "#888181",
+   "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAABwBACdASoYAA0APu1iqU2ppaOiMAgBMB2JQBbZO5wXQN1lyNmZqwBjR/PGAAD+AJfwrAOn1JVhzqA8wkKqoTrWj3odfabegvwcg/laeZwePT83H1Z4/x8MZWvBEh0SQvlIi2ie0OXCXIO41Uy2TPNzJ2LsdS0Tpn/Db4xxpObsSSoqhO48U7VMdR3+aoTNqEecTqV3z+nlkj+b8PiWzS4A"
+  },
+  "farglory": {
+   "sig": 109939849,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 48.88,
+   "start": 21.25,
+   "dur": 2.6,
+   "best_t": 22.55,
+   "score": null,
+   "loop": "assets/video/farglory.mp4",
+   "hd": null,
+   "loop_kb": 109,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    49.8,
+    31.4
+   ],
+   "color": "#8c776b",
+   "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBOgBF+gYHJoIABqT55RQAD+S04PBI/EF4a9Uv7Y+MccMeyr7YSgi4N8ch6wLU4qjzy95hbwhlfNp+ztPao02SS6DHfHVPrQSvYjpBFDJaF0uvSQk1cKofTVF6Me7KHGWsCVHFM8GzDgXADesCy+lIBIEeiLVwx1OQSwnonUF4AA"
+  },
+  "judicial": {
+   "sig": 6834518,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.09,
+   "start": 6.5,
+   "dur": 2.4,
+   "best_t": 7.7,
+   "score": null,
+   "loop": "assets/video/judicial.mp4",
+   "hd": "assets/video/judicial-hd.mp4",
+   "loop_kb": 61,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    54.4,
+    31.3
+   ],
+   "color": "#757d7c",
+   "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBhQAvH4y3x8Q28vGzaAb4AA/p6N8sXInoTtnff9qjJmp5hWunhhl67inP7Sq+/JRh1n54CzOhxnDZvlhVTgBlCUpDfrRRfgmO/D8AA="
+  },
+  "shengli": {
+   "sig": 5426363,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 32.65,
+   "start": 12.5,
+   "dur": 5.0,
+   "best_t": 13.5,
+   "score": 0.608,
+   "loop": "assets/video/shengli.mp4",
+   "hd": null,
+   "loop_kb": 116,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#cfcbc9",
+   "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoYAA4APu1iqk2ppaQiMAgBMB2JQBjesVLblT+TOTgu3ObtAAD+r21X3JeMg5wYp2OThyGKiziOduHrezL7+JJvEzXlE6DiLxxAF5rNIOaj2uhrdMNsp+IA"
+  },
+  "uniqlo": {
+   "sig": 7164174,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 15.12,
+   "start": 7.0,
+   "dur": 5.0,
+   "best_t": 11.0,
+   "score": 0.551,
+   "loop": "assets/video/uniqlo.mp4",
+   "hd": "assets/video/uniqlo-hd.mp4",
+   "loop_kb": 229,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    47.1,
+    34.2
+   ],
+   "color": "#6c8293",
+   "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAACQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZACw7CKbHPOl0r7uH2v88MkO4AAA/r2RModT4zJFzD11uwnXRWuA/8HVFoo81NUceXnq2XJt047FpsAQLTDbzAaZFzOgTibCKXS35aYnsmMihqM4JBwnyTyGAA=="
+  },
+  "movefree": {
+   "sig": 6539325,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 20.11,
+   "start": 12.0,
+   "dur": 5.0,
+   "best_t": 16.0,
+   "score": 0.474,
+   "loop": "assets/video/movefree.mp4",
+   "hd": "assets/video/movefree-hd.mp4",
+   "loop_kb": 256,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    68.5,
+    23.8
+   ],
+   "color": "#9b9992",
+   "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JagC7ACKxv39vSF52Ng7H3uBMUAD+1y+6Cuxoh8Vd4YkefWo1UGZxO/iszTb7qfWMGb/uvmF6eNlpLW0rkRAwnvUpybdyc5VhUXFWE370dO3BIglh6FvWOH/H/RCaWpisMQtqcnBuIz6xEUsf07qC+/lkvWOPNMAAAA=="
+  },
+  "metro_fresh": {
+   "sig": 33004174,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 72.66,
+   "start": 3.0,
+   "dur": 2.5,
+   "best_t": 4.25,
+   "score": null,
+   "loop": "assets/video/metro_fresh.mp4",
+   "hd": null,
+   "loop_kb": 66,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    40.9,
+    32.2
+   ],
+   "color": "#b8a691",
+   "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JYgCdMoABwgtWn7N9rXm6AADNbgOllcWMEJaT1HqHWcss2sByuK7x8oYmx9erT/VOV7hjQOnJTl2Bt8T0SF1ua6OfUe8U01nc/OJdi4nFN+dh7ANkCl7KyFK3DMPYzooDqCF4AAA="
+  },
+  "pome": {
+   "sig": 27595771,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 90.14,
+   "start": 67.0,
+   "dur": 3.5,
+   "best_t": 68.75,
+   "score": null,
+   "loop": "assets/video/pome.mp4",
+   "hd": null,
+   "loop_kb": 172,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    42.2,
+    37.1
+   ],
+   "color": "#8a8c8a",
+   "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAQBACdASoYAA4APu1kqk4ppaQiMAgBMB2JYwC2yBjeIqgVChVZJnwG8AD+50EvmgA9DZdXeSOrN/b+hjAazqrQc50OD581uDYe5UfZ0cqF64AYJ6Qs+86Nz9mIloduz1LOycQ1sY9HdmGW8ZSUDZw/Sow6Q5sjNz6FOZhrQFKNyfWIl9BhouBML02dZAAA"
+  },
+  "weider": {
+   "sig": 5493482,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.09,
+   "start": 21.4,
+   "dur": 5,
+   "best_t": 23.9,
+   "score": null,
+   "crop": "crop=1920:818:0:130",
+   "loop": "assets/video/weider.mp4",
+   "hd": null,
+   "loop_kb": 190,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 818,
+   "focus": [
+    72.3,
+    32.1
+   ],
+   "color": "#8c7563",
+   "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAACwBACdASoYAAoAPu1kqU2ppaQiMAgBMB2JZACdMoR1sCXFSAA0fcXbJtCHTNIAAP35t7gViZDZlUmI+K44dMYaiopmKZN3zZX1ZOIlMT0sL8/2FPr8PfoWDvuog8fzQHhzmk9q5ryU40PwcgrzEiV6YmTngBc7n7lc492onuh8ajZhZWVk4wAA"
+  },
+  "px_bread": {
+   "sig": 8423001,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.12,
+   "start": 4.0,
+   "dur": 2.2,
+   "best_t": 5.1,
+   "score": null,
+   "loop": "assets/video/px_bread.mp4",
+   "hd": null,
+   "loop_kb": 97,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    8.3,
+    89.9
+   ],
+   "color": "#707473",
+   "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBOmUDX/wDo0TlCdYVVZcCcAAP7rZ7uZtypQ6lpcUK3MrzDwxl642FCTrHD8lYnREZxHAb6be5EpeVtFwGjy7KGpYBSUOvKyhT6PX1oTDxqLUetn8Bsu0wVIlY0XsP9lzdF/4cKfXRwkCFF4zwUH7NP9eVbVUxRYlK96MsAAAA=="
+  },
+  "aov": {
+   "sig": 20852972,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 70.12,
+   "start": 11.45,
+   "dur": 1.4,
+   "best_t": 12.149999999999999,
+   "score": null,
+   "loop": "assets/video/aov.mp4",
+   "hd": null,
+   "loop_kb": 46,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    68.6,
+    21.2
+   ],
+   "color": "#551d1f",
+   "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoYAA4APu1iqU2ppaQiMAgBMB2JbACdAB6JaHXd5XKEN9WAAAD+74LpqiH7rgz4pHYGaiwf9UVlpMXjQmT64qmLVypz8dt/qX/lnNF6Pc8iYw8/FzGilh28TBf4okXko05CXuEFaoaoyrb7nQAAAA=="
+  },
+  "deyi": {
+   "sig": 4748114,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.09,
+   "start": 21.5,
+   "dur": 5.0,
+   "best_t": 24.0,
+   "score": 0.738,
+   "loop": "assets/video/deyi.mp4",
+   "hd": null,
+   "loop_kb": 142,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    61.2,
+    21.3
+   ],
+   "color": "#bab4ae",
+   "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZQCpBf/gQHQO3CCcpK2O1AAA/shn9GhX80Zm3cn8GhZWOpr5JDN4NPfx2nZ9lT/EzcSzogGFT/LuzISOgZL3OzKUFY1vshyxRpOOWCPo9aCYS5mJ8Ah7MvUE3HnWCI6FhmHHO3p+iVDkvIMgws1Yq2jXAAAA"
+  },
+  "ohtrust": {
+   "sig": 9298332,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.09,
+   "start": 7.5,
+   "dur": 2.4,
+   "best_t": 8.7,
+   "score": null,
+   "loop": "assets/video/ohtrust.mp4",
+   "hd": null,
+   "loop_kb": 98,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    49.6,
+    21.6
+   ],
+   "color": "#a89e86",
+   "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZgC7MoADO3ERw9e7Rwi0AAD+1xRvKCLUfqjVMn3Gmj3iRqysd6zb1iKyHTtq2aRxmDk9Y+wOxua3J0xT3ftx79ZjwjFCuva1gT6wnTmb20vwfdfLWr4c0ugM6a9MV0Uv0P1iVGM46U8rq0MrRkoreYCRQgDzg9sKZGwA"
+  },
+  "anbu": {
+   "sig": 11497114,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 45.14,
+   "start": 7.0,
+   "dur": 4.0,
+   "best_t": 9.0,
+   "score": null,
+   "loop": "assets/video/anbu.mp4",
+   "hd": null,
+   "loop_kb": 129,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    46.8,
+    66.3
+   ],
+   "color": "#aeaaac",
+   "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZgCw7CEuKSouC4VtSVc/8RgA/ucrO9BxaBO9lkrDnissn9DLYryXf0+qwOKGuH/Hq+f1iIxUY+bfOCW/u7wAfS62Va+PcBZaYA6Nqqlw03Rg57QaG+I5keAFpn5EK+qgWlrc1xAOR9oXD1OY/o8BLzAAAA=="
+  },
+  "carrefour": {
+   "sig": 11610762,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.37,
+   "start": 8.5,
+   "dur": 5.0,
+   "best_t": 12.0,
+   "score": 0.669,
+   "loop": "assets/video/carrefour.mp4",
+   "hd": null,
+   "loop_kb": 251,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    32.8,
+    27.4
+   ],
+   "color": "#999291",
+   "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JYwAASeNhAqCJL9oPUshkAAD8ZfqRpXF/9aHHAj92l3NlziCfqsxuCj+wssR2UZVSEBIKvLQYeZY4pgUIIesI8EVV6dovfbKhlVymGZ6xuNmXO8OjrQsPDilNcjvoq+AaZxhbp/Hls8AeD6kc8HQv/i2cC/vOAAA="
+  },
+  "kige": {
+   "sig": 65658284,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 96.34,
+   "start": 86.0,
+   "dur": 5.0,
+   "best_t": 88.5,
+   "score": 0.9,
+   "loop": "assets/video/kige.mp4",
+   "hd": null,
+   "loop_kb": 200,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    45.8,
+    77.1
+   ],
+   "color": "#9b8f8d",
+   "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JYwCsAYyKusQCZjl+S9rkhsRs9AD+05i4dWdTwDCrcZLKLBzCF7MCIyeapUnSwS8/jZ7NTMxKaHBpTyZgMWLVVi+t3pxOPVm/z2Qnbl7rQ+zkEReetv96GxudqoB9fNGIiwC/VvgRAz+2DDS9fTSegLka8UcLN99iunab53kaX69y9jIAAA=="
+  },
+  "miaoershu": {
+   "sig": 7764708,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 45.05,
+   "start": 17.0,
+   "dur": 4.5,
+   "best_t": 19.25,
+   "score": null,
+   "loop": "assets/video/miaoershu.mp4",
+   "hd": null,
+   "loop_kb": 120,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    46.1,
+    28.9
+   ],
+   "color": "#b7b3bf",
+   "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQBACdASoYAA4APu1mq04ppaQiMAgBMB2JQBadAw6rwC3oD5RRXD0yQAD+siCJZUtywSMtpikwlfmCh/ei7qEFzbHwHR34tfBVbgR1MxeRutF3TOvZBb0MvANhUYcPY1rHkh95WRt29VGMhgjoHxJ+uBdFO8AA"
+  },
+  "sinyi": {
+   "sig": 19772449,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 52.43,
+   "start": 19.0,
+   "dur": 4.5,
+   "best_t": 21.25,
+   "score": null,
+   "loop": "assets/video/sinyi.mp4",
+   "hd": null,
+   "loop_kb": 184,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#272424",
+   "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQAwCdASoYAA4ALrV2u12jqampiYC0SxgGWWIeFbaGLR4P/shgAP72uyr7p5MOVFh3pdnIQjq6RmUxqQ7flUV6UYtMVT/qApRNp/skM3AenoaIn7QAsQLsplbrV2AA"
+  },
+  "cleverin": {
+   "sig": 6155216,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.09,
+   "start": 17.0,
+   "dur": 1.9,
+   "best_t": 17.95,
+   "score": null,
+   "loop": "assets/video/cleverin.mp4",
+   "hd": null,
+   "loop_kb": 162,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    74.7,
+    39.7
+   ],
+   "color": "#bbbac1",
+   "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAACwAwCdASoYAA4APu1iqk4ppaQiMAgBMB2JQBdgA4YPTLwNT7qNZAD+38EHj3l+ZA9Df0cfbJPmR8CC2o68ixUNpNXFBWVAVxXMiSqLSq/aeFPOK1LZxWz5MxV928FB+zlSZ5qyEiQJs18bWL/GSZpvzHpZDAAA"
+  },
+  "omron": {
+   "sig": 9461862,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.09,
+   "start": 26.0,
+   "dur": 3.5,
+   "best_t": 27.75,
+   "score": null,
+   "crop": "crop=1920:878:0:88",
+   "loop": "assets/video/omron.mp4",
+   "hd": null,
+   "loop_kb": 122,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 878,
+   "focus": [
+    36.4,
+    37.3
+   ],
+   "color": "#878472",
+   "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAACQBACdASoYAAsAPu1iqU2ppaOiMAgBMB2JQBafP/xbJ7tq7S17XLEknny+JpgAzjNx06VY6d1GVK5uWEWAK7S2LYNcOS8dvxb1yqSY6GxL3RsM45J+k34x6IH5Mb7YTd5JSAqXONfr+9Hr3XNlyNKb7C+xeT/NaSW33wm1UOG8VZ0tD7IJEq9v1NG5RAqhYKKKFcTqXAAAAA=="
+  },
+  "hot": {
+   "sig": 14465311,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 25.08,
+   "start": 12.75,
+   "dur": 1.5,
+   "best_t": 13.5,
+   "score": null,
+   "loop": "assets/video/hot.mp4",
+   "hd": "assets/video/hot-hd.mp4",
+   "loop_kb": 85,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    34.4,
+    37.3
+   ],
+   "color": "#79818e",
+   "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAwBACdASoYAA4APu1iqU2ppaQiMAgBMB2JYwCdAB9xt0oYxhtkl90oBQAA/HjSj/8LGKKiXhWYaU+qbaN1RziKgpdpPDHu0Iiw67+oFYg1b5OEPKvVXmjTkgLhD3tuOI4Cfb5U0iOJBnhTY+71HZ/RYrBuDnaOHbGytpf1p84V0nP/QA4MHceOUIWwP8gA"
+  },
+  "fresh": {
+   "sig": 4576982,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 21.08,
+   "start": 1.0,
+   "dur": 1.45,
+   "best_t": 1.725,
+   "score": null,
+   "loop": "assets/video/fresh.mp4",
+   "hd": null,
+   "loop_kb": 52,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    51.5,
+    38.2
+   ],
+   "color": "#a8b3b6",
+   "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZgCo+3gAlRPUuCu+70y8bEAAAP7TUwkyHdwoWkVMwdpnJ2ovrU7JZl07a/WtWW5xcTJnHinhi/7x9uQkz6+t+zuC/e1vWy5PI0BVfKCBJVbW8wgq/aCM+79Q10+psTI1T9xH3ENTziXaI++Kuermgyp5grD5AAA="
+  },
+  "shenpu": {
+   "sig": 9538547,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.09,
+   "start": 25.0,
+   "dur": 3.0,
+   "best_t": 26.5,
+   "score": null,
+   "loop": "assets/video/shenpu.mp4",
+   "hd": null,
+   "loop_kb": 91,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    79.6,
+    17.1
+   ],
+   "color": "#b4a68c",
+   "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAwCdASoYAA4APu1kqk2ppaQiMAgBMB2JQBOgBDc+SYrYQxB49AgAAP6vB4jbqmPfdehfzuePgJCGiMUNXurGcc78b7joX5mwxUBknbiC7u8Deq8dwYNKV0V/ITxKeLUAv+zOAAA="
+  },
+  "sienta": {
+   "sig": 5814463,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 21.18,
+   "start": 12.2,
+   "dur": 2.4,
+   "best_t": 13.399999999999999,
+   "score": null,
+   "loop": "assets/video/sienta.mp4",
+   "hd": null,
+   "loop_kb": 127,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#5c563d",
+   "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADwAwCdASoYAA4APu1iqU2ppaQiMAgBMB2JagCsAB5XP45bWaaEasUgAP7ldTG0HXTT7uhqvfTKHGrqukJPZ0dZolz30iaBt9LMDMuvO3G2cDsaFpwPHzV7GNjhma5Q7ryWB836x07lcQSB7o/ra1a7XTBAgw3qDIjPA7Wb+d29rTAjPAA="
+  },
+  "taopan": {
+   "sig": 75234623,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 222.08,
+   "start": 84.5,
+   "dur": 5,
+   "best_t": 87.0,
+   "score": null,
+   "loop": "assets/video/taopan.mp4",
+   "hd": null,
+   "loop_kb": 158,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    43.9,
+    32.2
+   ],
+   "color": "#543c2b",
+   "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JZACdAApBxYdjUduRwADx+wuE+kJNJboxl0p2D6DFn1AYo5uVIlArCM3ayiJT3RbSJVU3ZO/u/kdOSR+w3/ACpbUxT7FN4VKy44AA"
+  },
+  "eva_usa": {
+   "sig": 9577987,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.09,
+   "start": 9.2,
+   "dur": 4.5,
+   "best_t": 11.45,
+   "score": null,
+   "loop": "assets/video/eva_usa.mp4",
+   "hd": null,
+   "loop_kb": 102,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#4c484a",
+   "lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAwCdASoYAA4ALrV2u12jqampiYC0SzgABSX6buOBp6AA/uWeLUFq3qTPjfSNt+ZUG/syo1VnfYkCRYj/Nq3X6vAgAA=="
+  },
+  "trplus": {
+   "sig": 3386291,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 15.09,
+   "start": 3.3,
+   "dur": 2.4,
+   "best_t": 4.5,
+   "score": null,
+   "loop": "assets/video/trplus.mp4",
+   "hd": null,
+   "loop_kb": 102,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    59.2,
+    35.4
+   ],
+   "color": "#3d3130",
+   "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JZgDE2CDUiTeVRjAviEzgAP7kYcDKwWi4xO905uDJn9GmAMB6jTYGhNOJr8AuOKo7Pc4mgN2OKHk2WRfmGt2zQYnEpK04iq4aVDHwVEQI2iP4yrTXRRHpNb8WV78QzCPAAA=="
+  },
+  "chagall": {
+   "sig": 39324592,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 115.68,
+   "start": 38.6,
+   "dur": 5,
+   "best_t": 41.1,
+   "score": null,
+   "loop": "assets/video/chagall.mp4",
+   "hd": null,
+   "loop_kb": 286,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#9998a2",
+   "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JQBdgA7h6l5/l458dWYYAAP5mYMcMpmi/y8hNHH3aWxreXuxqcqchntTfAvX4o5MgBXkkDUZ2F3BAh8/qLqTuprWNrNNri6aD9ql2pEVrwNMG3uxPTG5mgE1sxbAP9D7HVlQ9NSuWTwAiu86r54AA"
+  },
+  "mymusic": {
+   "sig": 14086962,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 80.13,
+   "start": 35.5,
+   "dur": 5.0,
+   "best_t": 36.0,
+   "score": 0.708,
+   "loop": "assets/video/mymusic.mp4",
+   "hd": null,
+   "loop_kb": 162,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    74.1,
+    38.0
+   ],
+   "color": "#b8aca3",
+   "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JQBYdg+iMfkHI/fUnDcZMAP7gjnDdwFA9nK59vtOLcwP4c8uGlrNiB8uKq4UMJCO6ZljngsxjIb7Qs+QNtk+LPlCQuWHzu7UwuVChOpr7ADfNgRr6/phlnQ0pOAek1I0o1AMYfWEcha8AAAA="
+  },
+  "esteelauder": {
+   "sig": 13388727,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 45.14,
+   "start": 23.3,
+   "dur": 2.8,
+   "best_t": 24.7,
+   "score": null,
+   "loop": "assets/video/esteelauder.mp4",
+   "hd": null,
+   "loop_kb": 63,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#a99997",
+   "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAwBACdASoYAA4APu1iqU2ppaQiMAgBMB2JQBdgA6eWlPeFa4VXsH3FxAAA/q8j/qvfnif4SjLL7v7JZvN5+veKA0+cRJ9dhAs39/k02bFvS3/b1EYFSA4G8lSNoGiVxV/Y9Q3zwWhAAAAA"
+  },
+  "katina": {
+   "sig": 7367757,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 20.09,
+   "start": 4.05,
+   "dur": 2.0,
+   "best_t": 5.05,
+   "score": null,
+   "loop": "assets/video/katina.mp4",
+   "hd": null,
+   "loop_kb": 75,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#d1beae",
+   "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwAwCdASoYAA4APu1iqU2ppaQiMAgBMB2JZgC2yCHfInEY/XCwOebwAP7qhHy/ybHyJon2RszSQtYqqNRFkCcdN/OK0iHyTS509kktPcM4VyijdWa+VkPqv+QsBG5p9JpuNpKosQVyklYjVaN6AAAA"
+  },
+  "media_petal": {
+   "sig": 4949653,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 20.11,
+   "start": 1.75,
+   "dur": 1.9,
+   "best_t": 2.7,
+   "score": null,
+   "loop": "assets/video/media_petal.mp4",
+   "hd": null,
+   "loop_kb": 57,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#d2bdb8",
+   "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACQAwCdASoYAA4APu1orU6ppiSiMAgBMB2JZACw7CFrxQ+cWtoAAP7tWJSlvqHLYL3RCh4LaF68mDfLi4AiIO/vUIRq3VU1mAynbeK6Y7APBIg1p1YM0c3xaaUkxFS/2rB1AAAA"
+  },
+  "lpga": {
+   "sig": 7267671,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.3,
+   "start": 10.85,
+   "dur": 1.85,
+   "best_t": 11.775,
+   "score": null,
+   "loop": "assets/video/lpga.mp4",
+   "hd": null,
+   "loop_kb": 82,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    65.4,
+    68.6
+   ],
+   "color": "#748a95",
+   "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JaACdL1zZgA71FiIwonyEUAgiEAD+6unjVEAqNVziP4prWHYamChHw9szfRSg6U48/rhnwSI1ywqHKckduzv2C7iPY9ibKlUE17HkCDThgWQ6yoW9141SH/lPuqWcVgGBQE/0ytSExcViDTbOjasYjBHOaERs1SwAAA=="
+  },
+  "linetoday": {
+   "sig": 5202604,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 20.11,
+   "start": 3.0,
+   "dur": 5.0,
+   "best_t": 5.0,
+   "score": 0.776,
+   "loop": "assets/video/linetoday.mp4",
+   "hd": null,
+   "loop_kb": 219,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    64.9,
+    25.7
+   ],
+   "color": "#758f9d",
+   "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAACwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBYdt8AKYRincEjIKBt7iVh4R7GgAP5mWKPDz+5v7o+Z0iCaUE+m+eKYJzSL5Xz/gBoNO2UsppIzNARqAbp5EphMmtF/Pc+0IFyIm0tpB/qHgEYaMny4Np0crraBX8hnpf5zzT3BwR92LXbIfjI+N4SG56NIusdJ3Fzu7YrQehS04N91h5BAOi8EGe9/NptJ6ZKOILgAAA=="
+  },
+  "biore_cleanse": {
+   "sig": 4598389,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 19.99,
+   "start": 14.55,
+   "dur": 1.7,
+   "best_t": 15.4,
+   "score": null,
+   "loop": "assets/video/biore_cleanse.mp4",
+   "hd": null,
+   "loop_kb": 67,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    80.1,
+    44.3
+   ],
+   "color": "#a098a5",
+   "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZACsABZT5wYUne92gqZcPT1wAP6HRMUXYdCJ/xLnAtOw3a6ApuYL1FNfqRhmynBn+VpRvVURGGEqzc+dgBdBUjt6bOlgl53eqMu57V4gB8uOIpH9876h90958o/1u2vdI5wa9zOddoOk1ElEBsLAbIuRuYYAAAA="
+  },
+  "wegirls": {
+   "sig": 54162610,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 150.21,
+   "start": 51.5,
+   "dur": 5.0,
+   "best_t": 52.5,
+   "score": 0.864,
+   "loop": "assets/video/wegirls.mp4",
+   "hd": null,
+   "loop_kb": 101,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    70.9,
+    37.2
+   ],
+   "color": "#848f7f",
+   "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwBACdASoYAA4APu1iqk2ppaQiMAgBMB2JYwC7AGf2Uq+TqT7PMC8lZYAAzZM9rBurt3ScwquK1odlUGjzDav5GAdt/sRRD5RPyRV1CVdpZgZfqjl1MvviEegAAA=="
+  },
+  "mv_michael": {
+   "sig": 70346337,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 345.58,
+   "start": 84.0,
+   "dur": 2.8,
+   "best_t": 85.4,
+   "score": null,
+   "loop": "assets/video/mv_michael.mp4",
+   "hd": "assets/video/mv_michael-hd.mp4",
+   "loop_kb": 38,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#474744",
+   "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAwBACdASoYAA4APu1kq04ppaQiMAgBMB2JZwAAWlX28PPHYpQSkN/xjAAA/vQlLvG8QBZPf5JMQ29m/n0gX9OXdsEDUWTMdU1gpRbC05P4r3PPogylVjP22gPeVFaWuKLvueeT8t8ZpIXDfKnHAQAA"
+  },
+  "mv_joi": {
+   "sig": 103887863,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 334.46,
+   "start": 136.0,
+   "dur": 5,
+   "best_t": 138.5,
+   "score": null,
+   "loop": "assets/video/mv_joi.mp4",
+   "hd": null,
+   "loop_kb": 361,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    61.1,
+    26.4
+   ],
+   "color": "#6e6762",
+   "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQAGcoyEVoBObkJkDtVpT4JB94AD+rArcrtG3xBIhU63jysHV8xvLxGv0V1uO4F4n8GHC7JyUsGQ/fJUE8gUJ91T71pACqGIV5rpLu/70L2RNJMX30pcSW+Oj6mfh9ygpwRDgmku/ZKHggLQIBwBpqMKbYrIyInlOHLl3Xrs6NQ8Xzb4HuwfUYXEWP0AA"
+  },
+  "mv_amber": {
+   "sig": 77814273,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 360.14,
+   "start": 36.3,
+   "dur": 2.0,
+   "best_t": 37.3,
+   "score": null,
+   "loop": "assets/video/mv_amber.mp4",
+   "hd": null,
+   "loop_kb": 134,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    41.7,
+    43.4
+   ],
+   "color": "#535b6b",
+   "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAADQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdMoMxg0kpVFHAJUkaJcdVvUyYQAD9dWqqonlbCzmHYOypM65IibNyOc5Vcnj25hnh5W1is6QIceRjvy2PYauMmNETl0Zo60AYhJo3yPY19kZ0grXkPx077Ji3metNf2JLRBCOxN0OM1UbLlQs+ZPELn6xx6tk4W0qylRb9F8i/zv+TzMSPckIxn88uD8sa9tEqEBKiIR5XMagAA=="
+  },
+  "mv_vision": {
+   "sig": 18605085,
+   "src_w": 640,
+   "src_h": 360,
+   "src_dur": 317.49,
+   "start": 136.7,
+   "dur": 2.5,
+   "best_t": 137.95,
+   "score": null,
+   "loop": "assets/video/mv_vision.mp4",
+   "hd": null,
+   "loop_kb": 44,
+   "poster_widths": [
+    480,
+    640
+   ],
+   "pw": 640,
+   "ph": 360,
+   "focus": [
+    54.1,
+    43.6
+   ],
+   "color": "#363936",
+   "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAACQBACdASoYAA4APu1iqk4ppaQiMAgBMB2JZwDE2CP4fRFHIotVpUCXuDzgmwAA/oP9mHG6fm40JPnibARD7BoqAMg5WN6LhzyEyIbOumJr93RBYfvCtvoc8+ZoH4DTEChlXsbcrMdttPLq4gy4OzBAAAA="
+  },
+  "mv_rainie": {
+   "sig": 95821319,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 471.48,
+   "start": 10.0,
+   "dur": 1.8,
+   "best_t": 10.9,
+   "score": null,
+   "crop": "crop=1920:928:0:76",
+   "loop": "assets/video/mv_rainie.mp4",
+   "hd": null,
+   "loop_kb": 49,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 928,
+   "focus": [
+    89.4,
+    17.3
+   ],
+   "color": "#7d8083",
+   "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADwAwCdASoYAAwAPu1mqk4ppaOiMAgBMB2JZwAASqobmJpBbPU+rTJAAP7ABSyP7nb7AbxOBi6FPZWPfPj4GCdTr0LHMEsEpl5Us1Zpxjjnwv34pAzoKR557GX1d5OB4iiH49abF3CmLLq0epfJOFAtx2Hz2jYVllPMlJeAAAA="
+  },
+  "mv_aya": {
+   "sig": 102937534,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 197.18,
+   "start": 2.5,
+   "dur": 5.0,
+   "best_t": 6.0,
+   "score": 0.603,
+   "loop": "assets/video/mv_aya.mp4",
+   "hd": null,
+   "loop_kb": 264,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    25.1,
+    57.2
+   ],
+   "color": "#8e93a9",
+   "lqip": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAACQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdMoEUNTAAIFR6/wfKYh5qWAAA/rYUjm32+uzznq8g8g82xlR8bFR+bUvuzkMgAkXQixtEfIykolCULD+qchlYVlVqEFBXNRNyKI+tcbgPQkndikAErdog6Rmb3p30sy4rw7NT7vqcWrtF5z0s8AyK80TI2uCswnvgTuInCub94Xzp7X95dtinSzS+S58FsV8eK1pY97/yHO0BIgAA"
+  },
+  "mv_alex": {
+   "sig": 59793252,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 240.74,
+   "start": 66.0,
+   "dur": 5,
+   "best_t": 68.5,
+   "score": null,
+   "crop": "crop=1920:878:0:130",
+   "loop": "assets/video/mv_alex.mp4",
+   "hd": null,
+   "loop_kb": 90,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 878,
+   "focus": null,
+   "color": "#55595f",
+   "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQBACdASoYAAsAPu1iqU2ppaQiMAgBMB2JZwDG9BazDDx1Tr17RkY0gAD+2rc//tziVue5iyPaOZpnByKmtdc5uiijUulWDwjHpP9XYW4qHRnlByBKFIRpd+rBnVEVlJ719WQTY5aZqr23eAA="
+  },
+  "mv_yangzhe": {
+   "sig": 62662514,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 223.0,
+   "start": 7.0,
+   "dur": 5.0,
+   "best_t": 8.0,
+   "score": 0.719,
+   "loop": "assets/video/mv_yangzhe.mp4",
+   "hd": null,
+   "loop_kb": 379,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    37.4,
+    19.2
+   ],
+   "color": "#927266",
+   "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAACwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JQBOgMYOVEdJgG8CvIAD67D3tnmocpDJGRZk8z6A0OfOvFheFJ65i9hQWTTMoCnzF+8jW5X32H1oDohdhjnu8iMM7pZw/YHqb5ON0G9qJjPLgwbl6iQ+TPN5dwV3jjrQ2E2Slk+5dBgAA"
+  },
+  "mv_jj": {
+   "sig": 292809588,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 1017.89,
+   "start": 563.0,
+   "dur": 5.0,
+   "best_t": 564.0,
+   "score": 0.718,
+   "loop": "assets/video/mv_jj.mp4",
+   "hd": null,
+   "loop_kb": 174,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#868084",
+   "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABQBACdASoYAA4APu1iqk2ppaQiMAgBMB2JZwDE2CG8vhdc2MMUXWlzHOAAAP6t5Xxaszmrw8UaNXeQ7WFywVcg2nZfVv1ezO0/5EM68cQNnTw2eT3WdNtU0+J9rwzwoNw+jkk97g56+fccpdA6Sfy5WHqn3jVImLwYbGjJqshlDNvTsy9gBIFeQAA="
+  },
+  "bivega": {
+   "sig": 1913149,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 6.06,
+   "start": 0.0,
+   "dur": 2.4,
+   "best_t": 1.2,
+   "score": null,
+   "loop": "assets/video/bivega.mp4",
+   "hd": null,
+   "loop_kb": 87,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#a19590",
+   "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JQAAA++fC0A4AAOHUj6ePZFmSRfnHSzyfhl/MX8AKGxfgIVPkXL07eSQSywOF9jVFT/mJTMPek71VFnafX2N86Dgu72lTy/SCusCNNB+u+9F5IHYwtnYabfgbqXfsUfR9PbzPqiY1FdgL54i0GjE5l3F1ST5YH7mXLAAA"
+  },
+  "cht": {
+   "sig": 11351760,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.09,
+   "start": 12,
+   "dur": 2.4,
+   "best_t": 13.2,
+   "score": null,
+   "loop": "assets/video/cht.mp4",
+   "hd": "assets/video/cht-hd.mp4",
+   "loop_kb": 187,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    7.0,
+    8.0
+   ],
+   "color": "#ada59f",
+   "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZACdMvIBxciVtljaNVT6BMoAAP7v17SYa2+BtDLZZNZZp4I3r2QApmAEcq9KqgofXRYy1CEnqoygXsPH4zDrulKL3CdLmyvu3ul3xuOwZVq2EXoird0wKUt1ee0HHl3MFxs83IOVlVLo22cUrlM9VQPOehOTjQfc6v9drCswDiyVgcNY4rzgAAA="
+  },
+  "nivea26": {
+   "sig": 3722585,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 15.07,
+   "start": 8.4,
+   "dur": 2.5,
+   "best_t": 9.65,
+   "score": null,
+   "loop": "assets/video/nivea26.mp4",
+   "hd": "assets/video/nivea26-hd.mp4",
+   "loop_kb": 83,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    41.8,
+    37.2
+   ],
+   "color": "#9ca9b8",
+   "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JagCdIIjCQx5n0JJJQ0q0cAAAzjohNnHjp7kfSnljd2h6FUlGzFp1giXsyaKF2Nx6hxZQvHNn+tFilaSsxCZ9tlA5XMwDajNjpz5hk8KfjbhOqqIazb9c17VaYQpIX+pdZltY026yjOwYhfs+yM/AGdkhE+1E4AA="
+  },
+  "sampo_mw": {
+   "sig": 7367431,
+   "src_w": 1080,
+   "src_h": 1920,
+   "src_dur": 30.07,
+   "start": 16.55,
+   "dur": 3.1,
+   "best_t": 18.1,
+   "score": null,
+   "loop": "assets/video/sampo_mw.mp4",
+   "hd": null,
+   "loop_kb": 137,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1080,
+   "ph": 1920,
+   "focus": null,
+   "color": "#af947b",
+   "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQBACdASoNABgAPu1iqk2ppaQiMAgBMB2JZgCdACHZ1oVxfsrrGG5SQAD+wzJg2ikaGd3wTP5zQwVuDnIYxbeFCLDQzDwbI1y5WijpZhiMN6SyccTy63RWxUE1q0qAfiiOk6MMcb0zwjFvy0iAtm3blDWrQAAA"
+  },
+  "centrum": {
+   "sig": 3803026,
+   "src_w": 854,
+   "src_h": 474,
+   "src_dur": 27.59,
+   "start": 11.85,
+   "dur": 3.4,
+   "best_t": 13.549999999999999,
+   "score": null,
+   "loop": "assets/video/centrum.mp4",
+   "hd": null,
+   "loop_kb": 172,
+   "poster_widths": [
+    480,
+    854
+   ],
+   "pw": 854,
+   "ph": 474,
+   "focus": [
+    51.9,
+    27.0
+   ],
+   "color": "#988568",
+   "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABwBACdASoYAA0APu1iqU2ppaOiMAgBMB2JZgCdLwG4ACdISOT9M3O6ztVfoAD+s+5r0QSmuDJP1OPEe25HFfDLEy9nufRc4wFW1Mmff3PCqwGOIN6Ad9rw/Fdr7yLBKNGnyr2IGk4zQwlSt4cmcIb3uTFGxBoAAAA="
+  },
+  "qiaohu": {
+   "sig": 4454989,
+   "src_w": 1280,
+   "src_h": 686,
+   "src_dur": 29.33,
+   "start": 20.9,
+   "dur": 2.6,
+   "best_t": 22.2,
+   "score": null,
+   "loop": "assets/video/qiaohu.mp4",
+   "hd": "assets/video/qiaohu-hd.mp4",
+   "loop_kb": 80,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1280,
+   "ph": 686,
+   "focus": [
+    67.2,
+    90.8
+   ],
+   "color": "#705042",
+   "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JYgCdMoACi5kL+nS5vUraAAD8OBI1kKH2sqf1HRZct+w1OGcRT7nGgzr7uiPs2pL971rxAbEK/ZXwOpkwN3pCnOeqq5iuoRTZi4YvmLmYnCYRImFQc1Rq7fTLap9itdUrlWrMmWjisKYAAAA="
+  },
+  "otrivin": {
+   "sig": 16809578,
+   "src_w": 3840,
+   "src_h": 2160,
+   "src_dur": 30.12,
+   "start": 7.7,
+   "dur": 2.45,
+   "best_t": 8.925,
+   "score": null,
+   "loop": "assets/video/otrivin.mp4",
+   "hd": null,
+   "loop_kb": 85,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 3840,
+   "ph": 2160,
+   "focus": null,
+   "color": "#918f89",
+   "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JYwCsIMgCiHsivomDkzxqBYAAzHK/5qlngPJokRmpkQLDFKpQH9mf08PlJo3UhC1ZdpkrBzAanYCYViDZ5DBqqJ7kJrZUe0S3qSOwJk5dNqr+RVaS2360aDk1/+rDtyHsV+9bqse5DYN9PAabph5HdcAAAA=="
+  },
+  "ndc": {
+   "sig": 2498165,
+   "src_w": 854,
+   "src_h": 466,
+   "src_dur": 31.72,
+   "start": 0.6,
+   "dur": 2.25,
+   "best_t": 1.725,
+   "score": null,
+   "crop": "crop=854:402:0:46",
+   "loop": "assets/video/ndc.mp4",
+   "hd": null,
+   "loop_kb": 48,
+   "poster_widths": [
+    480,
+    854
+   ],
+   "pw": 854,
+   "ph": 402,
+   "focus": null,
+   "color": "#b6b8bc",
+   "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACQAwCdASoYAAsAPu1iqk2ppaQiMAgBMB2JZwAAOOwQkX7qBnMAAP7n1r6AVhygaCG2VB283U0Kcver+8gjo7hIJfM9mZDLtfYjiABeuPC9DJ/5npHdEAfbw1AIAA=="
+  },
+  "lbion": {
+   "sig": 1787722,
+   "src_w": 854,
+   "src_h": 476,
+   "src_dur": 17.48,
+   "start": 7,
+   "dur": 4,
+   "best_t": 9.0,
+   "score": null,
+   "loop": "assets/video/lbion.mp4",
+   "hd": null,
+   "loop_kb": 113,
+   "poster_widths": [
+    480,
+    854
+   ],
+   "pw": 854,
+   "ph": 476,
+   "focus": null,
+   "color": "#abb9d0",
+   "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoYAA0APu1iqU2ppaOiMAgBMB2JbACdMoMjbEiFDixwLMTtz8AA/tVRJSzI3jwPmXSVmu+cXYBgp4UilLE1+eW2h0mGJKcHNq58wUtHAHLDaKjp4S6wcm0M0nUl2YuG1kR9lCTAMAA="
+  },
+  "oneboy": {
+   "sig": 16922743,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 60.12,
+   "start": 9.71,
+   "dur": 2,
+   "best_t": 10.71,
+   "score": null,
+   "loop": "assets/video/oneboy.mp4",
+   "hd": "assets/video/oneboy-hd.mp4",
+   "loop_kb": 93,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#9fa9bf",
+   "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZACdAB0/xU9G1WFUojnCH8AA8qBZ4IETwi0SIB5zaSnkYN+Gn/tLfNyXcAeWaG8NGBV0FPnE7Bc9Lcywr0hyGEp5QVBGom8K4RICFFIjSIIGzPAGN50ynPNmGQ+ZpUNvaS22qMl2Xq1QAAA="
+  },
+  "idio": {
+   "sig": 11003793,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.09,
+   "start": 5.95,
+   "dur": 2,
+   "best_t": 6.95,
+   "score": null,
+   "loop": "assets/video/idio.mp4",
+   "hd": null,
+   "loop_kb": 75,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#a78d78",
+   "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdL1yB4ORB8AafSjX/8MtsrwAA/t7vVK35yuGmSPTqs71ERc8auODEzRnTuWBPg0NE/ZXIuoI22t0/z4jKtfzbQTSYXTvI0KSmMndn01HrB6S3HNmjLGazM87mU2tcmntyOhaesVmYiyq2BW3rpnp9P1+jltOg//csdPZQICnHqIAAAA=="
+  },
+  "funai": {
+   "sig": 37729705,
+   "src_w": 3840,
+   "src_h": 2160,
+   "src_dur": 46.05,
+   "start": 9.8,
+   "dur": 2,
+   "best_t": 10.8,
+   "score": null,
+   "loop": "assets/video/funai.mp4",
+   "hd": "assets/video/funai-hd.mp4",
+   "loop_kb": 181,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 3840,
+   "ph": 2160,
+   "focus": null,
+   "color": "#d1875d",
+   "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAABQBACdASoYAA4APu1iqk2ppaQiMAgBMB2JbACdMoRwACf2lZRFSEjf6KcgAO/7PayADIBBj5fHYFlwL7OBoIuJbL3uFi5oDH8V81yI8oY2x5npNfgnWrcaMnnyOPHXD9sGBfkxUIVnH6WqtRSIn1XIgAA="
+  },
+  "sampo_oven": {
+   "sig": 14002723,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 44.09,
+   "start": 12.6,
+   "dur": 3.5,
+   "best_t": 14.35,
+   "score": null,
+   "loop": "assets/video/sampo_oven.mp4",
+   "hd": null,
+   "loop_kb": 101,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#604d36",
+   "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwAwCdASoYAA4APu1iqU2ppaQiMAgBMB2JQBYdg76BVJMW+gNmCAoAAP46ynDzKhFlTvQ2Sr2c2lEFM0MefY1cFHrvzHhEuPgzMaCawVZQCt+lPGFyl+HEPG9p5d3ofUmoKRlEvGKZhaInawpI6ThSYoAAAA=="
+  },
+  "unitedway": {
+   "sig": 61501969,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 180.6,
+   "start": 36.1,
+   "dur": 3.5,
+   "best_t": 37.85,
+   "score": null,
+   "loop": "assets/video/unitedway.mp4",
+   "hd": null,
+   "loop_kb": 89,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    63.8,
+    32.7
+   ],
+   "color": "#5f585a",
+   "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JYwCzh2zQT1Ke707thwYHKA12AAD+7Fl78HWhrzfy+tFvDyIkQISeVC0Bm+cR6bUuzQxBBWnUkNJwLZAI1+FC3fR+P32xrbd9e14iX4NIYLm6nGjpVBmZCs3552/l8eWeZdxroW4AAA=="
+  },
+  "sks": {
+   "sig": 28343836,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 113.24,
+   "start": 82.6,
+   "dur": 2.8,
+   "best_t": 84.0,
+   "score": null,
+   "crop": "crop=1920:778:0:190",
+   "loop": "assets/video/sks.mp4",
+   "hd": null,
+   "loop_kb": 69,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 778,
+   "focus": [
+    55.1,
+    69.6
+   ],
+   "color": "#696855",
+   "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAACwAwCdASoYAAoAPu1iqk4ppaQiMAgBMB2JYgCw7CDh/6v+TCv/AAD+VP2LeuiRBqzgGiJbSttLZ94W3hQBoXCcLr058V8aceJIa0wf9DaRgieVYwy8iIrsKyL9+upxxrLO6Ny3ncPyP3EDjlEAzYAA"
+  },
+  "loreal": {
+   "sig": 5014240,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 20.09,
+   "start": 0.22,
+   "dur": 2,
+   "best_t": 1.22,
+   "score": null,
+   "loop": "assets/video/loreal.mp4",
+   "hd": null,
+   "loop_kb": 64,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#dcd3db",
+   "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAwCdASoYAA4APu1mq04ppaQiMAgBMB2JYwC+SCG6SCdEU/sJhkXAAP7tToBv6CsFReF+C0ylCDL8uAoDJdsDW8Xcmt9x4hhtmJg3ZDkmAGfRxqfNev0t5YAAAA=="
+  },
+  "ty_lotus": {
+   "sig": 46118834,
+   "src_w": 3840,
+   "src_h": 2160,
+   "src_dur": 30.12,
+   "start": 4.65,
+   "dur": 2.3,
+   "best_t": 5.800000000000001,
+   "score": null,
+   "loop": "assets/video/ty_lotus.mp4",
+   "hd": null,
+   "loop_kb": 105,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 3840,
+   "ph": 2160,
+   "focus": [
+    32.4,
+    35.9
+   ],
+   "color": "#9da488",
+   "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JagC7ABeDi8/efmyYdWoxAADOPJZa9LMyVU6iIzMYcOIoSuOAblTQkdXuRDp8CtKwW/3+d1oJtVQcojPMN1n+iM2VVdN8VQ8FxabSmDQ+nPrhGf/gjE/azufB4LAvR+306zzNGVDXre2qWOrpCqZkFK9QfOvLQ/2IFAikQAA="
+  },
+  "stokke": {
+   "sig": 173491416,
+   "src_w": 3840,
+   "src_h": 2160,
+   "src_dur": 181.81,
+   "start": 135.2,
+   "dur": 3.6,
+   "best_t": 137.0,
+   "score": null,
+   "loop": "assets/video/stokke.mp4",
+   "hd": null,
+   "loop_kb": 206,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 3840,
+   "ph": 2160,
+   "focus": [
+    34.9,
+    50.9
+   ],
+   "color": "#7b8676",
+   "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAwBACdASoYAA4APu1iqU2ppaQiMAgBMB2JZgCo9Bikr9b4aYrGaEOeTAAA/o0vNb36LJjkvZiBZ++EURBwvpaVd5IWohTYLYuwfEf3bt9et2575IS+rhP50XxLzrMvBLQBTQkjXq90CH6nwHYA4cKLzV5YFC7RPhBMe4bIslbRSuOMrx3Q2vZffvrcBLf/5AZv7h3+/w7UqgAA"
+  },
+  "yungshin": {
+   "sig": 7543201,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.09,
+   "start": 19.52,
+   "dur": 2,
+   "best_t": 20.52,
+   "score": null,
+   "loop": "assets/video/yungshin.mp4",
+   "hd": null,
+   "loop_kb": 91,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    54.8,
+    45.4
+   ],
+   "color": "#8f9596",
+   "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBllg6QEX/r44GeVKMm6AAD+56IDx/uZ6Ap+9lV4V+P4Vdi1XI5BFUec576Xeuprj2fI3NNqAgCGLbwv1IwFVvA94NwlG5XcNigqHLj/CwK1jN6Y/Bt+Lc6l4uy+2LLJYP7JoTr1yuJPu94eC2kEwAA="
+  },
+  "smarter": {
+   "sig": 18478081,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 48.99,
+   "start": 35,
+   "dur": 2.8,
+   "best_t": 36.4,
+   "score": null,
+   "loop": "assets/video/smarter.mp4",
+   "hd": null,
+   "loop_kb": 87,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    48.4,
+    30.2
+   ],
+   "color": "#e5e9e8",
+   "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JZgC2yCFRwA3JAJeBIAD+83PDwJI4sVROAm1Bv62xWZQ5rC/hhgyESHxwxrAi+WchYePdtJON7Kyjr0FHE2XMt0UZoGmhR8OMvAAA"
+  },
+  "chaoyang": {
+   "sig": 14269197,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 39.2,
+   "start": 0.3,
+   "dur": 3.4,
+   "best_t": 2.0,
+   "score": null,
+   "loop": "assets/video/chaoyang.mp4",
+   "hd": null,
+   "loop_kb": 117,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    61.3,
+    32.3
+   ],
+   "color": "#4d3d32",
+   "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZAC3AUAA5P2xToDizqW2dY34AP71b2B+X2vU6zMDN1pha1daeFOyrL8UU3gAUpGPGOV7uQuksDO5pYAZMrU2DeGHw/KziKq2N0r3BfLY9tYFe8gc6eoTtPqQEP5L+O7b0mnGbWZEzX8z7em5D/tGWxybA9FysbAAAA=="
+  },
+  "happygo": {
+   "sig": 49620496,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 142.76,
+   "start": 29.7,
+   "dur": 3.6,
+   "best_t": 31.5,
+   "score": null,
+   "loop": "assets/video/happygo.mp4",
+   "hd": null,
+   "loop_kb": 160,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    36.8,
+    28.8
+   ],
+   "color": "#97949c",
+   "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAADwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JQBhQAyT3eZCgHYwPjD8wAP5sL+DZwDD5E7cx2qrY5UYcKnaEW09Z44Rc3HfvgNbnzTG0X3rmI5m0eXevturWR66n63jNsWyLL6KA4DSYmSI1ti353VQmPJfrfdfgfLC7oZeP/Qhx/AfJD1baQOotv0Z/P1SgACXXQpDAAAA="
+  },
+  "lienshuo": {
+   "sig": 15176589,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 57.45,
+   "start": 31.25,
+   "dur": 2.7,
+   "best_t": 32.6,
+   "score": null,
+   "loop": "assets/video/lienshuo.mp4",
+   "hd": null,
+   "loop_kb": 71,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    42.9,
+    36.0
+   ],
+   "color": "#beb8ab",
+   "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JYwAAQ1aPHcAcwAD8z2rVheY88XqqPi+PTVNkFH/HD0u6Zu6b4U+75LnW62XlOmZY/BvExFiqrGNPPVyQucAAAAA="
+  },
+  "lima": {
+   "sig": 23054509,
+   "src_w": 1280,
+   "src_h": 708,
+   "src_dur": 113.68,
+   "start": 34.3,
+   "dur": 2.4,
+   "best_t": 35.5,
+   "score": null,
+   "loop": "assets/video/lima.mp4",
+   "hd": null,
+   "loop_kb": 118,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1280,
+   "ph": 708,
+   "focus": [
+    67.1,
+    41.2
+   ],
+   "color": "#8a7770",
+   "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAwBACdASoYAA0APu1iqU2ppaQiMAgBMB2JQBWABFbb0KscTIPlmQAebCAAziQ+WU9eWrc3LzkcyrU0DAhyXsw2Oa8JcQ0efZXq989rrFnx3rznJGAfE9/bY+dnjoLnQaNl77mXIJpbJ3FVBNOQ+7M4TGWJU6LQQ7iMN7wLpgh/o3tARm6rwAAA"
+  },
+  "huggies": {
+   "sig": 7676647,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.09,
+   "start": 10.2,
+   "dur": 3,
+   "best_t": 11.7,
+   "score": null,
+   "loop": "assets/video/huggies.mp4",
+   "hd": "assets/video/huggies-hd.mp4",
+   "loop_kb": 55,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#c5b4bf",
+   "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACQAwCdASoYAA4ALrV2u12jqampiYC0SygE6AHo6Qm3ZhDMNImAAP7rHFez5A2kUA0I5NzG+xzdpFZgjcnhk2cGnUpUcAYUO4CDWdTcktJbT//GAAA="
+  },
+  "biore_spray": {
+   "sig": 3891473,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 15.07,
+   "start": 7.45,
+   "dur": 2.4,
+   "best_t": 8.65,
+   "score": null,
+   "loop": "assets/video/biore_spray.mp4",
+   "hd": null,
+   "loop_kb": 76,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#74bcd6",
+   "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAwCdASoYAA4APu1krU2ppaSiMAgBMB2JbACdMoRwABmMgNhxp1GwAPHSz6XjfPtk6v56qLcusvYwwTUsbc3zbH+Bx+9dftvwzN1kpGAZvsmmZw5JwboUrgfn9uaDUqRlHxYXzzDhzfckkbAT99gdYAA="
+  },
+  "zhang": {
+   "sig": 15654967,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 100.12,
+   "start": 22.1,
+   "dur": 2.3,
+   "best_t": 23.25,
+   "score": null,
+   "crop": "crop=1920:818:0:174",
+   "loop": "assets/video/zhang.mp4",
+   "hd": null,
+   "loop_kb": 43,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 818,
+   "focus": null,
+   "color": "#7a6d6a",
+   "lqip": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAwCdASoYAAoAPu1iqk4ppaQiMAgBMB2JYwCsABTpZTn7eJ1kUAD+qHMCxP+IsrXu5tqvPg1R+8CkOSSWgI737X0iZ6irBLtPl5oJDH9aXVdAAAA="
+  },
+  "jueshi": {
+   "sig": 33929799,
+   "src_w": 3840,
+   "src_h": 2160,
+   "src_dur": 42.61,
+   "start": 11.5,
+   "dur": 2.1,
+   "best_t": 12.55,
+   "score": null,
+   "loop": "assets/video/jueshi.mp4",
+   "hd": null,
+   "loop_kb": 87,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 3840,
+   "ph": 2160,
+   "focus": null,
+   "color": "#6d6b61",
+   "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBbZAuS4LNX4rCwfqdue4AD+qVfGdsBr8VOcQR0hy6vYTxIBycukLj6r7ogHO4gJ1jMLQtHQlipSUvsmu0/3BFKiIFRtO7G6Yeqvhw6tvvW0VOnZ9h5S5HIAAA=="
+  },
+  "linfengying": {
+   "sig": 3830963,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 25.1,
+   "start": 8.6,
+   "dur": 2.1,
+   "best_t": 9.65,
+   "score": null,
+   "loop": "assets/video/linfengying.mp4",
+   "hd": "assets/video/linfengying-hd.mp4",
+   "loop_kb": 41,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#cecdd1",
+   "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABwAwCdASoYAA4APu1kqk4ppaQiMAgBMB2JZwAAWk9ic7u+hgAA/u3HDfs9Da/WiO6UtOqih3MeXepMGGHjNHTxUR54hgk6W238CkHdwAiWavT1jAAAAA=="
+  },
+  "acer": {
+   "sig": 27368673,
+   "src_w": 3840,
+   "src_h": 2160,
+   "src_dur": 63.04,
+   "start": 46.4,
+   "dur": 3,
+   "best_t": 47.9,
+   "score": null,
+   "loop": "assets/video/acer.mp4",
+   "hd": null,
+   "loop_kb": 108,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 3840,
+   "ph": 2160,
+   "focus": null,
+   "color": "#a9957a",
+   "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAACwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JYgCdMoACf1s06hm5OZctEms79LyAAP30sFGExDauzWGRNqRiRGxF/45zh1jTKpS2Tykg2cDiAOLvdavXgN38NFenaos6I6x6roO7UKO6u3K4NqTN1jX9YiBJ28G5I6gqGr20AAA="
+  },
+  "omnia": {
+   "sig": 27407143,
+   "src_w": 3840,
+   "src_h": 2160,
+   "src_dur": 43.56,
+   "start": 14.25,
+   "dur": 3,
+   "best_t": 15.75,
+   "score": null,
+   "loop": "assets/video/omnia.mp4",
+   "hd": null,
+   "loop_kb": 155,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 3840,
+   "ph": 2160,
+   "focus": null,
+   "color": "#575d5e",
+   "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZQAAWQSZwo4WjMtD8lC9wAD9nXl09QnaYoXBE+7ovxG8qmn91h0LUCrB6xVbmeDk1pBvSMFqJnd8qWt/mh5uYBTes4egnAxHw2TII1mO4XvfUdiPCufPO0FHt49e0cvB/2csQShFv090DzE2BhtMOJgaggYOCs2iLymM4I2UEhOTzZu5tQAA"
+  },
+  "ozio": {
+   "sig": 11513527,
+   "src_w": 1080,
+   "src_h": 1920,
+   "src_dur": 35.69,
+   "start": 26.85,
+   "dur": 3,
+   "best_t": 28.35,
+   "score": null,
+   "loop": "assets/video/ozio.mp4",
+   "hd": null,
+   "loop_kb": 95,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1080,
+   "ph": 1920,
+   "focus": [
+    50.8,
+    43.8
+   ],
+   "color": "#997e79",
+   "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoNABgAPu1iqU2ppaOiMAgBMB2JZgCdMoAChdMZBBIVTNHQwAD90tyaqlEwVB1IVokjiEC4uW6SCwkYU8XZcBnzDfWsryCmnA0GyatUO5MvGk4kZq00J2t9hY6KBRShaugteQnAibVGqn2IFvQmBoDgAAA="
+  },
+  "ntpc": {
+   "sig": 2642652,
+   "src_w": 854,
+   "src_h": 470,
+   "src_dur": 29.35,
+   "start": 5.1,
+   "dur": 2.5,
+   "best_t": 6.35,
+   "score": null,
+   "loop": "assets/video/ntpc.mp4",
+   "hd": null,
+   "loop_kb": 83,
+   "poster_widths": [
+    480,
+    854
+   ],
+   "pw": 854,
+   "ph": 470,
+   "focus": null,
+   "color": "#6b5755",
+   "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQAwCdASoYAA0APu1kqU4ppaOiMAgBMB2JYwCdABkgmkEy29lCTsgA/nG6DtmjVguaifhYP2oCnobt8FHH5zxS4hRCHrCb78oRzmchtfIOQehzCWG7gRU1OcJaTEHZy9INwK49rPhhWx2pCKfBBWCBKVRQ8QAA"
+  },
+  "tfc": {
+   "sig": 112314513,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 340.68,
+   "start": 28.3,
+   "dur": 3.25,
+   "best_t": 29.925,
+   "score": null,
+   "loop": "assets/video/tfc.mp4",
+   "hd": null,
+   "loop_kb": 73,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    37.2,
+    36.2
+   ],
+   "color": "#b0968e",
+   "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZACdMoACdoYsJudy28ijKAAA9r5N28C50xg/s8b5pI3uKjrOelyw6tlOJ/V+fNBM33pTu/aY9pqo9lG95qSrQbe/qM58Hp1JEhbVKnzqt8zx2sKpCoaNLCR40t3P1yTpWgAIdu6GYaz+c+Bo2S/RzHgAAA=="
+  },
+  "compeed": {
+   "sig": 7473974,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.12,
+   "start": 4.95,
+   "dur": 1.9,
+   "best_t": 5.9,
+   "score": null,
+   "loop": "assets/video/compeed.mp4",
+   "hd": null,
+   "loop_kb": 45,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    77.6,
+    29.3
+   ],
+   "color": "#8b857c",
+   "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JZQC7ABjdeJgZAKUff7ZAAPyNFTdYMkJkkHJuR3LamLuUdfti/OcxOfkMOsrITMiRib7o+nGtKoHOo/NVjPTBZ5YPjo4Rr94Bq+K5qv2RNWO8I8Byw+MLIwmVDmQ8s7UfM/zaS4X4ZYmKvg3Ux19oQD71b4wA"
+  },
+  "taiyen": {
+   "sig": 13013317,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 35.09,
+   "start": 21.9,
+   "dur": 3,
+   "best_t": 23.4,
+   "score": null,
+   "loop": "assets/video/taiyen.mp4",
+   "hd": null,
+   "loop_kb": 104,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#949ba7",
+   "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBOg1gAVfN2X5lqs3iVSAAD+0575Auc/jwKz/bKY0TPJxgFnFdrZwh5c4ZcTnCN0dY9X3NIxMu0R6Xn9QRfyYa6tWswgFJ6bglzaRtaUvUCCerPUPNDcWwTny+3bSI6HNB4lM+xX0WV3NwTAAA=="
+  },
+  "benq_trevolo": {
+   "sig": 22429028,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 87.24,
+   "start": 73.15,
+   "dur": 2.95,
+   "best_t": 74.625,
+   "score": null,
+   "loop": "assets/video/benq_trevolo.mp4",
+   "hd": null,
+   "loop_kb": 80,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    71.8,
+    52.7
+   ],
+   "color": "#71655b",
+   "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZACdMoADg7/npXb+4hyIWgAA/bKatoA7QYJvqSHqVJCDYZNcjg/ixUOGgxz0al9hxn7nxYotqanj0yG9BfdpkD/bg/LxWgWbAbeUoDbgGZE7/AUdjdUBsLdwnyMiYoAAAA=="
+  },
+  "fujia": {
+   "sig": 10855144,
+   "src_w": 854,
+   "src_h": 480,
+   "src_dur": 104.42,
+   "start": 48.85,
+   "dur": 2.55,
+   "best_t": 50.125,
+   "score": null,
+   "loop": "assets/video/fujia.mp4",
+   "hd": null,
+   "loop_kb": 55,
+   "poster_widths": [
+    480,
+    854
+   ],
+   "pw": 854,
+   "ph": 480,
+   "focus": null,
+   "color": "#6b6357",
+   "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAACQAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JZQCw7BozRhHoBjpMAP58jNKkogDcwE0uGekd0vwyzQSvxwkefLxXaNXeGSSUmHsFHRGMPFghn3qdeLC9shdtGSMPqCbGpx9A5Jfy9JfyO3wn5h7PhjdG2sgRAAAA"
+  },
+  "dennai": {
+   "sig": 13709830,
+   "src_w": 3840,
+   "src_h": 2160,
+   "src_dur": 20.13,
+   "start": 8,
+   "dur": 3.2,
+   "best_t": 9.6,
+   "score": null,
+   "loop": "assets/video/dennai.mp4",
+   "hd": null,
+   "loop_kb": 160,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 3840,
+   "ph": 2160,
+   "focus": [
+    21.4,
+    37.8
+   ],
+   "color": "#cfd0e8",
+   "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JQBOmUABeOOHsWHMUIAD+1ZjqeNKVpQv9YX8RUVxlXj/iQgOGkP2GXfouEkdnqFR8dZKyQxGnpWy+AAzC99nAAAA="
+  },
+  "qgas": {
+   "sig": 17949602,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 63.99,
+   "start": 30.3,
+   "dur": 3.8,
+   "best_t": 32.2,
+   "score": null,
+   "loop": "assets/video/qgas.mp4",
+   "hd": null,
+   "loop_kb": 184,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    67.6,
+    31.3
+   ],
+   "color": "#968e78",
+   "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBdmUAA0NlUhq0SrS9CRAAD8+5IP6w90K47Ma0Qj26/nh42ZsjXuL7KT2T0jhbeSf/+kEAnauPfSB5KvwbuULXcNBBAv4nO3RR7Fv1PC6dTlg1lPfB30X/+0s+cuoxYEMlekKlnzWwsZbrYX/4FXQXYhMwtweAjmVSrhzWt9YAAA"
+  },
+  "tiandi": {
+   "sig": 6944107,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.12,
+   "start": 24.9,
+   "dur": 2.5,
+   "best_t": 26.15,
+   "score": null,
+   "crop": "crop=1920:960:0:60",
+   "loop": "assets/video/tiandi.mp4",
+   "hd": null,
+   "loop_kb": 88,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 960,
+   "focus": null,
+   "color": "#ad9493",
+   "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAQBACdASoYAAwAPu1iqU2ppaOiMAgBMB2JaACdACFWj0eRhIG95rMM4AD+r1T1Aa0+8RNOiLHGtr3otu+Q48yl2YbCfMNLDob3+IhWQSG2M0JhnrfpC5SnMZVlH/KR2llOl+ufsPA9TUg3P22GcCwAAAA="
+  },
+  "chen_ad": {
+   "sig": 33339732,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 150.21,
+   "start": 36.7,
+   "dur": 2.2,
+   "best_t": 37.800000000000004,
+   "score": null,
+   "loop": "assets/video/chen_ad.mp4",
+   "hd": null,
+   "loop_kb": 35,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    59.3,
+    38.1
+   ],
+   "color": "#232422",
+   "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAwCdASoYAA4APu1Ct1apoqakGAEwHYljAMKAIbvq/Nh21rDvQAD+8Mp2p3lMm/ePbcsiUickftHK81Xha1DVgw1dA+q4zT7JiqIAAAA="
+  },
+  "meiji": {
+   "sig": 4841227,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 15.12,
+   "start": 4.55,
+   "dur": 2.25,
+   "best_t": 5.675,
+   "score": null,
+   "loop": "assets/video/meiji.mp4",
+   "hd": null,
+   "loop_kb": 70,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    8.6,
+    18.7
+   ],
+   "color": "#6b6e65",
+   "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAACwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JQBhQAtUYb+soFydeYAD+2VPV58ysI47tNfsy13ZK8bc3Tcl9rG288xV3OPp4gkyeklWyR2+IY+d4rDJZpKnNWr3sFHetxck7Mo2r1aAMdUI60A90ZP64AAA="
+  },
+  "px_stamp": {
+   "sig": 9362732,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.09,
+   "start": 8.6,
+   "dur": 3.1,
+   "best_t": 10.15,
+   "score": null,
+   "loop": "assets/video/px_stamp.mp4",
+   "hd": null,
+   "loop_kb": 174,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#828376",
+   "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAwBACdASoYAA4APu1krU6ppaSiMAgBMB2JYgAu/8BliRtFq01+L0ybVygA/sB94CtdmDjirGDeAVIUufSm71pAQXaRdSqTXoUpnCdFYU1+0NqWCZdiL3vte0VVL4MjiWC0hZd/LW2P1GRnp0rfOc3AOJca28rRzc5ta4QldjzSntAj7fZPfJvduQf+GsyrN/iLIhqEcNt/EvdqeefAAA=="
+  },
+  "brands_xb": {
+   "sig": 4258804,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 15.07,
+   "start": 0.01,
+   "dur": 2,
+   "best_t": 1.01,
+   "score": null,
+   "loop": "assets/video/brands_xb.mp4",
+   "hd": null,
+   "loop_kb": 50,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    36.9,
+    57.4
+   ],
+   "color": "#825f50",
+   "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBOmUABiA4qT6To0WW+RIoXcgAD+40zog002hpI8XRhAUHmC+zplOAeirI3L9nANKQaEvWvnTgA6Whw/n9719lT9UT/dESdH3D3PMBGQsO1+v0gUstVV3lyG0ZtQsP7Dz9xnmEESKYZVAAA="
+  },
+  "aroma": {
+   "sig": 8054257,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 43.56,
+   "start": 12.7,
+   "dur": 3.8,
+   "best_t": 14.6,
+   "score": null,
+   "loop": "assets/video/aroma.mp4",
+   "hd": null,
+   "loop_kb": 132,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#d0c9c5",
+   "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADQAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JZQAATBD9Xuw9pAh0EAAA/u1T6XI4q6vJ3EHPkUFEgh/X0z483wraehVqpcR4pOspAKa4Q3Mxy8s5kEil9ENrUyvqxY8+qAA="
+  },
+  "philips": {
+   "sig": 14699793,
+   "src_w": 1920,
+   "src_h": 888,
+   "src_dur": 68.45,
+   "start": 59.3,
+   "dur": 1.7,
+   "best_t": 60.15,
+   "score": null,
+   "crop": "crop=1576:688:172:134",
+   "loop": "assets/video/philips.mp4",
+   "hd": null,
+   "loop_kb": 48,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1576,
+   "ph": 688,
+   "focus": [
+    68.6,
+    40.5
+   ],
+   "color": "#5a6a7a",
+   "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAADwAwCdASoYAAsAPu1iqU2ppaQiMAgBMB2JQBOgA3RAw1Nfb8mSF08IAPOeY34N9CB71a2rNxOhqZh2stRxCbZ0AafGeIi1jNN2AzDcATwj5dItRprKKQ2NXNpvoNr/GPMPpbY9LgdLryVDW1x2e0wnxTpdWzPq/I/ZSHc5NegYXrFuGKmYdogn+Nfk8lIzgj2szPl4RcAAAA=="
+  },
+  "bedworld": {
+   "sig": 5684038,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 20.09,
+   "start": 3.3,
+   "dur": 2.4,
+   "best_t": 4.5,
+   "score": null,
+   "loop": "assets/video/bedworld.mp4",
+   "hd": null,
+   "loop_kb": 211,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    59.8,
+    25.8
+   ],
+   "color": "#b6a299",
+   "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbAC7ABwtkX4GtMmA1fFiAAD94SR6ll19LxpiMMc7wlpAytNa4Gxk/s1RD6M/t+7WaICTHEwkDU1KMOBGlwWFTFFYdjZsU+lnPzpxfXotTP65eDBW+NbH71p9ZPl1WopCHlffXFIHoWF3UHC33WpILV9D7LGgDAAAAA=="
+  },
+  "inada": {
+   "sig": 15500657,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 60.21,
+   "start": 4.4,
+   "dur": 3,
+   "best_t": 5.9,
+   "score": null,
+   "loop": "assets/video/inada.mp4",
+   "hd": null,
+   "loop_kb": 109,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    57.6,
+    60.7
+   ],
+   "color": "#8093ae",
+   "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADQAwCdASoYAA4APu1kqU2ppaOiMAgBMB2JQBYdhCqeeu7ZVZSFg0AA/BQ8lS6p8b4zBe8iQvY4g1mfttYYvt1xWAYrZO/u0HiAQoeCXT35tjUew2/S1a/wu75r4uaLJedHT+D5+COOsaxCwBM7VRu4zBhrAYgJQUTECgAA"
+  },
+  "moi_rent": {
+   "sig": 9511556,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.09,
+   "start": 1.4,
+   "dur": 3.3,
+   "best_t": 3.05,
+   "score": null,
+   "loop": "assets/video/moi_rent.mp4",
+   "hd": null,
+   "loop_kb": 99,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    50.7,
+    28.1
+   ],
+   "color": "#aea29d",
+   "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwAwCdASoYAA4APu1iqU2ppaQiMAgBMB2JQBOgBCV6Dqk2O5ny6GQAAP6VsxFxbiQyzvpbVw1ks4e0J5i+RCEmqcSe4H1xgUbO433BBj06+r0Cm/jklc19V2r7aIR/f7BRugDLLhZoE3cdeFzO534jM0oj3eZ8gAA="
+  },
+  "judge": {
+   "sig": 90842581,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 330.4,
+   "start": 154.2,
+   "dur": 3.4,
+   "best_t": 155.89999999999998,
+   "score": null,
+   "loop": "assets/video/judge.mp4",
+   "hd": null,
+   "loop_kb": 73,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    42.0,
+    32.9
+   ],
+   "color": "#747373",
+   "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JYwC7B3gAdBbTQt6xQWXGW04AAP7sJPzWsdcG8bhX4+eFixvHDH/1JlD1TtQFLaJM7hlnxH26pBzU91w5A8lfVkDvhAqrfOixfUrwiqKCHvJAmjnRnT1OWYSWkgeRAzPPsQFfNpfsyvisVvEHXpTwgHrcwAAA"
+  },
+  "huayang": {
+   "sig": 42492229,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 87.17,
+   "start": 26.5,
+   "dur": 1.7,
+   "best_t": 27.35,
+   "score": null,
+   "loop": "assets/video/huayang.mp4",
+   "hd": null,
+   "loop_kb": 66,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    43.1,
+    32.2
+   ],
+   "color": "#bc884b",
+   "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdMoRwABOldfl0tfQ9rwAAyxR26+BNrm/gCr+MzQQQ4J+bDhUIC5Izc13M2nG+pedf1y6eMUlbXaEBI6mw4wrBUT4qIfY7H4CTqhJ05wUEQKUBlQNKl48OZCdSZWnXnCj/TBK4K9CQAAA="
+  },
+  "drcare": {
+   "sig": 8944221,
+   "src_w": 1280,
+   "src_h": 720,
+   "src_dur": 37.8,
+   "start": 1.9,
+   "dur": 3.5,
+   "best_t": 3.65,
+   "score": null,
+   "loop": "assets/video/drcare.mp4",
+   "hd": null,
+   "loop_kb": 75,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1280,
+   "ph": 720,
+   "focus": null,
+   "color": "#a7988b",
+   "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAABwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZgCdLwABveWaQKXOX9WavuLgAADMkDljqc71GLkaJFKGwtLpNovm34M3fBlhYdYLir+lHj0oEvpxY6Z9jAOJQmZsLUWNlr9nnLevHN0yToaFWhSdB9xADhQhWUuM6G/iteU1o+KNES+K7YYAAA=="
+  },
+  "joyoung": {
+   "sig": 9254366,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.09,
+   "start": 13.6,
+   "dur": 2.4,
+   "best_t": 14.799999999999999,
+   "score": null,
+   "loop": "assets/video/joyoung.mp4",
+   "hd": null,
+   "loop_kb": 99,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#c39e9c",
+   "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JagC7AYwmxpj3pMCliN+uO8tAAP7fwDOrxFL+CmkzmWyVpBLn9NsY24ngzYp/nsDFzZXJbHSCOXKcVEXYFl9C8FdlbGfg4yIQs13GzvUM3pmr3CYNtakthXJS9HuV1+u+0EO3FairNSGzBz4KpLum0/u+opvGOAAAAA=="
+  },
+  "buffalo": {
+   "sig": 79195371,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 231.15,
+   "start": 196.95,
+   "dur": 3.5,
+   "best_t": 198.7,
+   "score": null,
+   "loop": "assets/video/buffalo.mp4",
+   "hd": null,
+   "loop_kb": 82,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#9f907c",
+   "lqip": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACwAwCdASoYAA4APu1kqU2ppaQiMAgBMB2JQBOgBDwqlIyw8A76gAD9zhh6DyPir6SUFk8Pl3/CKVq7y3PxCcydrT+Quno72Cohy5aqoqEPCUjQWhV1CbPFZ7vo0jHdog5VDAAA"
+  },
+  "darlie": {
+   "sig": 5027229,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 15.07,
+   "start": 0,
+   "dur": 2,
+   "best_t": 1.0,
+   "score": null,
+   "loop": "assets/video/darlie.mp4",
+   "hd": null,
+   "loop_kb": 119,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    16.3,
+    51.7
+   ],
+   "color": "#6887b3",
+   "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdMoR4PoADT/f44u1lunNZSqcLAAD+hrXcu24lwnDstB7HbqnH+Sa0sR1x4XvmDS92gEzNrGLvOsTsH1wpQ6mJEOsoK3QM7qLc4Vc0W0sY6hqK36B2jtWp6nubzCqfZZ01+ABkEwvwPwne38moVzlEc6PQyMyIY24ouOv/9p4AAAA="
+  },
+  "ferri": {
+   "sig": 9795999,
+   "src_w": 1280,
+   "src_h": 534,
+   "src_dur": 45.86,
+   "start": 17.1,
+   "dur": 3.6,
+   "best_t": 18.900000000000002,
+   "score": null,
+   "loop": "assets/video/ferri.mp4",
+   "hd": null,
+   "loop_kb": 65,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1280,
+   "ph": 534,
+   "focus": null,
+   "color": "#675650",
+   "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBACdASoYAAoAPu1iqU2ppaOiMAgBMB2JYgCo9CPM9FcsDBd5xNgQ5FgA/vKzDhN3s05N+R8LELoXtvxyOTfeY1gD6aD3n+2R5RIFkyg5/KEJUX1t5/nKDYXxK8xk+8SytBgWxQU1Xzi41wRqL7drdjs0mdKb+2bXV2XGfuS7Dh/b+G354ZeAAAA="
+  },
+  "fuji": {
+   "sig": 5385600,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.09,
+   "start": 13.95,
+   "dur": 2.9,
+   "best_t": 15.399999999999999,
+   "score": null,
+   "loop": "assets/video/fuji.mp4",
+   "hd": null,
+   "loop_kb": 79,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#6d606d",
+   "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JYgC7ABU2hQJ5KkPvpECAAP6I985nk0NPlVrTLooSa9JSObVruCBbdMCi7/1Q3+aoOXT01LeBkN5a3nDvig6mi77y7ftsRuhaXxuCps/GOUsat4G/uiinPK+H0AAA"
+  },
+  "googlemini": {
+   "sig": 4747401,
+   "src_w": 1272,
+   "src_h": 720,
+   "src_dur": 41.94,
+   "start": 4.1,
+   "dur": 3.4,
+   "best_t": 5.8,
+   "score": null,
+   "loop": "assets/video/googlemini.mp4",
+   "hd": "assets/video/googlemini-hd.mp4",
+   "loop_kb": 86,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1272,
+   "ph": 720,
+   "focus": [
+    43.1,
+    34.3
+   ],
+   "color": "#a8aeba",
+   "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAACwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JZgCw7CFeb5nR4hijwAD+7V9USufkX6X5PrbazuIMJS1Ic42pU7qg6MvhQtnjDgBB0v0W669JBhqkrpW9N9StjZrml70eVzUgHNf55UqGTkCIv+Vxp8ynq+LgYJ9cErdhuNZSlyPTKIwAAAA="
+  },
+  "kirin": {
+   "sig": 1312048,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 6.06,
+   "start": 0.01,
+   "dur": 3.1,
+   "best_t": 1.56,
+   "score": null,
+   "loop": "assets/video/kirin.mp4",
+   "hd": null,
+   "loop_kb": 111,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#d2c6ad",
+   "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdMoADg+iMwyePyI/Ns1wA/o1tlFvBZ26HmgUqGjxVtdyE/29K+OSnz7SF1WawwZTRTeAZDGpxy7rjrNepK2sQXqdOVBvrWPoun5tkeJ74qEEgAA=="
+  },
+  "amway_bruno": {
+   "sig": 15856216,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 85.31,
+   "start": 44.8,
+   "dur": 3,
+   "best_t": 46.3,
+   "score": null,
+   "loop": "assets/video/amway_bruno.mp4",
+   "hd": null,
+   "loop_kb": 56,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#948680",
+   "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABwBACdASoYAA4APu1iqU2ppaQiMAgBMB2JQBOmUIH9AfP9wOf/aVpPCdn2AADK7/4QjZGyouPHL9xLVENtKEpXMDU1sm65bejycn2/bMZyFmJTq0KDmJyu0gsZEV3UYuTNloecJaUGz3GAAAA="
+  },
+  "philips_pot": {
+   "sig": 193592234,
+   "src_w": 3840,
+   "src_h": 2160,
+   "src_dur": 114.4,
+   "start": 88.35,
+   "dur": 2.55,
+   "best_t": 89.625,
+   "score": null,
+   "loop": "assets/video/philips_pot.mp4",
+   "hd": null,
+   "loop_kb": 75,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 3840,
+   "ph": 2160,
+   "focus": null,
+   "color": "#d3ba9b",
+   "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JYgCdMoADUjDV0Tetuu/v7uRkJwAA/ucrnnla9j69MQ78LI+OHVfDFELD4sEDr/MJXPPJDIIoCQwLT9J9aRz08S1l10TYR/H1HeNsKAqWlQDGgn/Ogk00NfUnbB8j2l9V4W34BnmtFUiOZ9MPGfftEEHzf6K7LenoNYEutSPGu28K+Q9gAA=="
+  },
+  "brands_clam": {
+   "sig": 2715640,
+   "src_w": 1280,
+   "src_h": 640,
+   "src_dur": 18.74,
+   "start": 14.45,
+   "dur": 2.4,
+   "best_t": 15.649999999999999,
+   "score": null,
+   "crop": "crop=1110:640:92:0",
+   "loop": "assets/video/brands_clam.mp4",
+   "hd": null,
+   "loop_kb": 87,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1110,
+   "ph": 640,
+   "focus": [
+    68.6,
+    33.1
+   ],
+   "color": "#bb9673",
+   "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAACQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdMoR3ACRoitGe7fdjzMHwb4AA/smgJRQAPN3Ce85mlSMO5P1/iOZ0kRkPQ/tAGedXfmFch2wRd0hjX4I3naivbdfQnmvmi8DpnTVAjxzbhJg/qYV2fR+Qc/jTas9jlwaqdl/S+Fsv6RwRmeltXHl26IBtHXU75gJ+1Hxvd6nH/jAt4HPLPD7Y7pk52zXvHnWWGp2Hj29i78n4AA=="
+  },
+  "anxin": {
+   "sig": 18532990,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 79.53,
+   "start": 4.85,
+   "dur": 3.8,
+   "best_t": 6.75,
+   "score": null,
+   "loop": "assets/video/anxin.mp4",
+   "hd": null,
+   "loop_kb": 70,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    67.8,
+    41.7
+   ],
+   "color": "#8a8381",
+   "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwAwCdASoYAA4APu1iqk4ppaQiMAgBMB2JZwDG9CBXKvxOs/bLTCz8AN8goljxDq9he/+LDJeUcu2whKR3NtgDZn+UubE0HNN6KJW927DuUVgaj/HiGzH4y+tm4RN4C+VQOFQQBmhrBgaAAAA="
+  },
+  "marathon": {
+   "sig": 52005767,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 120.09,
+   "start": 115.1,
+   "dur": 2.6,
+   "best_t": 116.39999999999999,
+   "score": null,
+   "loop": "assets/video/marathon.mp4",
+   "hd": null,
+   "loop_kb": 220,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    47.6,
+    22.4
+   ],
+   "color": "#7e786b",
+   "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAADQAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JbACdIIjA8hqYjIgEyXAA/odY3/9v/nxIapWx4lO7jKvi7fpr74kQRYmSak1ME2rRCKaXwD6VwrkrNQTK74iz5z+os6SRu07T+TJYr1qbymudppUCoelGorDWV1dfL9CUWLa2lls4fzVf0U7JSyT5D5GBlCG8tOa8nOBJpsE2ElHBcUm58qSLfRnECakIOiHNjdVwgAA="
+  },
+  "selfdrive": {
+   "sig": 124308490,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 350.2,
+   "start": 175.4,
+   "dur": 3.5,
+   "best_t": 177.15,
+   "score": null,
+   "crop": "crop=1920:818:0:130",
+   "loop": "assets/video/selfdrive.mp4",
+   "hd": null,
+   "loop_kb": 85,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 818,
+   "focus": [
+    34.8,
+    39.0
+   ],
+   "color": "#6e6e63",
+   "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwAwCdASoYAAoAPu1iqU2ppaOiMAgBMB2JQBOgA/AGcDnHb/igjj0AAP50ojk4o44IKtnmOXtO9UQfjOVYcxBd+TjcZZ8Cnzbd1VssGuB4h3i0mGec5eOFg+saNY2xHnzMQuoskbYwt26/HaAOsgAA"
+  },
+  "bodyshop": {
+   "sig": 23864373,
+   "src_w": 2560,
+   "src_h": 1280,
+   "src_dur": 92.24,
+   "start": 77,
+   "dur": 3.5,
+   "best_t": 78.75,
+   "score": null,
+   "loop": "assets/video/bodyshop.mp4",
+   "hd": null,
+   "loop_kb": 109,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 2560,
+   "ph": 1280,
+   "focus": null,
+   "color": "#60585d",
+   "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACwAwCdASoYAAwALrV2u12jqampiYC0SgCdAC21/CYobrjK1aFGgAD56EW5TKbp+q5H8O6Q79WGqK0nVyv9M0PphH6HJOKXMOeltjfMhFj2OF1zF6fDcsAHhd+gWJ7o+uCwAA=="
+  },
+  "chiayi": {
+   "sig": 24268763,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 51.11,
+   "start": 0.1,
+   "dur": 3.05,
+   "best_t": 1.625,
+   "score": null,
+   "loop": "assets/video/chiayi.mp4",
+   "hd": null,
+   "loop_kb": 132,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    47.1,
+    46.9
+   ],
+   "color": "#99887f",
+   "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JYwCdABk4HAkCT8rXz+hcAAD+xr/esdAzhndlPthjLip/3Zc0vDt/4OcCRgzBv5I126vgg9Rbdoi8g9ZLeExRtrYMC3Dxf64gMMXJiiNWI5hMOW/leKZF/hRZi/VAAAA="
+  },
+  "tianjiao": {
+   "sig": 1523482,
+   "src_w": 1272,
+   "src_h": 720,
+   "src_dur": 11.1,
+   "start": 3.1,
+   "dur": 2.5,
+   "best_t": 4.35,
+   "score": null,
+   "loop": "assets/video/tianjiao.mp4",
+   "hd": null,
+   "loop_kb": 84,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1272,
+   "ph": 720,
+   "focus": [
+    50.2,
+    21.0
+   ],
+   "color": "#b48da7",
+   "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAABwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbAC7MoMYOFLAAACsAoHg4zLUAAD+YAoS0ZQpWLK+LHZzlvWHYgFm6cN0a7fZ9I7tUN1bRKWKC64n+lcoYarl9JharYOvnMdpMvHwzc8zlo+aMoHeHy6W2HqdTgRNep0geFlcXgND3mZUAmRreZIgkgsfDJlloKua+ub0EQH3DvF6MeGp7mf/5It/5tgTf/XsjILESKJlZzXWzteyqL/AAAA="
+  },
+  "neulive": {
+   "sig": 10235742,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.19,
+   "start": 6.75,
+   "dur": 1.45,
+   "best_t": 7.475,
+   "score": null,
+   "loop": "assets/video/neulive.mp4",
+   "hd": null,
+   "loop_kb": 40,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    42.6,
+    31.4
+   ],
+   "color": "#635a4e",
+   "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAADwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JQBOgMZFOLAIFTLcg/yPAAP6jUlSpVF9H7Qm77fqlqCjBeb3RA4hkhrbmR61jdSjWotpyBkdBUiY9sU7s3cv40I1es+9C+N1xASvDybq0fQ/pIkg1BOZu0A11Snwu3GbE/BzhVZipMI33pN7egZjxemRQA5Qa7rmMTe8wAAA="
+  },
+  "penghu": {
+   "sig": 11728675,
+   "src_w": 1920,
+   "src_h": 888,
+   "src_dur": 60.74,
+   "start": 9.85,
+   "dur": 2.8,
+   "best_t": 11.25,
+   "score": null,
+   "crop": "crop=1580:884:170:2",
+   "loop": "assets/video/penghu.mp4",
+   "hd": null,
+   "loop_kb": 73,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1580,
+   "ph": 884,
+   "focus": null,
+   "color": "#d2cfd7",
+   "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAwBACdASoYAA0APu1kq04ppaQiMAgBMB2JQBfnA9ZPJC9j0RR6Lh6h8qAA/u4kXT3MxdrHc/fJFPCZYiJnXJn52cYF0NsE6742zLEY9XkRbHknrpN7o/pK/E7kv/1TNtW6CC/SJ1Yl/UqNrZkQlWtH20Irt6tKHnJGAAAA"
+  },
+  "daiyu": {
+   "sig": 13834754,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 60.16,
+   "start": 39.55,
+   "dur": 2.4,
+   "best_t": 40.75,
+   "score": null,
+   "loop": "assets/video/daiyu.mp4",
+   "hd": null,
+   "loop_kb": 64,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    59.9,
+    27.2
+   ],
+   "color": "#d3cee3",
+   "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwBACdASoYAA4APu1iqU2ppaQiMAgBMB2JYgCdMoR3ACljG2nMwp0uI0AA/u1BDNcokRsX3qgyFDen70mNL8M8EpmiqY4Zyo+IVjFq78aHxHEv+iR08w9vjzVIsiO2/p37/+J9qxSIyPTZwAA="
+  },
+  "kuangchuan": {
+   "sig": 139107848,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 294.01,
+   "start": 275.3,
+   "dur": 3.1,
+   "best_t": 276.85,
+   "score": null,
+   "loop": "assets/video/kuangchuan.mp4",
+   "hd": null,
+   "loop_kb": 90,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#7c8490",
+   "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAAAwBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACxAQdAVUhqGTw0nvDPfaAA/t4OxE5ppj1S4G7pXAAFXHFGu/7yzKzGk7g7KCocbFrcmszP4gIzWreWa53T7wRWSju41t0BwYF8iBYkB62Z4DtZU/hisbzy7uWclhZ7b30bNgk5Lp4U/i5FiUpQteLGRrcnHXJGUhcGVxXBwG8o2jeniSeAAAA="
+  },
+  "weidale": {
+   "sig": 7576203,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.12,
+   "start": 9.1,
+   "dur": 3.8,
+   "best_t": 11.0,
+   "score": null,
+   "crop": "crop=1920:972:0:54",
+   "loop": "assets/video/weidale.mp4",
+   "hd": null,
+   "loop_kb": 113,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 972,
+   "focus": null,
+   "color": "#a099ab",
+   "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQBACdASoYAAwAPu1iqk4ppaQiMAgBMB2JQBOgA+jyYr+/pjQipgoKQAD+r2r91yRxqL5SD8YqjV9IFxGLdSCRuevZ7JTVN9dO9yB2pqaRyrxhR/tD1jA1f4RP13rgQimZOYz3ad95wTlv40Up6IRn01SfyAAA"
+  },
+  "utrust": {
+   "sig": 13498125,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 30.26,
+   "start": 10.95,
+   "dur": 2,
+   "best_t": 11.95,
+   "score": null,
+   "loop": "assets/video/utrust.mp4",
+   "hd": null,
+   "loop_kb": 62,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    59.8,
+    33.1
+   ],
+   "color": "#8b867c",
+   "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JQBOgAlRaUn4T+76p80yQAP4fqmD2TQFKXm8zIORsuAhh2uyUOR4nNTRPvKIBiPzSGVusKpETsO2UeXp1tdEngWmdWwhUeAXWr9+oDoWPgyOY6tyJHIim6RNG8q+j/b3QegBbYI3w1Cy4AAA="
+  },
+  "coco": {
+   "sig": 15904093,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 62.53,
+   "start": 14.1,
+   "dur": 2.25,
+   "best_t": 15.225,
+   "score": null,
+   "loop": "assets/video/coco.mp4",
+   "hd": null,
+   "loop_kb": 125,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    77.6,
+    37.7
+   ],
+   "color": "#8d8682",
+   "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAwBACdASoYAA4APu1iqU2ppaQiMAgBMB2JYwCdABh7WPhM+b+1vWNxhAAA/gmqjbS7UZS91L4mYF34p6xVOMVguMGdes6ltRHooH90fyCUlu+bmqSWZfjPjvZVarZyjyEo7BtIz0u+H9Re0fEzv135VTNuuVjIYWKL20vj7i+VTfgM4VOHukthtyOffqAAAAA="
+  },
+  "neuter": {
+   "sig": 3667934,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 15.07,
+   "start": 0.3,
+   "dur": 2.6,
+   "best_t": 1.6,
+   "score": null,
+   "loop": "assets/video/neuter.mp4",
+   "hd": null,
+   "loop_kb": 136,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    64.2,
+    30.4
+   ],
+   "color": "#aaaa95",
+   "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JbACsAB4i9DViboag9nkUE0xgAP7F0CEZ8P/8IMkWTP9B9NAYrbMxsH1MBbfVKc/kpoKv3mqg7DX5yIvZWE073H2dptCh95BWwPjXNvHO/wkr/fp13+H/MrSjxpq1RKcfdyHwKLRbB10KNmyQMeIEA1xZNWpG8sCkENPGJ5hk31t9Han3TdQRkAA="
+  },
+  "ohta": {
+   "sig": 14826465,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 54.1,
+   "start": 21.2,
+   "dur": 3.5,
+   "best_t": 22.95,
+   "score": null,
+   "loop": "assets/video/ohta.mp4",
+   "hd": null,
+   "loop_kb": 134,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#c3afb1",
+   "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADwAwCdASoYAA4APu1iqU2ppaOiMAgBMB2JYwC06BkkP6ZxAXKaBquAAP7n9CsMoFVQHEe2fwfFQ5uGYHFJjmf6SW/pFFLldy0fW/Vx4xAdIi8ABv1w+i4qgGzDasQdkWsvawCPH0Xda+8nLg4m0cgGsK3VAanY3r35dfAItxgUxNmXqvGIXyNEraL5lAAA"
+  },
+  "wra": {
+   "sig": 89913441,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 194.56,
+   "start": 160.6,
+   "dur": 3.2,
+   "best_t": 162.2,
+   "score": null,
+   "loop": "assets/video/wra.mp4",
+   "hd": null,
+   "loop_kb": 123,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": null,
+   "color": "#97a0a1",
+   "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JZACdMoMljEdgFnEeMrvOoAD+UiVYdav33dBGaSPi+pe48oGL8pOhxeGCL6/kBKGDPsUlNiwa0hostf3w/O2OxYDI+y9cOwEbGsx4875XhmgA"
+  },
+  "metro_culture": {
+   "sig": 18579204,
+   "src_w": 1920,
+   "src_h": 1080,
+   "src_dur": 60.7,
+   "start": 54.6,
+   "dur": 2.9,
+   "best_t": 56.050000000000004,
+   "score": null,
+   "loop": "assets/video/metro_culture.mp4",
+   "hd": null,
+   "loop_kb": 67,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1920,
+   "ph": 1080,
+   "focus": [
+    47.8,
+    52.4
+   ],
+   "color": "#60565b",
+   "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAABQBACdASoYAA4APu1mqk4ppaOiMAgBMB2JYwC7ACFTJ+hVxp8RtBpltLrAAP7Oex4TKyf1oOxSpzelgQdWnnPYKloUoqCUMTO3kizGehl5HJ5i52EkstWlYD7PXR/NBkF6QP6crkhJb+Ewp/+yiVOy6IKAAA=="
+  },
+  "energy": {
+   "sig": 30304798,
+   "src_w": 1280,
+   "src_h": 720,
+   "src_dur": 175.59,
+   "start": 47.65,
+   "dur": 3.4,
+   "best_t": 49.35,
+   "score": null,
+   "crop": "crop=1280:578:0:92",
+   "loop": "assets/video/energy.mp4",
+   "hd": null,
+   "loop_kb": 49,
+   "poster_widths": [
+    480,
+    960
+   ],
+   "pw": 1280,
+   "ph": 578,
+   "focus": [
+    53.0,
+    34.9
+   ],
+   "color": "#9e876b",
+   "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABQBACdASoYAAsAPu1iqU2ppaOiMAgBMB2JagCdMvIDQIpoLeiHlzKfp6AAAP6vsv+RtntYWLFDp54J2oaZAodJLGe3Lj01iFbfkPSUK8RmrhfWvcoiNhbKtABVUSIQ/e91it4ghAnJhVBcXpT9C9J/Vv4G1RSxbr72DoPsOPN3pIW5SP3AQMUMx4nEYAAA"
+  },
+  "pizzahut": {
+   "sig": 2908349,
+   "src_w": 654,
+   "src_h": 480,
+   "src_dur": 25.82,
+   "start": 0.6,
+   "dur": 3.3,
+   "best_t": 2.25,
+   "score": null,
+   "crop": "crop=654:374:0:42",
+   "loop": "assets/video/pizzahut.mp4",
+   "hd": null,
+   "loop_kb": 160,
+   "poster_widths": [
+    480,
+    654
+   ],
+   "pw": 654,
+   "ph": 374,
+   "focus": [
+    21.6,
+    31.7
+   ],
+   "color": "#a47c62",
+   "lqip": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAACQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JagCdMoMYA0h1yn8WHK2oMmPlo3AA+RPDC2Grg/F2SXsKcrvW28nB0fQeUvIHLJDcvEzsilXV86vRQzGHcfiAtMsuTPfpI2UL9STSAFNXK5C10yRv7XWxPXR4HqRnOwAl06+sfUV98XvN5VsekF5y0aHmmWhuhtV078OXlA4bYV3OMSqM+NXjCeqSv18vo5CYCLYg4bU+L/EQeJfykOyE6mlvQ0c9gAA="
+  }
+ },
+ "hero": {
+  "src": "assets/video/hero.mp4",
+  "mobile": "assets/video/hero-m.mp4",
+  "poster": "assets/img/poster/hero-1600.webp",
+  "shots": [
+   [
+    122.4,
+    2.0
+   ],
+   [
+    23.0,
+    1.6
+   ],
+   [
+    38.8,
+    1.8
+   ],
+   [
+    97.58,
+    1.0
+   ],
+   [
+    3.45,
+    1.55
+   ],
+   [
+    71.4,
+    1.5
+   ],
+   [
+    76.55,
+    1.0
+   ],
+   [
+    33.3,
+    1.45
+   ],
+   [
+    124.3,
+    1.5
+   ]
+  ],
+  "color": "#b9b4ab",
+  "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JYwCdABnklIOr0txz04wcQAD4hibvLK2pt8Lnlqbcc8a7Dj6zQfemZMCIpY/2/x86laQJVj90vsCXZJA1dNT+s3yXQrSHP1CtENq1gAA="
+ }
+}
